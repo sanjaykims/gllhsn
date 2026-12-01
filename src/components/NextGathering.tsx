@@ -21,7 +21,7 @@ function status(now: Date) {
   return { now: false, d: Math.floor(left / 1440), h: Math.floor((left % 1440) / 60), m: left % 60 };
 }
 
-export default function NextGathering() {
+export default function NextGathering({ onDark = false }: { onDark?: boolean }) {
   const [s, setS] = useState<ReturnType<typeof status> | null>(null);
 
   useEffect(() => {
@@ -33,10 +33,10 @@ export default function NextGathering() {
 
   if (!s) return <p className="h-7" aria-hidden />;
   return (
-    <p className="flex items-center gap-2.5 text-base text-ink" aria-live="polite">
+    <p className={`flex items-center gap-2.5 text-base ${onDark ? "text-canvas" : "text-ink"}`} aria-live="polite">
       <span className="relative flex h-2.5 w-2.5" aria-hidden>
-        <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-stole/60" />
-        <span className="relative inline-flex h-2.5 w-2.5 rounded-full bg-stole" />
+        <span className={`absolute inline-flex h-full w-full animate-ping rounded-full ${onDark ? "bg-canvas/60" : "bg-stole/60"}`} />
+        <span className={`relative inline-flex h-2.5 w-2.5 rounded-full ${onDark ? "bg-canvas" : "bg-stole"}`} />
       </span>
       {s.now ? (
         <span className="font-semibold">지금 연습하고 있어요</span>

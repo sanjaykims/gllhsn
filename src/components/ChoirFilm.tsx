@@ -23,7 +23,7 @@ function motionAllowed() {
  * saving. A visible pause control satisfies WCAG 2.2.2 for looping media;
  * it stops the light layer too.
  */
-export default function ChoirFilm({ alt }: { alt: string }) {
+export default function ChoirFilm({ alt, children }: { alt: string; children?: React.ReactNode }) {
   const videoRef = useRef<HTMLVideoElement>(null);
   const frameRef = useRef<HTMLDivElement>(null);
   const enabled = useSyncExternalStore(subscribe, motionAllowed, () => false);
@@ -49,9 +49,10 @@ export default function ChoirFilm({ alt }: { alt: string }) {
   // the light layer sits outside the frame so it can overflow past it.
   return (
     <div
-      // On wide screens, shrink to fit under the title so the whole choir is
-      // visible on the first screen (lg: title band ≈ 19.5rem incl. header).
-      className="relative mx-auto w-full max-w-[1600px] lg:w-[min(100%,calc((100svh-19.5rem)*16/9))]"
+      // Full-bleed. On wide screens the title sits over the bottom of the
+      // film (below the faces); capped so the film plus header fits the
+      // first screen and every singer stays visible.
+      className="relative mx-auto w-full lg:w-[min(100%,calc((100svh-4rem)*16/9))]"
     >
       <div
         ref={frameRef}
@@ -86,6 +87,7 @@ export default function ChoirFilm({ alt }: { alt: string }) {
           </video>
         )}
       </div>
+      {children}
       {enabled && <GoldenLight active={playing} surface={frameRef} />}
       {enabled && (
         <button
