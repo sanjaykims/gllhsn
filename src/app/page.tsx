@@ -22,24 +22,21 @@ export default function Home() {
 
   return (
     <>
-      {/* The thesis: the choir itself, with its name set over the singing. */}
-      <ChoirFilm alt="버건디 영대와 아이보리 가운을 입고 악보를 들고 찬양하는 호산나찬양대">
-        <div className="mx-auto max-w-6xl px-5 pb-12 pt-40 text-canvas sm:pb-16">
-          <p className="rise t-label text-canvas/80">
-            {site.churchName} · {site.service}
-          </p>
-          <h1 className="rise t-display mt-4" style={delay(100)}>
-            {site.choirName}
-          </h1>
-          <div
-            className="rise mt-8 flex flex-col gap-8 md:flex-row md:items-end md:justify-between"
-            style={delay(220)}
-          >
-            <blockquote className="max-w-md">
-              <p className="scripture text-xl leading-relaxed text-canvas sm:text-[1.375rem]">
-                {site.tagline}
-              </p>
-              <footer className="mt-1.5 text-[13px] text-canvas/65">{site.verseRef}</footer>
+      {/* The thesis: the name, then the whole choir singing. */}
+      <section className="bg-night text-canvas">
+        <div className="mx-auto flex max-w-6xl flex-col gap-8 px-5 pb-10 pt-14 sm:pt-16 lg:flex-row lg:items-end lg:justify-between lg:gap-12">
+          <div>
+            <p className="rise t-label text-canvas/70">
+              {site.churchName} · {site.service}
+            </p>
+            <h1 className="rise t-display mt-3" style={delay(100)}>
+              {site.choirName}
+            </h1>
+          </div>
+          <div className="rise flex flex-col gap-6 lg:items-end lg:text-right" style={delay(220)}>
+            <blockquote>
+              <p className="scripture text-xl leading-relaxed text-canvas">{site.tagline}</p>
+              <footer className="mt-1 text-[13px] text-canvas/60">{site.verseRef}</footer>
             </blockquote>
             <div className="flex flex-wrap gap-3">
               <Link
@@ -57,7 +54,10 @@ export default function Home() {
             </div>
           </div>
         </div>
-      </ChoirFilm>
+        <div className="rise" style={delay(320)}>
+          <ChoirFilm alt="버건디 영대와 아이보리 가운을 입고 악보를 들고 찬양하는 호산나찬양대 대원 전체" />
+        </div>
+      </section>
 
       {/* This week's praise, on the chancel's celadon. */}
       {latestTrack && (
