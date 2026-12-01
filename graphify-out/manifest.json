@@ -84,9 +84,9 @@
     "semantic_hash": ""
   },
   "src/components/ChoirFilm.tsx": {
-    "mtime": 1796109005.7368972,
-    "seen": 1796109204.139321,
-    "ast_hash": "629907fc0bef9954dd9125fa0f16d50a",
+    "mtime": 1796111471.665701,
+    "seen": 1796111583.0582407,
+    "ast_hash": "155ae69a4d1ac4db1b8b0b0167dd9ad9",
     "semantic_hash": ""
   },
   "src/components/EmptyState.tsx": {
@@ -228,9 +228,9 @@
     "semantic_hash": ""
   },
   "src/components/NextGathering.tsx": {
-    "mtime": 1796109755.6043055,
-    "seen": 1796109902.172448,
-    "ast_hash": "d075dc9d19bfac278f331f3e468933c7",
+    "mtime": 1796111471.6678355,
+    "seen": 1796111583.058254,
+    "ast_hash": "fc6a6af2076c7501dda2e12265f8e608",
     "semantic_hash": ""
   },
   "src/components/Reveal.tsx": {
