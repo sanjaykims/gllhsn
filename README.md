@@ -127,8 +127,8 @@ Everything else is space and thin lines, so the choir film carries the colour.
   rendered from an AI depth map (MiDaS).
 - **Home page layout:** full-width bands that alternate like a concert
   programme: the film on ink; this week's hymn as a burgundy card laid over
-  the film's corner; the verse on paper; the rehearsal details on burgundy
-  beside a choir photo; the four-part Amen on ink; notices on paper; the
+  the film's corner; the verse on paper; the rehearsal details on ink
+  beside a choir photo; notices on paper; the
   invitation over a choir photo washed in burgundy (grayscale image with
   `mix-blend-multiply`). The photos are stills from the same service
   (`public/media/choir-*-YYYYMMDD.jpg`).
@@ -142,9 +142,7 @@ Everything else is space and thin lines, so the choir film carries the colour.
   kept dimmer. The pause button stops the film and the light; reduced motion
   and data saving get the still photo and no animation.
 - **Home page interactions:** the verse (Psalm 150:6) lights up word by word
-  as it scrolls past (`VerseScroll`); four voice-part strings sound their
-  note while pressed and "네 파트로 아멘 듣기" sings a four-part Amen with
-  Web Audio (`Harmony`, sound only after a press); a live countdown to the
+  as it scrolls past (`VerseScroll`); a live countdown to the
   next rehearsal in Korea time (`NextGathering`); sections below the fold
   fade up as they arrive (`Reveal`). The invitation sits on a burgundy band.
 - **Mobile:** below 640px a bottom tab bar (`TabBar`) replaces the header

@@ -43,32 +43,6 @@
       "source_location": "L1"
     },
     {
-      "id": "src_components_harmony_sounding",
-      "label": "Sounding",
-      "_callable": true,
-      "_callable_class": true,
-      "_origin": "ast",
-      "community": 12,
-      "community_name": "Four-part Amen (home interaction)",
-      "file_type": "code",
-      "norm_label": "sounding",
-      "source_file": "src/components/Harmony.tsx",
-      "source_location": "L23"
-    },
-    {
-      "id": "src_components_harmony_voice",
-      "label": "Voice",
-      "_callable": true,
-      "_callable_class": true,
-      "_origin": "ast",
-      "community": 12,
-      "community_name": "Four-part Amen (home interaction)",
-      "file_type": "code",
-      "norm_label": "voice",
-      "source_file": "src/components/Harmony.tsx",
-      "source_location": "L13"
-    },
-    {
       "id": "src_data_audio_audiotrack",
       "label": "AudioTrack",
       "_callable": true,
@@ -88,11 +62,24 @@
       "_callable_class": true,
       "_origin": "ast",
       "community": 3,
-      "community_name": "Videos",
+      "community_name": "Notices",
       "file_type": "code",
       "norm_label": "galleryitem",
       "source_file": "src/data/gallery.ts",
       "source_location": "L3"
+    },
+    {
+      "id": "src_data_notices_notice",
+      "label": "Notice",
+      "_callable": true,
+      "_callable_class": true,
+      "_origin": "ast",
+      "community": 3,
+      "community_name": "Notices",
+      "file_type": "code",
+      "norm_label": "notice",
+      "source_file": "src/data/notices.ts",
+      "source_location": "L2"
     },
     {
       "id": "src_data_videos_videoitem",
@@ -101,7 +88,7 @@
       "_callable_class": true,
       "_origin": "ast",
       "community": 3,
-      "community_name": "Videos",
+      "community_name": "Notices",
       "file_type": "code",
       "norm_label": "videoitem",
       "source_file": "src/data/videos.ts",
@@ -121,26 +108,13 @@
       "source_location": "L9"
     },
     {
-      "id": "src_data_notices_notice",
-      "label": "Notice",
-      "_callable": true,
-      "_callable_class": true,
-      "_origin": "ast",
-      "community": 5,
-      "community_name": "Home page & weekly hymns",
-      "file_type": "code",
-      "norm_label": "notice",
-      "source_file": "src/data/notices.ts",
-      "source_location": "L2"
-    },
-    {
       "id": "src_components_goldenlight_ripple",
       "label": "Ripple",
       "_callable": true,
       "_callable_class": true,
       "_origin": "ast",
       "community": 6,
-      "community_name": "Choir film (home hero)",
+      "community_name": "Grace light effect (home film)",
       "file_type": "code",
       "norm_label": "ripple",
       "source_file": "src/components/GoldenLight.tsx",
@@ -181,18 +155,6 @@
       "norm_label": "joinpage()",
       "source_file": "src/app/join/page.tsx",
       "source_location": "L30"
-    },
-    {
-      "id": "src_components_pageheader_pageheader",
-      "label": "PageHeader()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 0,
-      "community_name": "About & join pages",
-      "file_type": "code",
-      "norm_label": "pageheader()",
-      "source_file": "src/components/PageHeader.tsx",
-      "source_location": "L2"
     },
     {
       "id": "src_components_sectionheading_sectionheading",
@@ -267,90 +229,6 @@
       "source_location": "L3"
     },
     {
-      "id": "src_components_harmony_harmony",
-      "label": "Harmony()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 12,
-      "community_name": "Four-part Amen (home interaction)",
-      "file_type": "code",
-      "norm_label": "harmony()",
-      "source_file": "src/components/Harmony.tsx",
-      "source_location": "L85"
-    },
-    {
-      "id": "src_components_harmony_harmony_amen",
-      "label": "amen()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 12,
-      "community_name": "Four-part Amen (home interaction)",
-      "file_type": "code",
-      "norm_label": "amen()",
-      "source_file": "src/components/Harmony.tsx",
-      "source_location": "L154"
-    },
-    {
-      "id": "src_components_harmony_harmony_audio",
-      "label": "audio()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 12,
-      "community_name": "Four-part Amen (home interaction)",
-      "file_type": "code",
-      "norm_label": "audio()",
-      "source_file": "src/components/Harmony.tsx",
-      "source_location": "L97"
-    },
-    {
-      "id": "src_components_harmony_harmony_draw",
-      "label": "draw()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 12,
-      "community_name": "Four-part Amen (home interaction)",
-      "file_type": "code",
-      "norm_label": "draw()",
-      "source_file": "src/components/Harmony.tsx",
-      "source_location": "L112"
-    },
-    {
-      "id": "src_components_harmony_harmony_start",
-      "label": "start()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 12,
-      "community_name": "Four-part Amen (home interaction)",
-      "file_type": "code",
-      "norm_label": "start()",
-      "source_file": "src/components/Harmony.tsx",
-      "source_location": "L139"
-    },
-    {
-      "id": "src_components_harmony_harmony_stop",
-      "label": "stop()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 12,
-      "community_name": "Four-part Amen (home interaction)",
-      "file_type": "code",
-      "norm_label": "stop()",
-      "source_file": "src/components/Harmony.tsx",
-      "source_location": "L147"
-    },
-    {
-      "id": "src_components_harmony_makevoice",
-      "label": "makeVoice()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 12,
-      "community_name": "Four-part Amen (home interaction)",
-      "file_type": "code",
-      "norm_label": "makevoice()",
-      "source_file": "src/components/Harmony.tsx",
-      "source_location": "L25"
-    },
-    {
       "id": "src_app_audio_page_audiopage",
       "label": "AudioPage()",
       "_callable": true,
@@ -416,11 +294,23 @@
       "_callable": true,
       "_origin": "ast",
       "community": 3,
-      "community_name": "Videos",
+      "community_name": "Notices",
       "file_type": "code",
       "norm_label": "gallerypage()",
       "source_file": "src/app/gallery/page.tsx",
       "source_location": "L12"
+    },
+    {
+      "id": "src_app_notices_page_noticespage",
+      "label": "NoticesPage()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 3,
+      "community_name": "Notices",
+      "file_type": "code",
+      "norm_label": "noticespage()",
+      "source_file": "src/app/notices/page.tsx",
+      "source_location": "L11"
     },
     {
       "id": "src_app_videos_page_videospage",
@@ -428,7 +318,7 @@
       "_callable": true,
       "_origin": "ast",
       "community": 3,
-      "community_name": "Videos",
+      "community_name": "Notices",
       "file_type": "code",
       "norm_label": "videospage()",
       "source_file": "src/app/videos/page.tsx",
@@ -440,11 +330,23 @@
       "_callable": true,
       "_origin": "ast",
       "community": 3,
-      "community_name": "Videos",
+      "community_name": "Notices",
       "file_type": "code",
       "norm_label": "emptystate()",
       "source_file": "src/components/EmptyState.tsx",
       "source_location": "L1"
+    },
+    {
+      "id": "src_components_pageheader_pageheader",
+      "label": "PageHeader()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 3,
+      "community_name": "Notices",
+      "file_type": "code",
+      "norm_label": "pageheader()",
+      "source_file": "src/components/PageHeader.tsx",
+      "source_location": "L2"
     },
     {
       "id": "src_app_scores_page_fetchrows",
@@ -519,18 +421,6 @@
       "source_location": "L18"
     },
     {
-      "id": "src_app_notices_page_noticespage",
-      "label": "NoticesPage()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 5,
-      "community_name": "Home page & weekly hymns",
-      "file_type": "code",
-      "norm_label": "noticespage()",
-      "source_file": "src/app/notices/page.tsx",
-      "source_location": "L11"
-    },
-    {
       "id": "src_app_page_delay",
       "label": "delay()",
       "_callable": true,
@@ -540,7 +430,7 @@
       "file_type": "code",
       "norm_label": "delay()",
       "source_file": "src/app/page.tsx",
-      "source_location": "L14"
+      "source_location": "L13"
     },
     {
       "id": "src_app_page_home",
@@ -552,7 +442,55 @@
       "file_type": "code",
       "norm_label": "home()",
       "source_file": "src/app/page.tsx",
-      "source_location": "L23"
+      "source_location": "L21"
+    },
+    {
+      "id": "src_components_choirfilm_choirfilm",
+      "label": "ChoirFilm()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 5,
+      "community_name": "Home page & weekly hymns",
+      "file_type": "code",
+      "norm_label": "choirfilm()",
+      "source_file": "src/components/ChoirFilm.tsx",
+      "source_location": "L26"
+    },
+    {
+      "id": "src_components_choirfilm_choirfilm_toggle",
+      "label": "toggle()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 5,
+      "community_name": "Home page & weekly hymns",
+      "file_type": "code",
+      "norm_label": "toggle()",
+      "source_file": "src/components/ChoirFilm.tsx",
+      "source_location": "L32"
+    },
+    {
+      "id": "src_components_choirfilm_motionallowed",
+      "label": "motionAllowed()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 5,
+      "community_name": "Home page & weekly hymns",
+      "file_type": "code",
+      "norm_label": "motionallowed()",
+      "source_file": "src/components/ChoirFilm.tsx",
+      "source_location": "L14"
+    },
+    {
+      "id": "src_components_choirfilm_subscribe",
+      "label": "subscribe()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 5,
+      "community_name": "Home page & weekly hymns",
+      "file_type": "code",
+      "norm_label": "subscribe()",
+      "source_file": "src/components/ChoirFilm.tsx",
+      "source_location": "L8"
     },
     {
       "id": "src_components_nextgathering_nextgathering",
@@ -603,60 +541,12 @@
       "source_location": "L9"
     },
     {
-      "id": "src_components_choirfilm_choirfilm",
-      "label": "ChoirFilm()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 6,
-      "community_name": "Choir film (home hero)",
-      "file_type": "code",
-      "norm_label": "choirfilm()",
-      "source_file": "src/components/ChoirFilm.tsx",
-      "source_location": "L26"
-    },
-    {
-      "id": "src_components_choirfilm_choirfilm_toggle",
-      "label": "toggle()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 6,
-      "community_name": "Choir film (home hero)",
-      "file_type": "code",
-      "norm_label": "toggle()",
-      "source_file": "src/components/ChoirFilm.tsx",
-      "source_location": "L32"
-    },
-    {
-      "id": "src_components_choirfilm_motionallowed",
-      "label": "motionAllowed()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 6,
-      "community_name": "Choir film (home hero)",
-      "file_type": "code",
-      "norm_label": "motionallowed()",
-      "source_file": "src/components/ChoirFilm.tsx",
-      "source_location": "L14"
-    },
-    {
-      "id": "src_components_choirfilm_subscribe",
-      "label": "subscribe()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 6,
-      "community_name": "Choir film (home hero)",
-      "file_type": "code",
-      "norm_label": "subscribe()",
-      "source_file": "src/components/ChoirFilm.tsx",
-      "source_location": "L8"
-    },
-    {
       "id": "src_components_goldenlight_glowsprite",
       "label": "glowSprite()",
       "_callable": true,
       "_origin": "ast",
       "community": 6,
-      "community_name": "Choir film (home hero)",
+      "community_name": "Grace light effect (home film)",
       "file_type": "code",
       "norm_label": "glowsprite()",
       "source_file": "src/components/GoldenLight.tsx",
@@ -668,7 +558,7 @@
       "_callable": true,
       "_origin": "ast",
       "community": 6,
-      "community_name": "Choir film (home hero)",
+      "community_name": "Grace light effect (home film)",
       "file_type": "code",
       "norm_label": "goldenlight()",
       "source_file": "src/components/GoldenLight.tsx",
@@ -680,7 +570,7 @@
       "_callable": true,
       "_origin": "ast",
       "community": 6,
-      "community_name": "Choir film (home hero)",
+      "community_name": "Grace light effect (home film)",
       "file_type": "code",
       "norm_label": "facedim()",
       "source_file": "src/components/GoldenLight.tsx",
@@ -692,7 +582,7 @@
       "_callable": true,
       "_origin": "ast",
       "community": 6,
-      "community_name": "Choir film (home hero)",
+      "community_name": "Grace light effect (home film)",
       "file_type": "code",
       "norm_label": "frame()",
       "source_file": "src/components/GoldenLight.tsx",
@@ -704,7 +594,7 @@
       "_callable": true,
       "_origin": "ast",
       "community": 6,
-      "community_name": "Choir film (home hero)",
+      "community_name": "Grace light effect (home film)",
       "file_type": "code",
       "norm_label": "local()",
       "source_file": "src/components/GoldenLight.tsx",
@@ -716,7 +606,7 @@
       "_callable": true,
       "_origin": "ast",
       "community": 6,
-      "community_name": "Choir film (home hero)",
+      "community_name": "Grace light effect (home film)",
       "file_type": "code",
       "norm_label": "oncancel()",
       "source_file": "src/components/GoldenLight.tsx",
@@ -728,7 +618,7 @@
       "_callable": true,
       "_origin": "ast",
       "community": 6,
-      "community_name": "Choir film (home hero)",
+      "community_name": "Grace light effect (home film)",
       "file_type": "code",
       "norm_label": "ondown()",
       "source_file": "src/components/GoldenLight.tsx",
@@ -740,7 +630,7 @@
       "_callable": true,
       "_origin": "ast",
       "community": 6,
-      "community_name": "Choir film (home hero)",
+      "community_name": "Grace light effect (home film)",
       "file_type": "code",
       "norm_label": "onleave()",
       "source_file": "src/components/GoldenLight.tsx",
@@ -752,7 +642,7 @@
       "_callable": true,
       "_origin": "ast",
       "community": 6,
-      "community_name": "Choir film (home hero)",
+      "community_name": "Grace light effect (home film)",
       "file_type": "code",
       "norm_label": "onmove()",
       "source_file": "src/components/GoldenLight.tsx",
@@ -764,7 +654,7 @@
       "_callable": true,
       "_origin": "ast",
       "community": 6,
-      "community_name": "Choir film (home hero)",
+      "community_name": "Grace light effect (home film)",
       "file_type": "code",
       "norm_label": "onup()",
       "source_file": "src/components/GoldenLight.tsx",
@@ -776,7 +666,7 @@
       "_callable": true,
       "_origin": "ast",
       "community": 6,
-      "community_name": "Choir film (home hero)",
+      "community_name": "Grace light effect (home film)",
       "file_type": "code",
       "norm_label": "resize()",
       "source_file": "src/components/GoldenLight.tsx",
@@ -788,7 +678,7 @@
       "_callable": true,
       "_origin": "ast",
       "community": 6,
-      "community_name": "Choir film (home hero)",
+      "community_name": "Grace light effect (home film)",
       "file_type": "code",
       "norm_label": "start()",
       "source_file": "src/components/GoldenLight.tsx",
@@ -800,7 +690,7 @@
       "_callable": true,
       "_origin": "ast",
       "community": 6,
-      "community_name": "Choir film (home hero)",
+      "community_name": "Grace light effect (home film)",
       "file_type": "code",
       "norm_label": "stop()",
       "source_file": "src/components/GoldenLight.tsx",
@@ -812,7 +702,7 @@
       "_callable": true,
       "_origin": "ast",
       "community": 6,
-      "community_name": "Choir film (home hero)",
+      "community_name": "Grace light effect (home film)",
       "file_type": "code",
       "norm_label": "raysprite()",
       "source_file": "src/components/GoldenLight.tsx",
@@ -896,17 +786,6 @@
       "norm_label": "steps",
       "source_file": "src/app/join/page.tsx",
       "source_location": "L11"
-    },
-    {
-      "id": "src_components_pageheader",
-      "label": "PageHeader.tsx",
-      "_origin": "ast",
-      "community": 0,
-      "community_name": "About & join pages",
-      "file_type": "code",
-      "norm_label": "pageheader.tsx",
-      "source_file": "src/components/PageHeader.tsx",
-      "source_location": "L1"
     },
     {
       "id": "src_components_sectionheading",
@@ -1190,7 +1069,7 @@
       "node_kind": "heading",
       "norm_label": "code graph and ai agents",
       "source_file": "README.md",
-      "source_location": "L160"
+      "source_location": "L158"
     },
     {
       "id": "readme_deploying",
@@ -1202,7 +1081,7 @@
       "node_kind": "heading",
       "norm_label": "deploying",
       "source_file": "README.md",
-      "source_location": "L154"
+      "source_location": "L152"
     },
     {
       "id": "readme_design",
@@ -1289,28 +1168,6 @@
       "source_location": "L28"
     },
     {
-      "id": "src_components_harmony",
-      "label": "Harmony.tsx",
-      "_origin": "ast",
-      "community": 12,
-      "community_name": "Four-part Amen (home interaction)",
-      "file_type": "code",
-      "norm_label": "harmony.tsx",
-      "source_file": "src/components/Harmony.tsx",
-      "source_location": "L1"
-    },
-    {
-      "id": "src_components_harmony_voices",
-      "label": "VOICES",
-      "_origin": "ast",
-      "community": 12,
-      "community_name": "Four-part Amen (home interaction)",
-      "file_type": "code",
-      "norm_label": "voices",
-      "source_file": "src/components/Harmony.tsx",
-      "source_location": "L16"
-    },
-    {
       "id": "src_app_audio_page",
       "label": "audio/page.tsx",
       "_origin": "ast",
@@ -1381,7 +1238,7 @@
       "label": "gallery/page.tsx",
       "_origin": "ast",
       "community": 3,
-      "community_name": "Videos",
+      "community_name": "Notices",
       "file_type": "code",
       "norm_label": "gallery/page.tsx",
       "source_file": "src/app/gallery/page.tsx",
@@ -1392,18 +1249,40 @@
       "label": "metadata",
       "_origin": "ast",
       "community": 3,
-      "community_name": "Videos",
+      "community_name": "Notices",
       "file_type": "code",
       "norm_label": "metadata",
       "source_file": "src/app/gallery/page.tsx",
       "source_location": "L8"
     },
     {
+      "id": "src_app_notices_page",
+      "label": "notices/page.tsx",
+      "_origin": "ast",
+      "community": 3,
+      "community_name": "Notices",
+      "file_type": "code",
+      "norm_label": "notices/page.tsx",
+      "source_file": "src/app/notices/page.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "src_app_notices_page_metadata",
+      "label": "metadata",
+      "_origin": "ast",
+      "community": 3,
+      "community_name": "Notices",
+      "file_type": "code",
+      "norm_label": "metadata",
+      "source_file": "src/app/notices/page.tsx",
+      "source_location": "L7"
+    },
+    {
       "id": "src_app_videos_page",
       "label": "videos/page.tsx",
       "_origin": "ast",
       "community": 3,
-      "community_name": "Videos",
+      "community_name": "Notices",
       "file_type": "code",
       "norm_label": "videos/page.tsx",
       "source_file": "src/app/videos/page.tsx",
@@ -1414,7 +1293,7 @@
       "label": "metadata",
       "_origin": "ast",
       "community": 3,
-      "community_name": "Videos",
+      "community_name": "Notices",
       "file_type": "code",
       "norm_label": "metadata",
       "source_file": "src/app/videos/page.tsx",
@@ -1425,10 +1304,21 @@
       "label": "EmptyState.tsx",
       "_origin": "ast",
       "community": 3,
-      "community_name": "Videos",
+      "community_name": "Notices",
       "file_type": "code",
       "norm_label": "emptystate.tsx",
       "source_file": "src/components/EmptyState.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "src_components_pageheader",
+      "label": "PageHeader.tsx",
+      "_origin": "ast",
+      "community": 3,
+      "community_name": "Notices",
+      "file_type": "code",
+      "norm_label": "pageheader.tsx",
+      "source_file": "src/components/PageHeader.tsx",
       "source_location": "L1"
     },
     {
@@ -1436,7 +1326,7 @@
       "label": "gallery.ts",
       "_origin": "ast",
       "community": 3,
-      "community_name": "Videos",
+      "community_name": "Notices",
       "file_type": "code",
       "norm_label": "gallery.ts",
       "source_file": "src/data/gallery.ts",
@@ -1447,10 +1337,32 @@
       "label": "gallery",
       "_origin": "ast",
       "community": 3,
-      "community_name": "Videos",
+      "community_name": "Notices",
       "file_type": "code",
       "norm_label": "gallery",
       "source_file": "src/data/gallery.ts",
+      "source_location": "L10"
+    },
+    {
+      "id": "src_data_notices",
+      "label": "notices.ts",
+      "_origin": "ast",
+      "community": 3,
+      "community_name": "Notices",
+      "file_type": "code",
+      "norm_label": "notices.ts",
+      "source_file": "src/data/notices.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "src_data_notices_notices",
+      "label": "notices",
+      "_origin": "ast",
+      "community": 3,
+      "community_name": "Notices",
+      "file_type": "code",
+      "norm_label": "notices",
+      "source_file": "src/data/notices.ts",
       "source_location": "L10"
     },
     {
@@ -1458,7 +1370,7 @@
       "label": "videos.ts",
       "_origin": "ast",
       "community": 3,
-      "community_name": "Videos",
+      "community_name": "Notices",
       "file_type": "code",
       "norm_label": "videos.ts",
       "source_file": "src/data/videos.ts",
@@ -1469,7 +1381,7 @@
       "label": "videos",
       "_origin": "ast",
       "community": 3,
-      "community_name": "Videos",
+      "community_name": "Notices",
       "file_type": "code",
       "norm_label": "videos",
       "source_file": "src/data/videos.ts",
@@ -1531,28 +1443,6 @@
       "source_location": "L7"
     },
     {
-      "id": "src_app_notices_page",
-      "label": "notices/page.tsx",
-      "_origin": "ast",
-      "community": 5,
-      "community_name": "Home page & weekly hymns",
-      "file_type": "code",
-      "norm_label": "notices/page.tsx",
-      "source_file": "src/app/notices/page.tsx",
-      "source_location": "L1"
-    },
-    {
-      "id": "src_app_notices_page_metadata",
-      "label": "metadata",
-      "_origin": "ast",
-      "community": 5,
-      "community_name": "Home page & weekly hymns",
-      "file_type": "code",
-      "norm_label": "metadata",
-      "source_file": "src/app/notices/page.tsx",
-      "source_location": "L7"
-    },
-    {
       "id": "src_app_page",
       "label": "app/page.tsx",
       "_origin": "ast",
@@ -1561,6 +1451,17 @@
       "file_type": "code",
       "norm_label": "app/page.tsx",
       "source_file": "src/app/page.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "src_components_choirfilm",
+      "label": "ChoirFilm.tsx",
+      "_origin": "ast",
+      "community": 5,
+      "community_name": "Home page & weekly hymns",
+      "file_type": "code",
+      "norm_label": "choirfilm.tsx",
+      "source_file": "src/components/ChoirFilm.tsx",
       "source_location": "L1"
     },
     {
@@ -1597,44 +1498,11 @@
       "source_location": "L1"
     },
     {
-      "id": "src_data_notices",
-      "label": "notices.ts",
-      "_origin": "ast",
-      "community": 5,
-      "community_name": "Home page & weekly hymns",
-      "file_type": "code",
-      "norm_label": "notices.ts",
-      "source_file": "src/data/notices.ts",
-      "source_location": "L1"
-    },
-    {
-      "id": "src_data_notices_notices",
-      "label": "notices",
-      "_origin": "ast",
-      "community": 5,
-      "community_name": "Home page & weekly hymns",
-      "file_type": "code",
-      "norm_label": "notices",
-      "source_file": "src/data/notices.ts",
-      "source_location": "L10"
-    },
-    {
-      "id": "src_components_choirfilm",
-      "label": "ChoirFilm.tsx",
-      "_origin": "ast",
-      "community": 6,
-      "community_name": "Choir film (home hero)",
-      "file_type": "code",
-      "norm_label": "choirfilm.tsx",
-      "source_file": "src/components/ChoirFilm.tsx",
-      "source_location": "L1"
-    },
-    {
       "id": "src_components_goldenlight",
       "label": "GoldenLight.tsx",
       "_origin": "ast",
       "community": 6,
-      "community_name": "Choir film (home hero)",
+      "community_name": "Grace light effect (home film)",
       "file_type": "code",
       "norm_label": "goldenlight.tsx",
       "source_file": "src/components/GoldenLight.tsx",
@@ -1695,7 +1563,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "src/app/page.tsx",
-      "source_location": "L63",
+      "source_location": "L61",
       "weight": 1.0
     },
     {
@@ -1819,102 +1687,6 @@
       "weight": 1.0
     },
     {
-      "source": "src_components_harmony_harmony_amen",
-      "target": "src_components_harmony_harmony_audio",
-      "relation": "calls",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "context": "call",
-      "source_file": "src/components/Harmony.tsx",
-      "source_location": "L157",
-      "weight": 1.0
-    },
-    {
-      "source": "src_components_harmony_harmony_amen",
-      "target": "src_components_harmony_harmony_stop",
-      "relation": "calls",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "context": "call",
-      "source_file": "src/components/Harmony.tsx",
-      "source_location": "L160",
-      "weight": 1.0
-    },
-    {
-      "source": "src_components_harmony_harmony_amen",
-      "target": "src_components_harmony_makevoice",
-      "relation": "calls",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "context": "call",
-      "source_file": "src/components/Harmony.tsx",
-      "source_location": "L161",
-      "weight": 1.0
-    },
-    {
-      "source": "src_components_harmony_harmony_amen",
-      "target": "src_components_harmony_harmony_draw",
-      "relation": "calls",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "context": "call",
-      "source_file": "src/components/Harmony.tsx",
-      "source_location": "L169",
-      "weight": 1.0
-    },
-    {
-      "source": "src_components_harmony_harmony_start",
-      "target": "src_components_harmony_harmony_audio",
-      "relation": "calls",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "context": "call",
-      "source_file": "src/components/Harmony.tsx",
-      "source_location": "L140",
-      "weight": 1.0
-    },
-    {
-      "source": "src_components_harmony_harmony_start",
-      "target": "src_components_harmony_harmony_stop",
-      "relation": "calls",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "context": "call",
-      "source_file": "src/components/Harmony.tsx",
-      "source_location": "L141",
-      "weight": 1.0
-    },
-    {
-      "source": "src_components_harmony_harmony_start",
-      "target": "src_components_harmony_makevoice",
-      "relation": "calls",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "context": "call",
-      "source_file": "src/components/Harmony.tsx",
-      "source_location": "L142",
-      "weight": 1.0
-    },
-    {
-      "source": "src_components_harmony_harmony_start",
-      "target": "src_components_harmony_harmony_draw",
-      "relation": "calls",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "context": "call",
-      "source_file": "src/components/Harmony.tsx",
-      "source_location": "L145",
-      "weight": 1.0
-    },
-    {
       "source": "src_components_nextgathering_nextgathering",
       "target": "src_components_nextgathering_status",
       "relation": "calls",
@@ -1984,30 +1756,6 @@
       "context": "call",
       "source_file": "src/components/GoldenLight.tsx",
       "source_location": "L231",
-      "weight": 1.0
-    },
-    {
-      "source": "src_components_harmony_harmony",
-      "target": "src_components_harmony_harmony_start",
-      "relation": "contains",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "context": "call",
-      "source_file": "src/components/Harmony.tsx",
-      "source_location": "L139",
-      "weight": 1.0
-    },
-    {
-      "source": "src_components_harmony_harmony",
-      "target": "src_components_harmony_harmony_stop",
-      "relation": "contains",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "context": "call",
-      "source_file": "src/components/Harmony.tsx",
-      "source_location": "L147",
       "weight": 1.0
     },
     {
@@ -2324,7 +2072,7 @@
     },
     {
       "source": "src_app_page",
-      "target": "src_data_notices_notices",
+      "target": "src_data_audio_audiotracks",
       "relation": "imports",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -2336,18 +2084,6 @@
     },
     {
       "source": "src_app_page",
-      "target": "src_data_audio_audiotracks",
-      "relation": "imports",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "context": "import",
-      "source_file": "src/app/page.tsx",
-      "source_location": "L11",
-      "weight": 1.0
-    },
-    {
-      "source": "src_app_page",
       "target": "src_data_members_parts",
       "relation": "imports",
       "_origin": "ast",
@@ -2355,7 +2091,7 @@
       "confidence_score": 1.0,
       "context": "import",
       "source_file": "src/app/page.tsx",
-      "source_location": "L12",
+      "source_location": "L11",
       "weight": 1.0
     },
     {
@@ -2396,7 +2132,7 @@
     },
     {
       "source": "src_app_page",
-      "target": "src_components_harmony_harmony",
+      "target": "src_components_versescroll_versescroll",
       "relation": "imports",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -2408,7 +2144,7 @@
     },
     {
       "source": "src_app_page",
-      "target": "src_components_versescroll_versescroll",
+      "target": "src_components_nextgathering_nextgathering",
       "relation": "imports",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -2420,7 +2156,7 @@
     },
     {
       "source": "src_app_page",
-      "target": "src_components_nextgathering_nextgathering",
+      "target": "src_components_reveal_reveal",
       "relation": "imports",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -2432,7 +2168,7 @@
     },
     {
       "source": "src_app_page",
-      "target": "src_components_reveal_reveal",
+      "target": "src_data_site_site",
       "relation": "imports",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -2444,7 +2180,7 @@
     },
     {
       "source": "src_app_page",
-      "target": "src_data_site_site",
+      "target": "src_data_notices_notices",
       "relation": "imports",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -2960,7 +2696,7 @@
     },
     {
       "source": "src_app_page",
-      "target": "src_data_notices",
+      "target": "src_data_audio",
       "relation": "imports_from",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -2972,18 +2708,6 @@
     },
     {
       "source": "src_app_page",
-      "target": "src_data_audio",
-      "relation": "imports_from",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "context": "import",
-      "source_file": "src/app/page.tsx",
-      "source_location": "L11",
-      "weight": 1.0
-    },
-    {
-      "source": "src_app_page",
       "target": "src_data_members",
       "relation": "imports_from",
       "_origin": "ast",
@@ -2991,7 +2715,7 @@
       "confidence_score": 1.0,
       "context": "import",
       "source_file": "src/app/page.tsx",
-      "source_location": "L12",
+      "source_location": "L11",
       "weight": 1.0
     },
     {
@@ -3032,7 +2756,7 @@
     },
     {
       "source": "src_app_page",
-      "target": "src_components_harmony",
+      "target": "src_components_versescroll",
       "relation": "imports_from",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -3044,7 +2768,7 @@
     },
     {
       "source": "src_app_page",
-      "target": "src_components_versescroll",
+      "target": "src_components_nextgathering",
       "relation": "imports_from",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -3056,7 +2780,7 @@
     },
     {
       "source": "src_app_page",
-      "target": "src_components_nextgathering",
+      "target": "src_components_reveal",
       "relation": "imports_from",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -3068,7 +2792,7 @@
     },
     {
       "source": "src_app_page",
-      "target": "src_components_reveal",
+      "target": "src_data_site",
       "relation": "imports_from",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -3080,7 +2804,7 @@
     },
     {
       "source": "src_app_page",
-      "target": "src_data_site",
+      "target": "src_data_notices",
       "relation": "imports_from",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -3377,7 +3101,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "README.md",
-      "source_location": "L154",
+      "source_location": "L152",
       "weight": 1.0
     },
     {
@@ -3388,7 +3112,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "README.md",
-      "source_location": "L160",
+      "source_location": "L158",
       "weight": 1.0
     },
     {
@@ -3652,7 +3376,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "src/app/page.tsx",
-      "source_location": "L14",
+      "source_location": "L13",
       "weight": 1.0
     },
     {
@@ -3663,7 +3387,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "src/app/page.tsx",
-      "source_location": "L23",
+      "source_location": "L21",
       "weight": 1.0
     },
     {
@@ -3906,94 +3630,6 @@
       "confidence_score": 1.0,
       "source_file": "src/components/GoldenLight.tsx",
       "source_location": "L160",
-      "weight": 1.0
-    },
-    {
-      "source": "src_components_harmony",
-      "target": "src_components_harmony_voice",
-      "relation": "contains",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "src/components/Harmony.tsx",
-      "source_location": "L13",
-      "weight": 1.0
-    },
-    {
-      "source": "src_components_harmony",
-      "target": "src_components_harmony_voices",
-      "relation": "contains",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "src/components/Harmony.tsx",
-      "source_location": "L16",
-      "weight": 1.0
-    },
-    {
-      "source": "src_components_harmony",
-      "target": "src_components_harmony_sounding",
-      "relation": "contains",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "src/components/Harmony.tsx",
-      "source_location": "L23",
-      "weight": 1.0
-    },
-    {
-      "source": "src_components_harmony",
-      "target": "src_components_harmony_makevoice",
-      "relation": "contains",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "src/components/Harmony.tsx",
-      "source_location": "L25",
-      "weight": 1.0
-    },
-    {
-      "source": "src_components_harmony",
-      "target": "src_components_harmony_harmony",
-      "relation": "contains",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "src/components/Harmony.tsx",
-      "source_location": "L85",
-      "weight": 1.0
-    },
-    {
-      "source": "src_components_harmony_harmony",
-      "target": "src_components_harmony_harmony_draw",
-      "relation": "contains",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "src/components/Harmony.tsx",
-      "source_location": "L112",
-      "weight": 1.0
-    },
-    {
-      "source": "src_components_harmony_harmony",
-      "target": "src_components_harmony_harmony_amen",
-      "relation": "contains",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "src/components/Harmony.tsx",
-      "source_location": "L154",
-      "weight": 1.0
-    },
-    {
-      "source": "src_components_harmony_harmony",
-      "target": "src_components_harmony_harmony_audio",
-      "relation": "contains",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "src/components/Harmony.tsx",
-      "source_location": "L97",
       "weight": 1.0
     },
     {
@@ -4436,5 +4072,5 @@
     }
   ],
   "hyperedges": [],
-  "built_at_commit": "e163135d85671e60d5df74bb975f74758c640895"
+  "built_at_commit": "c8aa016d75461c16f2525227c2c34f9d3d0ebff2"
 }

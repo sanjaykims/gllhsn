@@ -2,7 +2,6 @@ import Link from "next/link";
 import SectionHeading from "@/components/SectionHeading";
 import ChoirFilm from "@/components/ChoirFilm";
 import SoundCloudPlayer from "@/components/SoundCloudPlayer";
-import Harmony from "@/components/Harmony";
 import VerseScroll from "@/components/VerseScroll";
 import NextGathering from "@/components/NextGathering";
 import Reveal from "@/components/Reveal";
@@ -16,9 +15,8 @@ const delay = (ms: number) => ({ "--d": `${ms}ms` }) as React.CSSProperties;
 /*
   The page alternates full-width bands, like a concert programme: the choir
   film on ink, this week's hymn as a burgundy card laid over its corner, the
-  verse on paper, the gathering on burgundy beside a photo, the four-part
-  Amen on ink, notices on paper, and the invitation over a burgundy-washed
-  photo of the choir.
+  verse on paper, the gathering on ink beside a photo, notices on paper,
+  and the invitation over a burgundy-washed photo of the choir.
 */
 export default function Home() {
   const recentNotices = notices.slice(0, 3);
@@ -114,7 +112,7 @@ export default function Home() {
       </section>
 
       {/* When and where, beside the singers. */}
-      <section aria-labelledby="gather" className="on-dark grid bg-stole text-canvas lg:grid-cols-2">
+      <section aria-labelledby="gather" className="on-dark grid bg-night text-canvas lg:grid-cols-2">
         <div className="relative aspect-[4/3] lg:aspect-auto lg:min-h-[34rem]">
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
@@ -144,26 +142,6 @@ export default function Home() {
               </div>
             ))}
           </dl>
-        </div>
-      </section>
-
-      {/* Play the four voice parts. */}
-      <section aria-labelledby="harmony" className="on-dark bg-night text-canvas">
-        <div className="mx-auto grid max-w-6xl gap-10 px-5 py-20 sm:py-28 lg:grid-cols-[1fr_1.4fr] lg:items-center lg:gap-16">
-          <div>
-            <p className="t-label text-canvas/70">네 목소리, 하나의 찬양</p>
-            <h2 id="harmony" className="t-title mt-3">
-              줄을 눌러
-              <br />
-              화음을 만들어 보세요
-            </h2>
-            <p className="t-lead mt-5 max-w-md text-canvas/80">
-              소프라노, 알토, 테너, 베이스. 서로 다른 소리가 만나 하나의 아멘이 됩니다.
-            </p>
-          </div>
-          <Reveal>
-            <Harmony />
-          </Reveal>
         </div>
       </section>
 

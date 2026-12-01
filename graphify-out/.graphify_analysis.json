@@ -9,8 +9,6 @@
       "src_app_join_page_joinpage",
       "src_app_join_page_metadata",
       "src_app_join_page_steps",
-      "src_components_pageheader",
-      "src_components_pageheader_pageheader",
       "src_components_sectionheading",
       "src_components_sectionheading_sectionheading",
       "src_data_members",
@@ -55,14 +53,22 @@
       "src_app_gallery_page",
       "src_app_gallery_page_gallerypage",
       "src_app_gallery_page_metadata",
+      "src_app_notices_page",
+      "src_app_notices_page_metadata",
+      "src_app_notices_page_noticespage",
       "src_app_videos_page",
       "src_app_videos_page_metadata",
       "src_app_videos_page_videospage",
       "src_components_emptystate",
       "src_components_emptystate_emptystate",
+      "src_components_pageheader",
+      "src_components_pageheader_pageheader",
       "src_data_gallery",
       "src_data_gallery_gallery",
       "src_data_gallery_galleryitem",
+      "src_data_notices",
+      "src_data_notices_notice",
+      "src_data_notices_notices",
       "src_data_videos",
       "src_data_videos_videoitem",
       "src_data_videos_videos"
@@ -82,29 +88,23 @@
       "src_lib_supabase_supabaseconfigured"
     ],
     "5": [
-      "src_app_notices_page",
-      "src_app_notices_page_metadata",
-      "src_app_notices_page_noticespage",
       "src_app_page",
       "src_app_page_delay",
       "src_app_page_home",
+      "src_components_choirfilm",
+      "src_components_choirfilm_choirfilm",
+      "src_components_choirfilm_choirfilm_toggle",
+      "src_components_choirfilm_motionallowed",
+      "src_components_choirfilm_subscribe",
       "src_components_nextgathering",
       "src_components_nextgathering_nextgathering",
       "src_components_nextgathering_status",
       "src_components_reveal",
       "src_components_reveal_reveal",
       "src_components_versescroll",
-      "src_components_versescroll_versescroll",
-      "src_data_notices",
-      "src_data_notices_notice",
-      "src_data_notices_notices"
+      "src_components_versescroll_versescroll"
     ],
     "6": [
-      "src_components_choirfilm",
-      "src_components_choirfilm_choirfilm",
-      "src_components_choirfilm_choirfilm_toggle",
-      "src_components_choirfilm_motionallowed",
-      "src_components_choirfilm_subscribe",
       "src_components_goldenlight",
       "src_components_goldenlight_glowsprite",
       "src_components_goldenlight_goldenlight",
@@ -156,35 +156,21 @@
       "readme_hosanna_choir_호산나찬양대_galilee_church",
       "readme_project_layout",
       "readme_stack"
-    ],
-    "12": [
-      "src_components_harmony",
-      "src_components_harmony_harmony",
-      "src_components_harmony_harmony_amen",
-      "src_components_harmony_harmony_audio",
-      "src_components_harmony_harmony_draw",
-      "src_components_harmony_harmony_start",
-      "src_components_harmony_harmony_stop",
-      "src_components_harmony_makevoice",
-      "src_components_harmony_sounding",
-      "src_components_harmony_voice",
-      "src_components_harmony_voices"
     ]
   },
   "cohesion": {
-    "0": 0.18382352941176472,
+    "0": 0.19047619047619047,
     "1": 0.21666666666666667,
     "2": 0.25757575757575757,
-    "3": 0.18681318681318682,
+    "3": 0.13852813852813853,
     "4": 0.2878787878787879,
-    "5": 0.18333333333333332,
-    "6": 0.1380952380952381,
+    "5": 0.20952380952380953,
+    "6": 0.175,
     "7": 1.0,
     "8": 1.0,
     "9": 1.0,
     "10": 1.0,
-    "11": 0.11764705882352941,
-    "12": 0.32727272727272727
+    "11": 0.11764705882352941
   },
   "gods": [
     {
@@ -208,11 +194,6 @@
       "degree": 8
     },
     {
-      "id": "src_components_harmony_harmony",
-      "label": "Harmony()",
-      "degree": 7
-    },
-    {
       "id": "src_components_emptystate_emptystate",
       "label": "EmptyState()",
       "degree": 6
@@ -228,27 +209,37 @@
       "degree": 5
     },
     {
-      "id": "src_components_harmony_harmony_amen",
-      "label": "amen()",
+      "id": "src_components_choirfilm_choirfilm",
+      "label": "ChoirFilm()",
       "degree": 5
     },
     {
-      "id": "src_components_harmony_harmony_start",
-      "label": "start()",
+      "id": "docs_weekly_audio_upload_adding_the_weekly_hymn_recording",
+      "label": "Adding the weekly hymn recording",
       "degree": 5
+    },
+    {
+      "id": "src_components_soundcloudplayer_soundcloudplayer",
+      "label": "SoundCloudPlayer()",
+      "degree": 4
     }
   ],
   "surprises": [],
   "questions": [
     {
       "type": "bridge_node",
-      "question": "Why does `site` connect `Site shell (layout, header, footer, tab bar, nav, site data)` to `About & join pages`, `Weekly hymns page (audio)`, `Videos`, `Home page & weekly hymns`?",
-      "why": "High betweenness centrality (0.130) - this node is a cross-community bridge."
+      "question": "Why does `GoldenLight()` connect `Grace light effect (home film)` to `Home page & weekly hymns`?",
+      "why": "High betweenness centrality (0.139) - this node is a cross-community bridge."
     },
     {
       "type": "bridge_node",
-      "question": "Why does `Harmony()` connect `Four-part Amen (home interaction)` to `Home page & weekly hymns`?",
-      "why": "High betweenness centrality (0.055) - this node is a cross-community bridge."
+      "question": "Why does `site` connect `Site shell (layout, header, footer, tab bar, nav, site data)` to `About & join pages`, `Weekly hymns page (audio)`, `Notices`, `Home page & weekly hymns`?",
+      "why": "High betweenness centrality (0.131) - this node is a cross-community bridge."
+    },
+    {
+      "type": "bridge_node",
+      "question": "Why does `SectionHeading()` connect `About & join pages` to `Scores library (Supabase)`, `Home page & weekly hymns`?",
+      "why": "High betweenness centrality (0.040) - this node is a cross-community bridge."
     },
     {
       "type": "verify_inferred",
@@ -258,12 +249,12 @@
     {
       "type": "isolated_nodes",
       "question": "What connects `Leader`, `Part`, `NavItem` to the rest of the system?",
-      "why": "34 weakly-connected nodes found - possible documentation gaps or missing edges."
+      "why": "31 weakly-connected nodes found - possible documentation gaps or missing edges."
     },
     {
       "type": "low_cohesion",
-      "question": "Should `Choir film (home hero)` be split into smaller, more focused modules?",
-      "why": "Cohesion score 0.1380952380952381 - nodes in this community are weakly interconnected."
+      "question": "Should `Notices` be split into smaller, more focused modules?",
+      "why": "Cohesion score 0.13852813852813853 - nodes in this community are weakly interconnected."
     },
     {
       "type": "low_cohesion",

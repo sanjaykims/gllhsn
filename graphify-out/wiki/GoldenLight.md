@@ -2,7 +2,7 @@
 
 > God node · 15 connections · `src/components/GoldenLight.tsx`
 
-**Community:** [Choir film (home hero)](Choir_film_home_hero.md)
+**Community:** [Grace light effect (home film)](Grace_light_effect_home_film.md)
 
 ## Connections by Relation
 
@@ -15,7 +15,7 @@
 - frame() `EXTRACTED`
 - local() `EXTRACTED`
 - faceDim() `EXTRACTED`
-- [start()](start.md) `EXTRACTED`
+- start() `EXTRACTED`
 - stop() `EXTRACTED`
 
 ### imports
