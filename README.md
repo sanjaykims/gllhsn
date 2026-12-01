@@ -121,7 +121,8 @@ of their stoles, and clean sanctuary white.
   so every member is visible. The film is cut from the 2026-11-29 service
   with the burned-in lyrics removed by AI inpainting (LaMa); no text is laid
   over the singers. The film is graded bright and warm with a soft glow, so
-  the choir looks bathed in light.
+  the choir looks bathed in light, and a slow diagonal 3D camera move is
+  rendered from an AI depth map (MiDaS), keeping every singer in frame.
 - **Motion:** one entrance animation in the home header band. The film is a
   silent loop (`public/media/choir-loop.*`) with "grace overflowing from the
   choir's praise" drawn over it (`GoldenLight`): light rays from above that
