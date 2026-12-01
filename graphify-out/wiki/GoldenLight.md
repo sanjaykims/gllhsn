@@ -15,7 +15,7 @@
 - frame() `EXTRACTED`
 - local() `EXTRACTED`
 - faceDim() `EXTRACTED`
-- start() `EXTRACTED`
+- [start()](start.md) `EXTRACTED`
 - stop() `EXTRACTED`
 
 ### imports

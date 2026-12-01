@@ -74,6 +74,11 @@ h3 {
   Type ladder (five steps): 13 label · 16 body · 20 lead · 28 section ·
   display (clamp up to 96). Display is medium weight; size does the work.
 */
+.t-display,
+.t-title,
+.t-section {
+  font-family: var(--font-serif);
+}
 .t-display {
   font-size: clamp(3rem, 10vw, 6rem);
   line-height: 1.04;
@@ -131,6 +136,16 @@ h3 {
 /* On the ink bands (home top band, footer) burgundy is 1.4:1 — use paper. */
 .on-dark :focus-visible {
   outline-color: var(--canvas);
+}
+
+/* Scroll reveal (see Reveal.tsx): only content below the fold waits. */
+.reveal {
+  transition: opacity 0.9s cubic-bezier(0.2, 0.7, 0.2, 1),
+    transform 0.9s cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+.reveal-wait {
+  opacity: 0;
+  transform: translateY(28px);
 }
 
 /* One orchestrated entrance, in the hero only. */

@@ -19,8 +19,8 @@
 
 ## Relationships
 
-- [Notices](Notices.md) (4 shared connections)
-- [About & join pages](About_&_join_pages.md) (2 shared connections)
+- [About & join pages](About_&_join_pages.md) (4 shared connections)
+- [Videos](Videos.md) (2 shared connections)
 
 ## Source Files
 

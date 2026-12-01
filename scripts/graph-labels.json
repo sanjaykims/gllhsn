@@ -15,5 +15,6 @@
   "src/app/gallery/page.tsx": "Gallery",
   "docs/weekly-audio-upload.md": "Docs: weekly upload guide",
   "README.md": "Docs: README",
-  "src/components/GoldenLight.tsx": "Grace light effect (home film)"
+  "src/components/GoldenLight.tsx": "Grace light effect (home film)",
+  "src/components/Harmony.tsx": "Four-part Amen (home interaction)"
 }

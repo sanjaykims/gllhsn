@@ -112,9 +112,9 @@ Everything else is space and thin lines, so the choir film carries the colour.
   and the current page. `--mist #eef2f3` is a faint ink tint for hover and
   loading states only. Sections are separated by space and thin lines, not
   colour fills or shadowed cards.
-- **Type:** Pretendard for everything (self-hosted in `src/app/fonts/pretendard/`,
-  OFL) at weights 400/500/600. Noto Serif KR (myeongjo) is used only for
-  Scripture (`.scripture`).
+- **Type:** Pretendard for body text (self-hosted in `src/app/fonts/pretendard/`,
+  OFL) at weights 400/500/600. Noto Serif KR (myeongjo) for titles
+  (`.t-display`, `.t-title`, `.t-section`) and Scripture (`.scripture`).
 - **Type ladder:** 13 label (`.t-label`) · 16 body · 20 lead (`.t-lead`) ·
   28 section (`.t-section`) · page title (`.t-title`) · home title
   (`.t-display`). Use these steps rather than adding new sizes.
@@ -134,6 +134,12 @@ Everything else is space and thin lines, so the choir film carries the colour.
   wave. One big moment plays at a time and the band where the faces are is
   kept dimmer. The pause button stops the film and the light; reduced motion
   and data saving get the still photo and no animation.
+- **Home page interactions:** the verse (Psalm 150:6) lights up word by word
+  as it scrolls past (`VerseScroll`); four voice-part strings sound their
+  note while pressed and "네 파트로 아멘 듣기" sings a four-part Amen with
+  Web Audio (`Harmony`, sound only after a press); a live countdown to the
+  next rehearsal in Korea time (`NextGathering`); sections below the fold
+  fade up as they arrive (`Reveal`). The invitation sits on a burgundy band.
 - **Mobile:** below 640px a bottom tab bar (`TabBar`) replaces the header
   menu, and the layout keeps clear of the iPhone home indicator and notch.
 - **Link previews:** `src/app/opengraph-image.jpg` (a photo of the choir).

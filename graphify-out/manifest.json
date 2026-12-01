@@ -60,9 +60,9 @@
     "semantic_hash": ""
   },
   "src/app/page.tsx": {
-    "mtime": 1796109005.7349577,
-    "seen": 1796109204.1393168,
-    "ast_hash": "718b70aa87f349bfd8a65040ee99001c",
+    "mtime": 1796109847.5710964,
+    "seen": 1796109902.1724393,
+    "ast_hash": "498215a36520c1389c06103cce3483d0",
     "semantic_hash": ""
   },
   "src/app/scores/page.tsx": {
@@ -180,9 +180,9 @@
     "semantic_hash": "79c903d0890e6bf6503992b62541cb03"
   },
   "README.md": {
-    "mtime": 1796108814.4160042,
-    "seen": 1796109204.1393607,
-    "ast_hash": "0f63ddd6b5cdb43adf2c2b6f46798f50",
+    "mtime": 1796109885.8093798,
+    "seen": 1796109902.1724586,
+    "ast_hash": "d6fb001e97d56ae391e26a270491a4df",
     "semantic_hash": ""
   },
   "docs/weekly-audio-upload.md": {
@@ -219,6 +219,30 @@
     "mtime": 1796109005.7372468,
     "seen": 1796109204.1393433,
     "ast_hash": "7005bb12ef73ac83081548117688645f",
+    "semantic_hash": ""
+  },
+  "src/components/Harmony.tsx": {
+    "mtime": 1796109885.808859,
+    "seen": 1796109902.1724465,
+    "ast_hash": "059b5eb60e7215f8d187ee212a01a455",
+    "semantic_hash": ""
+  },
+  "src/components/NextGathering.tsx": {
+    "mtime": 1796109755.6043055,
+    "seen": 1796109902.172448,
+    "ast_hash": "d075dc9d19bfac278f331f3e468933c7",
+    "semantic_hash": ""
+  },
+  "src/components/Reveal.tsx": {
+    "mtime": 1796109755.6010628,
+    "seen": 1796109902.1724494,
+    "ast_hash": "1f24ab6d66821c9c9237d56282f57df8",
+    "semantic_hash": ""
+  },
+  "src/components/VerseScroll.tsx": {
+    "mtime": 1796109755.6009297,
+    "seen": 1796109902.1724524,
+    "ast_hash": "32d951109e4f84fe164b9cf47822f3c5",
     "semantic_hash": ""
   }
 }
