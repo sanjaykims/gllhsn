@@ -11,21 +11,21 @@ export default function Header() {
   const [open, setOpen] = useState(false);
 
   return (
-    <header className="sticky top-0 z-50 border-b border-rule bg-paper">
-      <div className="mx-auto flex max-w-6xl items-center justify-between gap-6 px-5 py-3.5">
+    <header className="sticky top-0 z-50 border-b border-line/70 bg-canvas/95 backdrop-blur-sm supports-[backdrop-filter]:bg-canvas/85">
+      <div className="mx-auto flex h-16 max-w-6xl items-center justify-between gap-6 px-5">
         <Link
           href="/"
           onClick={() => setOpen(false)}
-          className="group flex items-baseline gap-3"
+          className="group flex items-baseline gap-2.5"
         >
-          <span className="font-myeongjo text-xl font-bold text-ink transition-colors group-hover:text-wine">
+          <span className="text-lg font-semibold tracking-[-0.02em] text-ink transition-colors group-hover:text-stole">
             {site.choirName}
           </span>
-          <span className="text-xs text-ink-2">{site.churchName}</span>
+          <span className="text-[13px] text-ink-2">{site.churchName}</span>
         </Link>
 
         <nav aria-label="주요 메뉴" className="hidden lg:block">
-          <ul className="flex items-center gap-6">
+          <ul className="flex items-center gap-1">
             {navItems.map((item) => {
               const active = pathname === item.href;
               return (
@@ -33,10 +33,10 @@ export default function Header() {
                   <Link
                     href={item.href}
                     aria-current={active ? "page" : undefined}
-                    className={`whitespace-nowrap border-b py-1 text-[15px] transition-colors ${
+                    className={`block whitespace-nowrap rounded-full px-3.5 py-1.5 text-[15px] transition-colors ${
                       active
-                        ? "border-wine font-semibold text-wine"
-                        : "border-transparent text-ink hover:border-ink"
+                        ? "bg-celadon-soft font-semibold text-celadon-deep"
+                        : "text-ink-2 hover:text-ink"
                     }`}
                   >
                     {item.label}
@@ -53,7 +53,7 @@ export default function Header() {
           aria-expanded={open}
           aria-controls="tablet-menu"
           onClick={() => setOpen((v) => !v)}
-          className="hidden h-10 items-center gap-2 border border-ink px-3 text-sm font-medium text-ink transition-colors hover:bg-ink hover:text-paper sm:flex lg:hidden"
+          className="hidden h-10 items-center rounded-md border border-line px-4 text-sm font-medium text-ink transition-colors hover:border-ink sm:flex lg:hidden"
         >
           {open ? "닫기" : "메뉴"}
         </button>
@@ -63,19 +63,19 @@ export default function Header() {
         <nav
           id="tablet-menu"
           aria-label="주요 메뉴"
-          className="border-t border-rule bg-paper lg:hidden"
+          className="border-t border-line bg-canvas lg:hidden"
         >
-          <ul className="mx-auto grid max-w-6xl grid-cols-2 px-5 py-2">
+          <ul className="mx-auto grid max-w-6xl grid-cols-2 gap-x-8 px-5 py-3">
             {navItems.map((item) => {
               const active = pathname === item.href;
               return (
-                <li key={item.href} className="border-b border-rule last:border-0 [&:nth-last-child(2)]:border-0">
+                <li key={item.href}>
                   <Link
                     href={item.href}
                     onClick={() => setOpen(false)}
                     aria-current={active ? "page" : undefined}
-                    className={`block py-3 text-[15px] ${
-                      active ? "font-semibold text-wine" : "text-ink hover:text-wine"
+                    className={`block py-3 text-base ${
+                      active ? "font-semibold text-stole" : "text-ink hover:text-stole"
                     }`}
                   >
                     {item.label}

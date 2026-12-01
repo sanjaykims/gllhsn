@@ -38,10 +38,11 @@ http://localhost:3000 에서 확인할 수 있습니다.
 
 ## 디자인
 
-방향: **찬송가 × 성가대 가운** — 인쇄된 찬송가/주보처럼, 색은 대원들이 실제로 입는 가운에서 가져왔습니다.
+방향: **성전의 오전** — 색은 주일 예배 성가대석에서 가져왔습니다. 대원들 뒤 성전 벽의 청자색, 영대의 버건디, 깨끗한 흰색.
 
-- 색 (`src/app/globals.css`의 `:root`): 아이보리 종이 `--paper #f6f1e9`, 찬송가 먹색 `--ink #1f1a1b`, 영대 버건디 `--wine #6e2434`. 비율은 종이 60 · 먹 30 · 버건디 10 — 버건디는 숫자, 링크, 페이지당 한 개의 주요 버튼, 홈의 시편 띠에만 씁니다.
-- 글꼴: 제목은 Noto Serif KR(명조, `@fontsource-variable/noto-serif-kr`), 본문은 Pretendard(`src/app/fonts/pretendard/`에 자체 호스팅, OFL).
-- 시그니처: 섹션 머리의 이중 괘선(`.rule-double`), 목차식 점선 리더(`.leader`), 버건디 명조 숫자(`.numeral`).
-- 모션: 홈 상단 제목/영상의 한 번의 등장 애니메이션만. 홈 영상은 무음 반복(`public/media/choir-loop.*`)이며 '움직임 줄이기'/데이터 절약 설정이면 정지 사진만 보여주고, 멈춤 버튼이 있습니다.
+- 색 (`src/app/globals.css`의 `:root`): 바탕 `--canvas #f7f9f8`, 청자 `--celadon #a9cbcf` / `--celadon-soft #e4eff0`, 영대 버건디 `--stole #6b2233`, 먹색 `--ink #17181c`, 밤 `--night #121316`(푸터). 넓은 면은 청자만 쓰고, 버건디는 페이지의 주요 버튼·숫자·현재 위치에만 씁니다.
+- 글꼴: 모든 글은 Pretendard 한 가지(`src/app/fonts/pretendard/`에 자체 호스팅, OFL)로, 굵기는 400/500/600만 씁니다. 명조(Noto Serif KR)는 성경 말씀(`.scripture`)에만 씁니다.
+- 글자 크기 단계: 13 라벨(`.t-label`) · 16 본문 · 20 리드(`.t-lead`) · 28 섹션(`.t-section`) · 페이지 제목(`.t-title`) · 홈 제목(`.t-display`). 새 크기를 만들지 말고 이 단계를 쓰세요.
+- 시그니처: 홈 첫 화면 전체에 성가대 영상을 깔고 그 위에 이름을 크게 얹은 장면.
+- 모션: 홈 첫 화면 글자의 한 번의 등장 애니메이션만. 영상은 무음 반복(`public/media/choir-loop.*`)이며 '움직임 줄이기'/데이터 절약 설정이면 정지 사진만 보여주고, 멈춤 버튼이 있습니다.
 - 공유 미리보기 이미지: `src/app/opengraph-image.jpg` (성가대 사진).

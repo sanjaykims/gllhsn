@@ -72,9 +72,9 @@ export default function TabBar() {
       {moreOpen && (
         <div
           id="more-menu"
-          className="fixed inset-x-0 bottom-[calc(53px+env(safe-area-inset-bottom))] z-50 border-t border-ink bg-paper sm:hidden"
+          className="fixed inset-x-0 bottom-[calc(53px+env(safe-area-inset-bottom))] z-50 rounded-t-2xl border-t border-line bg-canvas shadow-[0_-12px_32px_-16px_rgb(23_24_28_/0.25)] sm:hidden"
         >
-          <ul className="divide-y divide-rule px-5">
+          <ul className="divide-y divide-line px-5">
             {moreItems.map((item) => (
               <li key={item.href}>
                 <Link
@@ -82,7 +82,7 @@ export default function TabBar() {
                   onClick={() => setMoreOpen(false)}
                   aria-current={pathname === item.href ? "page" : undefined}
                   className={`block py-3.5 text-base ${
-                    pathname === item.href ? "font-semibold text-wine" : "text-ink active:text-wine"
+                    pathname === item.href ? "font-semibold text-stole" : "text-ink active:text-stole"
                   }`}
                 >
                   {item.label}
@@ -95,7 +95,7 @@ export default function TabBar() {
 
       <nav
         aria-label="주요 메뉴"
-        className="fixed inset-x-0 bottom-0 z-50 border-t border-rule bg-paper pb-[env(safe-area-inset-bottom)] sm:hidden"
+        className="fixed inset-x-0 bottom-0 z-50 border-t border-line bg-canvas pb-[env(safe-area-inset-bottom)] sm:hidden"
       >
         <ul className="flex items-stretch justify-around">
           {primaryTabs.map((tab) => {
@@ -106,7 +106,7 @@ export default function TabBar() {
                   href={tab.href}
                   aria-current={active ? "page" : undefined}
                   className={`flex min-h-[52px] flex-col items-center justify-center gap-0.5 border-t-2 py-1.5 transition-colors ${
-                    active ? "border-wine text-wine" : "border-transparent text-ink-2"
+                    active ? "border-stole text-stole" : "border-transparent text-ink-2"
                   }`}
                 >
                   <svg viewBox="0 0 24 24" width={24} height={24} aria-hidden>
@@ -125,7 +125,7 @@ export default function TabBar() {
               aria-controls="more-menu"
               onClick={() => setMoreOpen((v) => !v)}
               className={`flex min-h-[52px] w-full flex-col items-center justify-center gap-0.5 border-t-2 py-1.5 transition-colors ${
-                moreOpen || moreActive ? "border-wine text-wine" : "border-transparent text-ink-2"
+                moreOpen || moreActive ? "border-stole text-stole" : "border-transparent text-ink-2"
               }`}
             >
               <svg

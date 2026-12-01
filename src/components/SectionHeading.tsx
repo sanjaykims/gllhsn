@@ -1,6 +1,6 @@
 import Link from "next/link";
 
-/** Section head in the hymnal style: double rule, myeongjo title, optional link. */
+/** Section head: a plain title, an optional line under it, an optional link. */
 export default function SectionHeading({
   title,
   description,
@@ -13,25 +13,25 @@ export default function SectionHeading({
   id?: string;
 }) {
   return (
-    <div className="rule-double pt-5">
+    <div>
       <div className="flex flex-wrap items-baseline justify-between gap-x-6 gap-y-2">
-        <h2
-          id={id}
-          className="font-myeongjo text-2xl font-bold text-ink sm:text-[1.75rem]"
-        >
+        <h2 id={id} className="t-section text-ink">
           {title}
         </h2>
         {action && (
           <Link
             href={action.href}
-            className="border-b border-wine/40 pb-0.5 text-sm font-medium text-wine transition-colors hover:border-wine"
+            className="group inline-flex items-center gap-1 text-[15px] font-medium text-stole"
           >
             {action.label}
+            <span aria-hidden className="transition-transform group-hover:translate-x-0.5">
+              →
+            </span>
           </Link>
         )}
       </div>
       {description && (
-        <p className="mt-2 max-w-xl text-[15px] text-ink-2">{description}</p>
+        <p className="mt-2 max-w-xl text-base text-ink-2">{description}</p>
       )}
     </div>
   );

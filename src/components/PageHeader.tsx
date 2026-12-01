@@ -1,4 +1,4 @@
-/** Title block for inner pages: the page's one h1, set like a hymnal section opener. */
+/** Title block for inner pages: the page's one h1 on a quiet celadon wash. */
 export default function PageHeader({
   title,
   description,
@@ -7,15 +7,13 @@ export default function PageHeader({
   description?: string;
 }) {
   return (
-    <header className="mx-auto max-w-6xl px-5 pb-10 pt-12 sm:pt-16">
-      <h1 className="font-myeongjo text-4xl font-extrabold leading-tight text-ink sm:text-5xl">
-        {title}
-      </h1>
-      {description && (
-        <p className="mt-4 max-w-xl text-base text-ink-2 sm:text-lg">
-          {description}
-        </p>
-      )}
+    <header className="mb-14 bg-gradient-to-b from-celadon-soft to-canvas">
+      <div className="mx-auto max-w-6xl px-5 pb-6 pt-16 sm:pt-24">
+        <h1 className="t-title text-ink">{title}</h1>
+        {description && (
+          <p className="t-lead mt-5 max-w-2xl text-ink-2">{description}</p>
+        )}
+      </div>
     </header>
   );
 }

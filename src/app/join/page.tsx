@@ -41,15 +41,15 @@ export default function JoinPage() {
       <div className="mx-auto grid max-w-6xl gap-16 px-5 lg:grid-cols-[1.4fr_1fr]">
         <section aria-labelledby="steps">
           <SectionHeading id="steps" title="함께하는 순서" />
-          <ol className="mt-4">
+          <ol className="mt-6 border-t border-ink">
             {steps.map((s, i) => (
-              <li key={s.title} className="flex gap-5 border-b border-rule py-5">
-                <span className="numeral w-8 shrink-0 text-3xl font-bold leading-none">
+              <li key={s.title} className="flex gap-5 border-b border-line py-6">
+                <span className="num flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-stole text-base font-semibold text-canvas">
                   {i + 1}
                 </span>
                 <div>
-                  <p className="font-myeongjo text-lg font-bold">{s.title}</p>
-                  <p className="mt-1 text-[15px] text-ink-2">{s.desc}</p>
+                  <p className="text-lg font-semibold">{s.title}</p>
+                  <p className="mt-1 text-base text-ink-2">{s.desc}</p>
                 </div>
               </li>
             ))}
@@ -57,32 +57,32 @@ export default function JoinPage() {
         </section>
 
         <aside aria-labelledby="contact" className="lg:pt-0">
-          <div className="bg-wine p-7 text-paper sm:p-8">
-            <h2 id="contact" className="font-myeongjo text-xl font-bold">
+          <div className="rounded-2xl bg-celadon-soft p-7 text-ink sm:p-8 lg:sticky lg:top-24">
+            <h2 id="contact" className="text-xl font-semibold">
               문의
             </h2>
-            <dl className="mt-5 space-y-3 text-[15px]">
+            <dl className="mt-5 space-y-3 text-base">
               <div>
-                <dt className="text-paper/70">연습 장소</dt>
-                <dd>{site.rehearsal.place}</dd>
+                <dt className="text-ink-2">연습 장소</dt>
+                <dd className="font-medium">{site.rehearsal.place}</dd>
               </div>
               <div>
-                <dt className="text-paper/70">연습 시간</dt>
-                <dd>
+                <dt className="text-ink-2">연습 시간</dt>
+                <dd className="font-medium">
                   {site.rehearsal.day}, {site.rehearsal.time}
                 </dd>
               </div>
               {leader && (
                 <div>
-                  <dt className="text-paper/70">{leader.role}</dt>
-                  <dd>{leader.name}</dd>
+                  <dt className="text-ink-2">{leader.role}</dt>
+                  <dd className="font-medium">{leader.name}</dd>
                 </div>
               )}
               {site.contactEmail && (
                 <div>
-                  <dt className="text-paper/70">이메일</dt>
-                  <dd>
-                    <a href={`mailto:${site.contactEmail}`} className="underline underline-offset-4">
+                  <dt className="text-ink-2">이메일</dt>
+                  <dd className="font-medium">
+                    <a href={`mailto:${site.contactEmail}`} className="underline underline-offset-4 text-stole">
                       {site.contactEmail}
                     </a>
                   </dd>
@@ -94,7 +94,7 @@ export default function JoinPage() {
                 href={site.kakaoChannel}
                 target="_blank"
                 rel="noreferrer"
-                className="mt-6 inline-block bg-paper px-5 py-2.5 text-[15px] font-semibold text-wine transition-colors hover:bg-paper-2"
+                className="mt-6 inline-flex h-12 items-center rounded-md bg-stole px-6 text-base font-semibold text-canvas transition-colors hover:bg-stole-deep"
               >
                 카카오톡으로 문의하기
               </a>

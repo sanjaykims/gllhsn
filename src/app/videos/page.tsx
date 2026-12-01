@@ -22,7 +22,7 @@ export default function VideosPage() {
           <div className="grid grid-cols-1 gap-x-10 gap-y-14 md:grid-cols-2">
             {videos.map((v) => (
               <figure key={v.id}>
-                <div className="aspect-video w-full bg-paper-2">
+                <div className="aspect-video w-full overflow-hidden rounded-xl bg-celadon-soft">
                   <iframe
                     className="h-full w-full"
                     src={`https://www.youtube.com/embed/${v.youtubeId}`}
@@ -32,10 +32,10 @@ export default function VideosPage() {
                     allowFullScreen
                   />
                 </div>
-                <figcaption className="mt-3 border-t border-ink pt-3">
-                  <p className="font-myeongjo text-lg font-bold">{v.title}</p>
+                <figcaption className="mt-3 pt-1">
+                  <p className="text-lg font-bold">{v.title}</p>
                   <p className="text-sm text-ink-2">{v.date}</p>
-                  {v.description && <p className="mt-1 text-[15px] text-ink-2">{v.description}</p>}
+                  {v.description && <p className="mt-1 text-base text-ink-2">{v.description}</p>}
                 </figcaption>
               </figure>
             ))}
