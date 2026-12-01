@@ -22,7 +22,7 @@ export default function VideosPage() {
           <div className="grid grid-cols-1 gap-x-10 gap-y-14 md:grid-cols-2">
             {videos.map((v) => (
               <figure key={v.id}>
-                <div className="aspect-video w-full overflow-hidden rounded-xl bg-celadon-soft">
+                <div className="aspect-video w-full overflow-hidden rounded-md bg-mist">
                   <iframe
                     className="h-full w-full"
                     src={`https://www.youtube.com/embed/${v.youtubeId}`}

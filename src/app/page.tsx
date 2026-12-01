@@ -27,7 +27,7 @@ export default function Home() {
         comes straight after the name so the choir is on the first screen; on
         wide screens the verse and actions move up beside the name.
       */}
-      <section className="relative grid overflow-hidden bg-night text-canvas lg:grid-cols-[1fr_minmax(0,36rem)_minmax(0,36rem)_1fr]">
+      <section className="on-dark relative grid overflow-hidden bg-night text-canvas lg:grid-cols-[1fr_minmax(0,36rem)_minmax(0,36rem)_1fr]">
         <div className="px-5 pb-7 pt-10 sm:pb-10 sm:pt-16 lg:col-start-2 lg:row-start-1">
           <p className="rise t-label text-canvas/70">
             {site.churchName} · {site.service}
@@ -45,12 +45,12 @@ export default function Home() {
         >
           <blockquote>
             <p className="scripture text-xl leading-relaxed text-canvas">{site.tagline}</p>
-            <footer className="mt-1 text-[13px] text-canvas/60">{site.verseRef}</footer>
+            <footer className="mt-1 text-sm text-canvas/75">{site.verseRef}</footer>
           </blockquote>
           <div className="grid grid-cols-2 gap-3 sm:flex sm:flex-wrap">
             <Link
               href="/audio"
-              className="inline-flex h-12 items-center justify-center rounded-md bg-canvas px-5 text-base font-semibold text-ink transition-colors hover:bg-celadon-soft active:bg-celadon-soft sm:px-6"
+              className="inline-flex h-12 items-center justify-center rounded-md bg-canvas px-5 text-base font-semibold text-ink transition-colors hover:bg-mist active:bg-mist sm:px-6"
             >
               이번 주 찬양 듣기
             </Link>
@@ -64,27 +64,24 @@ export default function Home() {
         </div>
       </section>
 
-      {/* This week's praise, on the chancel's celadon. */}
+      {/* This week's praise, between thin rules. */}
       {latestTrack && (
-        <section aria-labelledby="this-week" className="bg-celadon-soft">
+        <section aria-labelledby="this-week" className="border-b border-line">
           <div className="mx-auto grid max-w-6xl gap-8 px-5 py-14 sm:gap-10 sm:py-24 lg:grid-cols-[1fr_1.15fr] lg:items-center lg:gap-16">
             <div>
-              <p id="this-week" className="t-label text-celadon-deep">
+              <p id="this-week" className="t-label text-ink-2">
                 이번 주 찬양
               </p>
               <p className="t-title mt-3 text-ink sm:mt-4">{latestTrack.title}</p>
               <p className="num mt-3 text-base text-ink-2">{latestTrack.dateLabel} 주일</p>
               <Link
                 href="/audio"
-                className="group -my-2 mt-4 inline-flex min-h-11 items-center gap-1 py-2 text-[15px] font-medium text-stole sm:mt-6"
+                className="-my-2 mt-4 inline-flex min-h-11 items-center py-2 text-[15px] font-medium text-stole underline decoration-stole/60 decoration-[1.5px] underline-offset-4 transition-colors hover:decoration-stole sm:mt-6"
               >
                 지난 찬양 {audioTracks.length - 1}곡 더 듣기
-                <span aria-hidden className="transition-transform group-hover:translate-x-0.5">
-                  →
-                </span>
               </Link>
             </div>
-            <div className="overflow-hidden rounded-xl bg-canvas shadow-[0_24px_48px_-28px_rgb(47_82_87/0.45)]">
+            <div className="overflow-hidden rounded-md border border-line bg-canvas">
               <SoundCloudPlayer
                 url={latestTrack.soundcloudUrl}
                 title={latestTrack.title}
@@ -98,7 +95,7 @@ export default function Home() {
       {/* When and where. */}
       <section aria-labelledby="gather" className="mx-auto max-w-6xl px-5 pt-16 sm:pt-24">
         <SectionHeading id="gather" title="모임 안내" />
-        <dl className="mt-6 grid grid-cols-2 gap-px overflow-hidden rounded-xl border border-line bg-line sm:mt-10 lg:grid-cols-4">
+        <dl className="mt-6 grid grid-cols-2 gap-px overflow-hidden border-y border-line bg-line sm:mt-10 lg:grid-cols-4">
           {schedule.map((row) => (
             <div key={row.label} className="bg-canvas p-4 sm:p-6">
               <dt className="t-label text-ink-2">{row.label}</dt>
@@ -119,7 +116,7 @@ export default function Home() {
           <ul className="mt-8 border-t border-ink">
             {recentNotices.map((n) => (
               <li key={n.id} className="flex items-baseline gap-4 border-b border-line py-4">
-                <span className="shrink-0 text-sm font-semibold text-stole">{n.category}</span>
+                <span className="shrink-0 text-sm font-semibold text-ink">{n.category}</span>
                 <span className="min-w-0 flex-1 font-medium">{n.title}</span>
                 <span className="num shrink-0 text-sm text-ink-2">{n.date}</span>
               </li>
@@ -129,29 +126,23 @@ export default function Home() {
       )}
 
       <section aria-labelledby="invite" className="mx-auto max-w-6xl px-5 pt-16 sm:pt-24">
-        <div className="grid gap-10 rounded-2xl bg-stole px-6 py-10 text-canvas sm:px-12 sm:py-16 lg:grid-cols-[1.2fr_1fr] lg:items-end">
-          <div>
-            <h2 id="invite" className="t-section text-canvas">
-              함께 찬양해요
-            </h2>
-            <p className="t-lead mt-4 max-w-lg text-canvas/80">
+        <div className="border-t border-ink pt-8 sm:pt-10 lg:grid lg:grid-cols-[1fr_1.2fr] lg:gap-16">
+          <h2 id="invite" className="t-title text-ink">
+            함께 찬양해요
+          </h2>
+          <div className="mt-4 lg:mt-0">
+            <p className="t-lead max-w-lg text-ink-2">
               {site.churchName} 성도라면 누구나 함께하실 수 있습니다. 주일 점심식사 후{" "}
               {site.rehearsal.place}로 오세요.
             </p>
+            <p className="mt-3 text-base text-ink-2">{parts.map((p) => p.name).join(" · ")}</p>
             <Link
               href="/join"
-              className="mt-7 inline-flex h-12 items-center rounded-md bg-canvas px-6 text-base font-semibold text-stole transition-colors hover:bg-celadon-soft active:bg-celadon-soft sm:mt-8"
+              className="mt-7 inline-flex h-12 items-center rounded-md bg-stole px-6 text-base font-semibold text-canvas transition-colors hover:bg-stole-deep active:bg-stole-deep"
             >
               새가족 안내 보기
             </Link>
           </div>
-          <ul aria-label="파트" className="grid grid-cols-2 gap-px overflow-hidden rounded-xl bg-canvas/15">
-            {parts.map((p) => (
-              <li key={p.name} className="bg-stole-deep/60 px-4 py-3 text-base font-medium sm:px-5 sm:py-4 sm:text-lg">
-                {p.name}
-              </li>
-            ))}
-          </ul>
         </div>
       </section>
     </>

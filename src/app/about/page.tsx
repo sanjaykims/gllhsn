@@ -54,15 +54,9 @@ export default function AboutPage() {
           title="파트 구성"
           description={hasCounts ? `전체 대원 ${totalMembers}명` : "네 파트가 함께 화음을 이룹니다."}
         />
-        <ol className="mt-8 grid grid-cols-2 gap-3 sm:grid-cols-4">
-          {parts.map((p) => (
-            <li key={p.name} className="rounded-xl bg-celadon-soft px-6 py-7">
-              <p className="text-2xl font-semibold tracking-[-0.02em]">{p.name}</p>
-              {hasCounts && <p className="mt-1 text-sm text-ink-2">{p.count}명</p>}
-              {p.leader && <p className="mt-1 text-sm text-ink-2">파트장 {p.leader}</p>}
-            </li>
-          ))}
-        </ol>
+        <p className="mt-6 text-2xl font-semibold tracking-[-0.02em] text-ink">
+          {parts.map((p) => (hasCounts ? `${p.name} ${p.count}명` : p.name)).join(" · ")}
+        </p>
       </section>
     </>
   );

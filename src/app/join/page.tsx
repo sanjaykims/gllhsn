@@ -44,7 +44,7 @@ export default function JoinPage() {
           <ol className="mt-6 border-t border-ink">
             {steps.map((s, i) => (
               <li key={s.title} className="flex gap-5 border-b border-line py-6">
-                <span className="num flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-stole text-base font-semibold text-canvas">
+                <span className="num flex h-9 w-9 shrink-0 items-center justify-center rounded-full border border-ink text-base font-semibold text-ink">
                   {i + 1}
                 </span>
                 <div>
@@ -57,7 +57,7 @@ export default function JoinPage() {
         </section>
 
         <aside aria-labelledby="contact" className="lg:pt-0">
-          <div className="rounded-2xl bg-celadon-soft p-7 text-ink sm:p-8 lg:sticky lg:top-24">
+          <div className="border-t border-ink pt-6 text-ink lg:sticky lg:top-24">
             <h2 id="contact" className="text-xl font-semibold">
               문의
             </h2>

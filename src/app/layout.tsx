@@ -29,7 +29,7 @@ export const metadata: Metadata = {
 };
 
 export const viewport: Viewport = {
-  themeColor: "#f7f9f8",
+  themeColor: "#fbfcfc",
   // Lets env(safe-area-inset-*) report the iPhone home indicator, which the
   // mobile tab bar pads for.
   viewportFit: "cover",

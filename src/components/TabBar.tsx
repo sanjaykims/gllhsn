@@ -72,7 +72,7 @@ export default function TabBar() {
       {moreOpen && (
         <div
           id="more-menu"
-          className="fixed inset-x-0 bottom-[calc(53px+env(safe-area-inset-bottom))] z-50 rounded-t-2xl border-t border-line bg-canvas shadow-[0_-12px_32px_-16px_rgb(23_24_28_/0.25)] sm:hidden"
+          className="fixed inset-x-0 bottom-[calc(53px+env(safe-area-inset-bottom))] z-50 rounded-t-2xl border-t border-line bg-canvas sm:hidden"
         >
           <ul className="divide-y divide-line px-5">
             {moreItems.map((item) => (

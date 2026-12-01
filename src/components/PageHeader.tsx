@@ -1,4 +1,4 @@
-/** Title block for inner pages: the page's one h1 on a quiet celadon wash. */
+/** Title block for inner pages: the page's one h1 above a thin rule. */
 export default function PageHeader({
   title,
   description,
@@ -7,7 +7,7 @@ export default function PageHeader({
   description?: string;
 }) {
   return (
-    <header className="mb-14 bg-gradient-to-b from-celadon-soft to-canvas">
+    <header className="mb-12 border-b border-line">
       <div className="mx-auto max-w-6xl px-5 pb-6 pt-16 sm:pt-24">
         <h1 className="t-title text-ink">{title}</h1>
         {description && (

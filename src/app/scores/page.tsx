@@ -112,7 +112,7 @@ export default function ScoresPage() {
   }
 
   const field =
-    "mt-1.5 w-full rounded-md border border-line bg-canvas px-3 py-2.5 text-base text-ink placeholder:text-ink-2/60 transition-colors hover:border-ink-2 focus:border-stole focus:outline-none focus-visible:outline-2 focus-visible:outline-offset-0 focus-visible:outline-stole";
+    "mt-1.5 w-full rounded-md border border-ink-2/70 bg-canvas px-3 py-2.5 text-base text-ink placeholder:text-ink-2 transition-colors hover:border-ink-2 focus:border-stole focus:outline-none focus-visible:outline-2 focus-visible:outline-offset-0 focus-visible:outline-stole";
   const label = "block text-sm font-medium text-ink";
 
   return (
@@ -139,7 +139,7 @@ export default function ScoresPage() {
             aria-controls="score-form"
             className={`rounded-md px-5 py-2.5 text-base font-semibold transition-colors ${
               showAdd
-                ? "border border-ink text-ink hover:bg-celadon-soft"
+                ? "border border-ink text-ink hover:bg-mist"
                 : "bg-stole text-canvas hover:bg-stole-deep"
             }`}
           >
@@ -151,11 +151,11 @@ export default function ScoresPage() {
           <form
             id="score-form"
             onSubmit={handleAdd}
-            className="mt-6 space-y-5 rounded-xl bg-celadon-soft p-6 sm:p-8"
+            className="mt-6 space-y-5 border-y border-line py-6"
           >
             <div>
               <label htmlFor="score-title" className={label}>
-                제목 <span className="text-stole">*</span>
+                제목 <span className="text-ink">*</span>
               </label>
               <input
                 id="score-title"
@@ -175,7 +175,7 @@ export default function ScoresPage() {
                 type="file"
                 accept="application/pdf,image/*"
                 onChange={(e) => setFile(e.target.files?.[0] ?? null)}
-                className="mt-1.5 w-full text-base file:mr-3 file:rounded-md file:border file:border-ink file:bg-canvas file:px-3 file:py-1.5 file:text-sm file:font-medium file:text-ink hover:file:bg-celadon-soft"
+                className="mt-1.5 w-full text-base file:mr-3 file:rounded-md file:border file:border-ink file:bg-canvas file:px-3 file:py-1.5 file:text-sm file:font-medium file:text-ink hover:file:bg-mist"
               />
             </div>
             <div>
@@ -193,7 +193,7 @@ export default function ScoresPage() {
             </div>
             <div>
               <label htmlFor="score-password" className={label}>
-                비밀번호 <span className="text-stole">*</span>
+                비밀번호 <span className="text-ink">*</span>
               </label>
               <input
                 id="score-password"
@@ -239,7 +239,7 @@ export default function ScoresPage() {
                   return (
                     <li key={row.id} className="border-b border-line py-5">
                       <div className="flex items-baseline gap-4">
-                        <span className="num text-stole w-8 shrink-0 text-lg">{rows.length - i}</span>
+                        <span className="num text-ink-2 w-8 shrink-0 text-lg">{rows.length - i}</span>
                         <div className="min-w-0 flex-1">
                           <p className="text-lg font-semibold">{row.title}</p>
                           {row.file_url && (
@@ -247,7 +247,7 @@ export default function ScoresPage() {
                               href={row.file_url}
                               target="_blank"
                               rel="noreferrer"
-                              className="mt-1 inline-block border-b border-stole/40 pb-0.5 text-sm font-medium text-stole transition-colors hover:border-stole"
+                              className="mt-1 inline-flex min-h-11 items-center text-[15px] font-medium text-stole underline decoration-stole/60 decoration-[1.5px] underline-offset-4 transition-colors hover:decoration-stole"
                             >
                               악보 내려받기 · {row.file_name ?? "파일"}
                             </a>
@@ -256,7 +256,7 @@ export default function ScoresPage() {
                         <button
                           type="button"
                           onClick={() => handleDelete(row.id)}
-                          className="shrink-0 text-sm text-ink-2 underline-offset-4 transition-colors hover:text-stole hover:underline"
+                          className="-my-2 inline-flex min-h-11 shrink-0 items-center px-2 text-[15px] text-ink-2 underline decoration-ink-2/70 underline-offset-4 transition-colors hover:text-stole"
                         >
                           삭제
                         </button>
@@ -264,7 +264,7 @@ export default function ScoresPage() {
                       {embed && (
                         <iframe
                           title={row.title}
-                          className="mt-4 aspect-video w-full overflow-hidden rounded-lg bg-celadon-soft sm:ml-12 sm:w-[calc(100%-3rem)]"
+                          className="mt-4 aspect-video w-full overflow-hidden rounded-md bg-mist sm:ml-12 sm:w-[calc(100%-3rem)]"
                           src={embed}
                           allowFullScreen
                           loading="lazy"

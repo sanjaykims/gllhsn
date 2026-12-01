@@ -1,26 +1,26 @@
 @import "tailwindcss";
 
 /*
-  Design direction: "the sanctuary at eleven" (성전의 오전).
-  Colours are sampled from the choir's own Sunday: the celadon wall of the
-  chancel behind them, the burgundy of their stoles, and clean sanctuary
-  white. Celadon is the only large field; burgundy is the accent and is
-  reserved for the one action, numerals and the current page.
+  Design direction: three colours.
+  - White paper for every page.
+  - Ink teal (sampled from the chancel wall behind the choir, darkened) for
+    all text, the home page's top band and the footer.
+  - Robe burgundy, only for the main action, links and the current page.
+  `mist` is a faint tint of the ink for hover and loading states, never a
+  section fill. Sections are separated by space and thin lines.
 
   Type: one family (Pretendard) for everything the site says, at medium
   weights. Myeongjo appears only for Scripture, so the Word has its own voice.
 */
 :root {
-  --canvas: #f7f9f8;
-  --celadon: #a9cbcf;
-  --celadon-soft: #e4eff0;
-  --celadon-deep: #2f5257;
+  --canvas: #fbfcfc;
+  --mist: #eef2f3;
   --stole: #6b2233;
   --stole-deep: #521827;
-  --ink: #17181c;
-  --ink-2: #555b61;
-  --line: #d9e2e2;
-  --night: #121316;
+  --ink: #0e2a35;
+  --ink-2: #4b6068;
+  --line: #dbe3e4;
+  --night: #0e2a35;
 
   --font-body-stack: "Pretendard Variable", Pretendard, "Apple SD Gothic Neo",
     "Malgun Gothic", system-ui, sans-serif;
@@ -30,9 +30,7 @@
 
 @theme inline {
   --color-canvas: var(--canvas);
-  --color-celadon: var(--celadon);
-  --color-celadon-soft: var(--celadon-soft);
-  --color-celadon-deep: var(--celadon-deep);
+  --color-mist: var(--mist);
   --color-stole: var(--stole);
   --color-stole-deep: var(--stole-deep);
   --color-ink: var(--ink);
@@ -122,14 +120,17 @@ h3 {
 }
 
 ::selection {
-  background: var(--celadon);
+  background: #cdd9dc;
   color: var(--ink);
 }
 
 :focus-visible {
   outline: 2px solid var(--stole);
   outline-offset: 3px;
-  border-radius: 2px;
+}
+/* On the ink bands (home top band, footer) burgundy is 1.4:1 — use paper. */
+.on-dark :focus-visible {
+  outline-color: var(--canvas);
 }
 
 /* One orchestrated entrance, in the hero only. */

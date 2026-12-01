@@ -90,20 +90,17 @@
       "src_lib_supabase_supabase",
       "src_lib_supabase_supabaseconfigured"
     ],
-    "5": [
+    "6": [
       "src_components_choirfilm",
       "src_components_choirfilm_choirfilm",
       "src_components_choirfilm_choirfilm_toggle",
       "src_components_choirfilm_motionallowed",
-      "src_components_choirfilm_subscribe"
-    ],
-    "6": [
+      "src_components_choirfilm_subscribe",
       "src_components_goldenlight",
       "src_components_goldenlight_glowsprite",
       "src_components_goldenlight_goldenlight",
       "src_components_goldenlight_goldenlight_facedim",
       "src_components_goldenlight_goldenlight_frame",
-      "src_components_goldenlight_goldenlight_incense",
       "src_components_goldenlight_goldenlight_local",
       "src_components_goldenlight_goldenlight_oncancel",
       "src_components_goldenlight_goldenlight_ondown",
@@ -111,10 +108,8 @@
       "src_components_goldenlight_goldenlight_onmove",
       "src_components_goldenlight_goldenlight_onup",
       "src_components_goldenlight_goldenlight_resize",
-      "src_components_goldenlight_goldenlight_spark",
       "src_components_goldenlight_goldenlight_start",
       "src_components_goldenlight_goldenlight_stop",
-      "src_components_goldenlight_mote",
       "src_components_goldenlight_raysprite",
       "src_components_goldenlight_ripple"
     ],
@@ -160,8 +155,7 @@
     "2": 0.22857142857142856,
     "3": 0.13852813852813853,
     "4": 0.2878787878787879,
-    "5": 0.6,
-    "6": 0.15789473684210525,
+    "6": 0.1380952380952381,
     "7": 1.0,
     "8": 1.0,
     "9": 1.0,
@@ -172,7 +166,7 @@
     {
       "id": "src_components_goldenlight_goldenlight",
       "label": "GoldenLight()",
-      "degree": 17
+      "degree": 15
     },
     {
       "id": "src_data_site_site",
@@ -210,23 +204,18 @@
       "degree": 5
     },
     {
-      "id": "src_components_goldenlight_goldenlight_frame",
-      "label": "frame()",
-      "degree": 5
-    },
-    {
       "id": "docs_weekly_audio_upload_adding_the_weekly_hymn_recording",
       "label": "Adding the weekly hymn recording",
       "degree": 5
+    },
+    {
+      "id": "src_components_soundcloudplayer_soundcloudplayer",
+      "label": "SoundCloudPlayer()",
+      "degree": 4
     }
   ],
   "surprises": [],
   "questions": [
-    {
-      "type": "bridge_node",
-      "question": "Why does `GoldenLight()` connect `Grace light effect (home film)` to `Choir film (home hero)`?",
-      "why": "High betweenness centrality (0.163) - this node is a cross-community bridge."
-    },
     {
       "type": "bridge_node",
       "question": "Why does `site` connect `Site shell (layout, header, footer, tab bar, nav, site data)` to `About & join pages`, `Home page & weekly hymns`, `Notices`?",
@@ -235,7 +224,7 @@
     {
       "type": "bridge_node",
       "question": "Why does `SectionHeading()` connect `About & join pages` to `Home page & weekly hymns`, `Scores library (Supabase)`?",
-      "why": "High betweenness centrality (0.039) - this node is a cross-community bridge."
+      "why": "High betweenness centrality (0.038) - this node is a cross-community bridge."
     },
     {
       "type": "verify_inferred",
@@ -245,12 +234,17 @@
     {
       "type": "isolated_nodes",
       "question": "What connects `Leader`, `Part`, `NavItem` to the rest of the system?",
-      "why": "32 weakly-connected nodes found - possible documentation gaps or missing edges."
+      "why": "31 weakly-connected nodes found - possible documentation gaps or missing edges."
     },
     {
       "type": "low_cohesion",
       "question": "Should `Notices` be split into smaller, more focused modules?",
       "why": "Cohesion score 0.13852813852813853 - nodes in this community are weakly interconnected."
+    },
+    {
+      "type": "low_cohesion",
+      "question": "Should `Choir film (home hero)` be split into smaller, more focused modules?",
+      "why": "Cohesion score 0.1380952380952381 - nodes in this community are weakly interconnected."
     },
     {
       "type": "low_cohesion",

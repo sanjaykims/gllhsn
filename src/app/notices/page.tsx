@@ -24,11 +24,12 @@ export default function NoticesPage() {
             {notices.map((n) => (
               <details key={n.id} className="group border-b border-line">
                 <summary className="flex cursor-pointer list-none items-baseline gap-3 py-4 [&::-webkit-details-marker]:hidden">
-                  <span className="shrink-0 text-sm font-semibold text-stole">{n.category}</span>
+                  <span className="shrink-0 text-sm font-semibold text-ink">{n.category}</span>
                   <span className="text-lg font-semibold group-hover:text-stole">
                     {n.title}
                   </span>
                   <span className="ml-auto shrink-0 text-sm tabular-nums text-ink-2">{n.date}</span>
+                  <span aria-hidden className="shrink-0 text-lg leading-none text-ink-2 transition-transform group-open:rotate-45">+</span>
                 </summary>
                 <p className="whitespace-pre-line pb-6 pl-0 text-base leading-relaxed text-ink-2 sm:pl-12">
                   {n.body}

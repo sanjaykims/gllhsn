@@ -101,15 +101,17 @@ docs/             how-to guides
 
 ## Design
 
-Direction: **the sanctuary at eleven** (성전의 오전). The colours come from the
-choir's own Sunday: the celadon wall of the chancel behind them, the burgundy
-of their stoles, and clean sanctuary white.
+Direction: **three colours from the choir's Sunday** — white paper, the ink
+teal of the chancel wall behind the choir, and the burgundy of their stoles.
+Everything else is space and thin lines, so the choir film carries the colour.
 
-- **Colour** (`:root` in `src/app/globals.css`): canvas `--canvas #f7f9f8`,
-  celadon `--celadon #a9cbcf` / `--celadon-soft #e4eff0`, stole burgundy
-  `--stole #6b2233`, ink `--ink #17181c`, night `--night #121316` (home
-  header band and footer). Celadon is the only large field; burgundy is kept
-  for the main action, numerals and the current page.
+- **Colour** (`:root` in `src/app/globals.css`): three colours. White paper
+  `--canvas #fbfcfc` for every page; ink teal `--ink #0e2a35` (the chancel
+  wall behind the choir, darkened) for all text, the home page's top band and
+  the footer; robe burgundy `--stole #6b2233` only for the main action, links
+  and the current page. `--mist #eef2f3` is a faint ink tint for hover and
+  loading states only. Sections are separated by space and thin lines, not
+  colour fills or shadowed cards.
 - **Type:** Pretendard for everything (self-hosted in `src/app/fonts/pretendard/`,
   OFL) at weights 400/500/600. Noto Serif KR (myeongjo) is used only for
   Scripture (`.scripture`).
@@ -125,15 +127,13 @@ of their stoles, and clean sanctuary white.
   rendered from an AI depth map (MiDaS), keeping every singer in frame.
 - **Motion:** one entrance animation in the home header band. The film is a
   silent loop (`public/media/choir-loop-YYYYMMDD.*`; give a new date to every
-  new cut so pages opened before a deploy keep their matching video) with "grace overflowing from the
-  choir's praise" drawn over it (`GoldenLight`): light rays from above that
-  breathe slowly, gold rising from the choir like incense and overflowing
-  the frame into the dark band, a ripple of light where the visitor taps or
-  clicks, and a press-and-hold that gathers light and releases a large
-  wave. One big moment plays at a time and
-  the band where the faces are is kept dimmer. The pause button stops the
-  film and the light; reduced motion and data saving get the still photo
-  and no animation.
+  new cut so pages opened before a deploy keep their matching video) with soft
+  white light over it (`GoldenLight`): light rays from above that breathe
+  slowly, a ripple of light where the visitor taps or clicks that runs past
+  the frame, and a press-and-hold that gathers light and releases a large
+  wave. One big moment plays at a time and the band where the faces are is
+  kept dimmer. The pause button stops the film and the light; reduced motion
+  and data saving get the still photo and no animation.
 - **Mobile:** below 640px a bottom tab bar (`TabBar`) replaces the header
   menu, and the layout keeps clear of the iPhone home indicator and notch.
 - **Link previews:** `src/app/opengraph-image.jpg` (a photo of the choir).

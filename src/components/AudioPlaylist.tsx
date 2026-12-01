@@ -29,15 +29,15 @@ export default function AudioPlaylist({ tracks }: { tracks: AudioTrack[] }) {
   return (
     <div className="grid gap-12 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.1fr)] lg:gap-16">
       <div ref={playerRef} className="scroll-mt-24 lg:sticky lg:top-24 lg:self-start">
-        <div className="rounded-2xl bg-celadon-soft p-6 sm:p-8">
-          <p className="t-label text-celadon-deep">지금 듣는 곡</p>
+        <div className="border-t border-ink pt-6">
+          <p className="t-label text-ink-2">지금 듣는 곡</p>
           <p className="mt-3 text-[1.75rem] font-semibold leading-snug tracking-[-0.02em] text-ink">
             {active.title}
           </p>
           <p className="num mt-1 text-[15px] text-ink-2">
             {number(activeIndex)}번째 찬양 · {active.dateLabel}
           </p>
-          <div className="mt-6 overflow-hidden rounded-xl bg-canvas">
+          <div className="mt-6 overflow-hidden rounded-md border border-line bg-canvas">
             <SoundCloudPlayer
               url={active.soundcloudUrl}
               title={active.title}
@@ -62,7 +62,7 @@ export default function AudioPlaylist({ tracks }: { tracks: AudioTrack[] }) {
                   onClick={() => pick(track.id)}
                   aria-pressed={isActive}
                   className={`group flex w-full items-center gap-4 px-2 py-4 text-left transition-colors ${
-                    isActive ? "bg-celadon-soft/70" : "hover:bg-celadon-soft/40"
+                    isActive ? "bg-mist" : "hover:bg-mist/60"
                   }`}
                 >
                   <span

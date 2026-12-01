@@ -33,9 +33,9 @@ export default function Header() {
                   <Link
                     href={item.href}
                     aria-current={active ? "page" : undefined}
-                    className={`block whitespace-nowrap rounded-full px-3.5 py-1.5 text-[15px] transition-colors ${
+                    className={`block whitespace-nowrap px-3.5 py-2.5 text-[15px] transition-colors ${
                       active
-                        ? "bg-celadon-soft font-semibold text-celadon-deep"
+                        ? "font-semibold text-stole underline decoration-stole decoration-2 underline-offset-[6px]"
                         : "text-ink-2 hover:text-ink"
                     }`}
                   >

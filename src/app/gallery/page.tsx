@@ -23,7 +23,7 @@ export default function GalleryPage() {
           <div className="grid grid-cols-2 gap-3 sm:grid-cols-3 md:grid-cols-4">
             {gallery.map((g) => (
               <figure key={g.id}>
-                <div className="relative aspect-square overflow-hidden rounded-lg bg-celadon-soft">
+                <div className="relative aspect-square overflow-hidden rounded-md bg-mist">
                   <Image
                     src={g.src}
                     alt={g.alt}

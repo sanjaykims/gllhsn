@@ -108,30 +108,17 @@
       "source_location": "L9"
     },
     {
-      "id": "src_components_goldenlight_mote",
-      "label": "Mote",
-      "_callable": true,
-      "_callable_class": true,
-      "_origin": "ast",
-      "community": 6,
-      "community_name": "Grace light effect (home film)",
-      "file_type": "code",
-      "norm_label": "mote",
-      "source_file": "src/components/GoldenLight.tsx",
-      "source_location": "L26"
-    },
-    {
       "id": "src_components_goldenlight_ripple",
       "label": "Ripple",
       "_callable": true,
       "_callable_class": true,
       "_origin": "ast",
       "community": 6,
-      "community_name": "Grace light effect (home film)",
+      "community_name": "Choir film (home hero)",
       "file_type": "code",
       "norm_label": "ripple",
       "source_file": "src/components/GoldenLight.tsx",
-      "source_location": "L32"
+      "source_location": "L24"
     },
     {
       "id": "src_app_about_page_aboutpage",
@@ -462,7 +449,7 @@
       "label": "ChoirFilm()",
       "_callable": true,
       "_origin": "ast",
-      "community": 5,
+      "community": 6,
       "community_name": "Choir film (home hero)",
       "file_type": "code",
       "norm_label": "choirfilm()",
@@ -474,7 +461,7 @@
       "label": "toggle()",
       "_callable": true,
       "_origin": "ast",
-      "community": 5,
+      "community": 6,
       "community_name": "Choir film (home hero)",
       "file_type": "code",
       "norm_label": "toggle()",
@@ -486,7 +473,7 @@
       "label": "motionAllowed()",
       "_callable": true,
       "_origin": "ast",
-      "community": 5,
+      "community": 6,
       "community_name": "Choir film (home hero)",
       "file_type": "code",
       "norm_label": "motionallowed()",
@@ -498,7 +485,7 @@
       "label": "subscribe()",
       "_callable": true,
       "_origin": "ast",
-      "community": 5,
+      "community": 6,
       "community_name": "Choir film (home hero)",
       "file_type": "code",
       "norm_label": "subscribe()",
@@ -511,11 +498,11 @@
       "_callable": true,
       "_origin": "ast",
       "community": 6,
-      "community_name": "Grace light effect (home film)",
+      "community_name": "Choir film (home hero)",
       "file_type": "code",
       "norm_label": "glowsprite()",
       "source_file": "src/components/GoldenLight.tsx",
-      "source_location": "L37"
+      "source_location": "L29"
     },
     {
       "id": "src_components_goldenlight_goldenlight",
@@ -523,11 +510,11 @@
       "_callable": true,
       "_origin": "ast",
       "community": 6,
-      "community_name": "Grace light effect (home film)",
+      "community_name": "Choir film (home hero)",
       "file_type": "code",
       "norm_label": "goldenlight()",
       "source_file": "src/components/GoldenLight.tsx",
-      "source_location": "L73"
+      "source_location": "L65"
     },
     {
       "id": "src_components_goldenlight_goldenlight_facedim",
@@ -535,11 +522,11 @@
       "_callable": true,
       "_origin": "ast",
       "community": 6,
-      "community_name": "Grace light effect (home film)",
+      "community_name": "Choir film (home hero)",
       "file_type": "code",
       "norm_label": "facedim()",
       "source_file": "src/components/GoldenLight.tsx",
-      "source_location": "L111"
+      "source_location": "L100"
     },
     {
       "id": "src_components_goldenlight_goldenlight_frame",
@@ -547,23 +534,11 @@
       "_callable": true,
       "_origin": "ast",
       "community": 6,
-      "community_name": "Grace light effect (home film)",
+      "community_name": "Choir film (home hero)",
       "file_type": "code",
       "norm_label": "frame()",
       "source_file": "src/components/GoldenLight.tsx",
-      "source_location": "L199"
-    },
-    {
-      "id": "src_components_goldenlight_goldenlight_incense",
-      "label": "incense()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 6,
-      "community_name": "Grace light effect (home film)",
-      "file_type": "code",
-      "norm_label": "incense()",
-      "source_file": "src/components/GoldenLight.tsx",
-      "source_location": "L133"
+      "source_location": "L160"
     },
     {
       "id": "src_components_goldenlight_goldenlight_local",
@@ -571,11 +546,11 @@
       "_callable": true,
       "_origin": "ast",
       "community": 6,
-      "community_name": "Grace light effect (home film)",
+      "community_name": "Choir film (home hero)",
       "file_type": "code",
       "norm_label": "local()",
       "source_file": "src/components/GoldenLight.tsx",
-      "source_location": "L159"
+      "source_location": "L122"
     },
     {
       "id": "src_components_goldenlight_goldenlight_oncancel",
@@ -583,11 +558,11 @@
       "_callable": true,
       "_origin": "ast",
       "community": 6,
-      "community_name": "Grace light effect (home film)",
+      "community_name": "Choir film (home hero)",
       "file_type": "code",
       "norm_label": "oncancel()",
       "source_file": "src/components/GoldenLight.tsx",
-      "source_location": "L194"
+      "source_location": "L155"
     },
     {
       "id": "src_components_goldenlight_goldenlight_ondown",
@@ -595,11 +570,11 @@
       "_callable": true,
       "_origin": "ast",
       "community": 6,
-      "community_name": "Grace light effect (home film)",
+      "community_name": "Choir film (home hero)",
       "file_type": "code",
       "norm_label": "ondown()",
       "source_file": "src/components/GoldenLight.tsx",
-      "source_location": "L172"
+      "source_location": "L135"
     },
     {
       "id": "src_components_goldenlight_goldenlight_onleave",
@@ -607,11 +582,11 @@
       "_callable": true,
       "_origin": "ast",
       "community": 6,
-      "community_name": "Grace light effect (home film)",
+      "community_name": "Choir film (home hero)",
       "file_type": "code",
       "norm_label": "onleave()",
       "source_file": "src/components/GoldenLight.tsx",
-      "source_location": "L171"
+      "source_location": "L134"
     },
     {
       "id": "src_components_goldenlight_goldenlight_onmove",
@@ -619,11 +594,11 @@
       "_callable": true,
       "_origin": "ast",
       "community": 6,
-      "community_name": "Grace light effect (home film)",
+      "community_name": "Choir film (home hero)",
       "file_type": "code",
       "norm_label": "onmove()",
       "source_file": "src/components/GoldenLight.tsx",
-      "source_location": "L163"
+      "source_location": "L126"
     },
     {
       "id": "src_components_goldenlight_goldenlight_onup",
@@ -631,11 +606,11 @@
       "_callable": true,
       "_origin": "ast",
       "community": 6,
-      "community_name": "Grace light effect (home film)",
+      "community_name": "Choir film (home hero)",
       "file_type": "code",
       "norm_label": "onup()",
       "source_file": "src/components/GoldenLight.tsx",
-      "source_location": "L177"
+      "source_location": "L140"
     },
     {
       "id": "src_components_goldenlight_goldenlight_resize",
@@ -643,23 +618,11 @@
       "_callable": true,
       "_origin": "ast",
       "community": 6,
-      "community_name": "Grace light effect (home film)",
+      "community_name": "Choir film (home hero)",
       "file_type": "code",
       "norm_label": "resize()",
       "source_file": "src/components/GoldenLight.tsx",
-      "source_location": "L117"
-    },
-    {
-      "id": "src_components_goldenlight_goldenlight_spark",
-      "label": "spark()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 6,
-      "community_name": "Grace light effect (home film)",
-      "file_type": "code",
-      "norm_label": "spark()",
-      "source_file": "src/components/GoldenLight.tsx",
-      "source_location": "L148"
+      "source_location": "L106"
     },
     {
       "id": "src_components_goldenlight_goldenlight_start",
@@ -667,11 +630,11 @@
       "_callable": true,
       "_origin": "ast",
       "community": 6,
-      "community_name": "Grace light effect (home film)",
+      "community_name": "Choir film (home hero)",
       "file_type": "code",
       "norm_label": "start()",
       "source_file": "src/components/GoldenLight.tsx",
-      "source_location": "L297"
+      "source_location": "L226"
     },
     {
       "id": "src_components_goldenlight_goldenlight_stop",
@@ -679,11 +642,11 @@
       "_callable": true,
       "_origin": "ast",
       "community": 6,
-      "community_name": "Grace light effect (home film)",
+      "community_name": "Choir film (home hero)",
       "file_type": "code",
       "norm_label": "stop()",
       "source_file": "src/components/GoldenLight.tsx",
-      "source_location": "L302"
+      "source_location": "L231"
     },
     {
       "id": "src_components_goldenlight_raysprite",
@@ -691,11 +654,11 @@
       "_callable": true,
       "_origin": "ast",
       "community": 6,
-      "community_name": "Grace light effect (home film)",
+      "community_name": "Choir film (home hero)",
       "file_type": "code",
       "norm_label": "raysprite()",
       "source_file": "src/components/GoldenLight.tsx",
-      "source_location": "L52"
+      "source_location": "L44"
     },
     {
       "id": "src_app_error_error",
@@ -1446,7 +1409,7 @@
       "id": "src_components_choirfilm",
       "label": "ChoirFilm.tsx",
       "_origin": "ast",
-      "community": 5,
+      "community": 6,
       "community_name": "Choir film (home hero)",
       "file_type": "code",
       "norm_label": "choirfilm.tsx",
@@ -1458,7 +1421,7 @@
       "label": "GoldenLight.tsx",
       "_origin": "ast",
       "community": 6,
-      "community_name": "Grace light effect (home film)",
+      "community_name": "Choir film (home hero)",
       "file_type": "code",
       "norm_label": "goldenlight.tsx",
       "source_file": "src/components/GoldenLight.tsx",
@@ -1591,7 +1554,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "src/components/GoldenLight.tsx",
-      "source_location": "L94",
+      "source_location": "L86",
       "weight": 1.0
     },
     {
@@ -1603,31 +1566,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "src/components/GoldenLight.tsx",
-      "source_location": "L95",
-      "weight": 1.0
-    },
-    {
-      "source": "src_components_goldenlight_goldenlight_frame",
-      "target": "src_components_goldenlight_goldenlight_incense",
-      "relation": "calls",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "context": "call",
-      "source_file": "src/components/GoldenLight.tsx",
-      "source_location": "L224",
-      "weight": 1.0
-    },
-    {
-      "source": "src_components_goldenlight_goldenlight_frame",
-      "target": "src_components_goldenlight_goldenlight_spark",
-      "relation": "calls",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "context": "call",
-      "source_file": "src/components/GoldenLight.tsx",
-      "source_location": "L237",
+      "source_location": "L87",
       "weight": 1.0
     },
     {
@@ -1639,7 +1578,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "src/components/GoldenLight.tsx",
-      "source_location": "L252",
+      "source_location": "L200",
       "weight": 1.0
     },
     {
@@ -1651,7 +1590,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "src/components/GoldenLight.tsx",
-      "source_location": "L174",
+      "source_location": "L137",
       "weight": 1.0
     },
     {
@@ -1663,19 +1602,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "src/components/GoldenLight.tsx",
-      "source_location": "L164",
-      "weight": 1.0
-    },
-    {
-      "source": "src_components_goldenlight_goldenlight_onup",
-      "target": "src_components_goldenlight_goldenlight_spark",
-      "relation": "calls",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "context": "call",
-      "source_file": "src/components/GoldenLight.tsx",
-      "source_location": "L187",
+      "source_location": "L127",
       "weight": 1.0
     },
     {
@@ -1687,7 +1614,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "src/components/SoundCloudPlayer.tsx",
-      "source_location": "L33",
+      "source_location": "L39",
       "weight": 1.0
     },
     {
@@ -1723,7 +1650,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "src/components/GoldenLight.tsx",
-      "source_location": "L297",
+      "source_location": "L226",
       "weight": 1.0
     },
     {
@@ -1735,7 +1662,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "src/components/GoldenLight.tsx",
-      "source_location": "L302",
+      "source_location": "L231",
       "weight": 1.0
     },
     {
@@ -3465,24 +3392,13 @@
     },
     {
       "source": "src_components_goldenlight",
-      "target": "src_components_goldenlight_mote",
-      "relation": "contains",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "src/components/GoldenLight.tsx",
-      "source_location": "L26",
-      "weight": 1.0
-    },
-    {
-      "source": "src_components_goldenlight",
       "target": "src_components_goldenlight_ripple",
       "relation": "contains",
       "_origin": "ast",
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "src/components/GoldenLight.tsx",
-      "source_location": "L32",
+      "source_location": "L24",
       "weight": 1.0
     },
     {
@@ -3493,7 +3409,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "src/components/GoldenLight.tsx",
-      "source_location": "L37",
+      "source_location": "L29",
       "weight": 1.0
     },
     {
@@ -3504,7 +3420,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "src/components/GoldenLight.tsx",
-      "source_location": "L52",
+      "source_location": "L44",
       "weight": 1.0
     },
     {
@@ -3515,7 +3431,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "src/components/GoldenLight.tsx",
-      "source_location": "L73",
+      "source_location": "L65",
       "weight": 1.0
     },
     {
@@ -3526,29 +3442,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "src/components/GoldenLight.tsx",
-      "source_location": "L111",
-      "weight": 1.0
-    },
-    {
-      "source": "src_components_goldenlight_goldenlight",
-      "target": "src_components_goldenlight_goldenlight_incense",
-      "relation": "contains",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "src/components/GoldenLight.tsx",
-      "source_location": "L133",
-      "weight": 1.0
-    },
-    {
-      "source": "src_components_goldenlight_goldenlight",
-      "target": "src_components_goldenlight_goldenlight_spark",
-      "relation": "contains",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "src/components/GoldenLight.tsx",
-      "source_location": "L148",
+      "source_location": "L100",
       "weight": 1.0
     },
     {
@@ -3559,7 +3453,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "src/components/GoldenLight.tsx",
-      "source_location": "L159",
+      "source_location": "L122",
       "weight": 1.0
     },
     {
@@ -3570,7 +3464,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "src/components/GoldenLight.tsx",
-      "source_location": "L199",
+      "source_location": "L160",
       "weight": 1.0
     },
     {
@@ -3892,7 +3786,7 @@
       "confidence_score": 0.85,
       "context": "argument",
       "source_file": "src/components/GoldenLight.tsx",
-      "source_location": "L311",
+      "source_location": "L240",
       "weight": 1.0
     },
     {
@@ -3904,7 +3798,7 @@
       "confidence_score": 0.85,
       "context": "argument",
       "source_file": "src/components/GoldenLight.tsx",
-      "source_location": "L318",
+      "source_location": "L247",
       "weight": 1.0
     },
     {
@@ -3916,7 +3810,7 @@
       "confidence_score": 0.85,
       "context": "argument",
       "source_file": "src/components/GoldenLight.tsx",
-      "source_location": "L319",
+      "source_location": "L248",
       "weight": 1.0
     },
     {
@@ -3928,7 +3822,7 @@
       "confidence_score": 0.85,
       "context": "argument",
       "source_file": "src/components/GoldenLight.tsx",
-      "source_location": "L320",
+      "source_location": "L249",
       "weight": 1.0
     },
     {
@@ -3940,7 +3834,7 @@
       "confidence_score": 0.85,
       "context": "argument",
       "source_file": "src/components/GoldenLight.tsx",
-      "source_location": "L321",
+      "source_location": "L250",
       "weight": 1.0
     },
     {
@@ -3952,7 +3846,7 @@
       "confidence_score": 0.85,
       "context": "argument",
       "source_file": "src/components/GoldenLight.tsx",
-      "source_location": "L322",
+      "source_location": "L251",
       "weight": 1.0
     },
     {
@@ -3964,10 +3858,10 @@
       "confidence_score": 0.85,
       "context": "argument",
       "source_file": "src/components/GoldenLight.tsx",
-      "source_location": "L300",
+      "source_location": "L229",
       "weight": 1.0
     }
   ],
   "hyperedges": [],
-  "built_at_commit": "439a19237daf97d472e28049bff763d6f210386b"
+  "built_at_commit": "7ebc43ab1f127d1f39c49ce7b28f6589f95ba282"
 }
