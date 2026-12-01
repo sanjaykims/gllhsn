@@ -180,7 +180,7 @@ export default function ScoresPage() {
             </div>
             <div>
               <label htmlFor="score-youtube" className={label}>
-                참고 영상 (YouTube 링크)
+                참고 영상 (유튜브 링크)
               </label>
               <input
                 id="score-youtube"

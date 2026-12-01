@@ -25,7 +25,7 @@ export default function SoundCloudPlayer({
   return (
     <iframe
       key={url}
-      title={`${title} — SoundCloud 플레이어`}
+      title={`${title} — 사운드클라우드 플레이어`}
       className="block w-full bg-celadon-soft"
       height={height}
       allow="autoplay"
