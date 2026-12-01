@@ -7,6 +7,24 @@ leads worship at the second Sunday service. Live at
 The code, comments and docs are in English. Everything visitors read on the
 site is Korean.
 
+> [!IMPORTANT]
+> **Working on this repo with an AI assistant? Set up graphify first. It saves
+> you tokens.**
+>
+> The repo ships with a code graph in `graphify-out/`. With graphify
+> installed, your assistant asks the graph what a change touches instead of
+> reading and grepping file after file. On this repo that is about **7× fewer
+> tokens per question** (measured with `graphify benchmark`: ~1,000 tokens per
+> query instead of ~7,300).
+>
+> ```bash
+> uv tool install graphifyy    # once per machine (or: pipx install graphifyy)
+> npm run graph                # after every code change; commit graphify-out/
+> ```
+>
+> Agents find the rest of the workflow in `AGENTS.md`. Details are under
+> [Code graph and AI agents](#code-graph-and-ai-agents).
+
 ## Stack
 
 - [Next.js](https://nextjs.org) 16 (App Router) with React 19 and TypeScript

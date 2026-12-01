@@ -31,7 +31,9 @@ single guide for every coding agent (Claude Code reads it through
 graphify (no API key). Use it before reading or grepping source files.
 
 1. **Install once per machine** if `graphify` is missing:
-   `uv tool install graphifyy` (or `pipx install graphifyy`).
+   `uv tool install graphifyy` (or `pipx install graphifyy`). Do this before
+   anything else: querying the graph costs about 7× fewer tokens per
+   question than reading the source (`graphify benchmark`).
 2. **Orient:** read `graphify-out/wiki/index.md`, then the article for the
    area you are changing (for example `wiki/Home_page_&_weekly_hymns.md`).
    Each article lists the area's key code, source files and neighbours.

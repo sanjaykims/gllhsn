@@ -851,7 +851,7 @@
       "node_kind": "heading",
       "norm_label": "code graph and ai agents",
       "source_file": "README.md",
-      "source_location": "L117"
+      "source_location": "L135"
     },
     {
       "id": "readme_deploying",
@@ -863,7 +863,7 @@
       "node_kind": "heading",
       "norm_label": "deploying",
       "source_file": "README.md",
-      "source_location": "L111"
+      "source_location": "L129"
     },
     {
       "id": "readme_design",
@@ -875,7 +875,7 @@
       "node_kind": "heading",
       "norm_label": "design",
       "source_file": "README.md",
-      "source_location": "L84"
+      "source_location": "L102"
     },
     {
       "id": "readme_editing_content",
@@ -887,7 +887,7 @@
       "node_kind": "heading",
       "norm_label": "editing content",
       "source_file": "README.md",
-      "source_location": "L53"
+      "source_location": "L71"
     },
     {
       "id": "readme_environment_variables",
@@ -899,7 +899,7 @@
       "node_kind": "heading",
       "norm_label": "environment variables",
       "source_file": "README.md",
-      "source_location": "L41"
+      "source_location": "L59"
     },
     {
       "id": "readme_getting_started",
@@ -911,7 +911,7 @@
       "node_kind": "heading",
       "norm_label": "getting started",
       "source_file": "README.md",
-      "source_location": "L21"
+      "source_location": "L39"
     },
     {
       "id": "readme_hosanna_choir_\ud638\uc0b0\ub098\ucc2c\uc591\ub300_galilee_church",
@@ -935,7 +935,7 @@
       "node_kind": "heading",
       "norm_label": "project layout",
       "source_file": "README.md",
-      "source_location": "L70"
+      "source_location": "L88"
     },
     {
       "id": "readme_stack",
@@ -947,7 +947,7 @@
       "node_kind": "heading",
       "norm_label": "stack",
       "source_file": "README.md",
-      "source_location": "L10"
+      "source_location": "L28"
     },
     {
       "id": "src_app_videos_page",
@@ -2619,13 +2619,13 @@
     },
     {
       "source": "readme_hosanna_choir_\ud638\uc0b0\ub098\ucc2c\uc591\ub300_galilee_church",
-      "target": "readme_stack",
+      "target": "readme_design",
       "relation": "contains",
       "_origin": "ast",
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "README.md",
-      "source_location": "L10",
+      "source_location": "L102",
       "weight": 1.0
     },
     {
@@ -2636,7 +2636,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "README.md",
-      "source_location": "L111",
+      "source_location": "L129",
       "weight": 1.0
     },
     {
@@ -2647,7 +2647,18 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "README.md",
-      "source_location": "L117",
+      "source_location": "L135",
+      "weight": 1.0
+    },
+    {
+      "source": "readme_hosanna_choir_\ud638\uc0b0\ub098\ucc2c\uc591\ub300_galilee_church",
+      "target": "readme_stack",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "README.md",
+      "source_location": "L28",
       "weight": 1.0
     },
     {
@@ -2658,7 +2669,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "README.md",
-      "source_location": "L21",
+      "source_location": "L39",
       "weight": 1.0
     },
     {
@@ -2669,7 +2680,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "README.md",
-      "source_location": "L41",
+      "source_location": "L59",
       "weight": 1.0
     },
     {
@@ -2680,7 +2691,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "README.md",
-      "source_location": "L53",
+      "source_location": "L71",
       "weight": 1.0
     },
     {
@@ -2691,18 +2702,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "README.md",
-      "source_location": "L70",
-      "weight": 1.0
-    },
-    {
-      "source": "readme_hosanna_choir_\ud638\uc0b0\ub098\ucc2c\uc591\ub300_galilee_church",
-      "target": "readme_design",
-      "relation": "contains",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "README.md",
-      "source_location": "L84",
+      "source_location": "L88",
       "weight": 1.0
     },
     {
@@ -3373,7 +3373,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "README.md",
-      "source_location": "L64",
+      "source_location": "L82",
       "weight": 1.0
     },
     {
@@ -3402,5 +3402,5 @@
     }
   ],
   "hyperedges": [],
-  "built_at_commit": "bf7276c2baff4a654f88c33281fc5ee94f23f6a7"
+  "built_at_commit": "47bbfc28cc3b0142fee3849972b02ccb47d7c850"
 }
