@@ -552,7 +552,7 @@
       "file_type": "code",
       "norm_label": "home()",
       "source_file": "src/app/page.tsx",
-      "source_location": "L16"
+      "source_location": "L23"
     },
     {
       "id": "src_components_nextgathering_nextgathering",
@@ -1190,7 +1190,7 @@
       "node_kind": "heading",
       "norm_label": "code graph and ai agents",
       "source_file": "README.md",
-      "source_location": "L153"
+      "source_location": "L160"
     },
     {
       "id": "readme_deploying",
@@ -1202,7 +1202,7 @@
       "node_kind": "heading",
       "norm_label": "deploying",
       "source_file": "README.md",
-      "source_location": "L147"
+      "source_location": "L154"
     },
     {
       "id": "readme_design",
@@ -1695,7 +1695,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "src/app/page.tsx",
-      "source_location": "L39",
+      "source_location": "L63",
       "weight": 1.0
     },
     {
@@ -3377,7 +3377,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "README.md",
-      "source_location": "L147",
+      "source_location": "L154",
       "weight": 1.0
     },
     {
@@ -3388,7 +3388,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "README.md",
-      "source_location": "L153",
+      "source_location": "L160",
       "weight": 1.0
     },
     {
@@ -3663,7 +3663,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "src/app/page.tsx",
-      "source_location": "L16",
+      "source_location": "L23",
       "weight": 1.0
     },
     {
@@ -4436,5 +4436,5 @@
     }
   ],
   "hyperedges": [],
-  "built_at_commit": "7f3f794927dc5b99cacf81982628e024127244d6"
+  "built_at_commit": "1226cc9c9662d8ce93acc1ead25f9dbc857b19f5"
 }

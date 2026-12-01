@@ -118,13 +118,20 @@ Everything else is space and thin lines, so the choir film carries the colour.
 - **Type ladder:** 13 label (`.t-label`) · 16 body · 20 lead (`.t-lead`) ·
   28 section (`.t-section`) · page title (`.t-title`) · home title
   (`.t-display`). Use these steps rather than adding new sizes.
-- **Signature:** the dark band at the top of the home page: the choir's name
-  set large, with the choir film below it at its own 16:9 shape, uncropped,
-  so every member is visible. The film is cut from the 2026-11-29 service
-  with the burned-in lyrics removed by AI inpainting (LaMa); no text is laid
-  over the singers. The film is graded bright and warm with a soft glow, so
-  the choir looks bathed in light, and a slow diagonal 3D camera move is
-  rendered from an AI depth map (MiDaS), keeping every singer in frame.
+- **Signature:** the choir film edge to edge at the top of the home page,
+  at its own 16:9 shape, uncropped, so every member is visible. On wide
+  screens the choir's name sits over the bottom of the film on a dark fade
+  that stays below the faces; on phones it sits above the film. The film is
+  cut from the 2026-11-29 service with the burned-in lyrics removed by AI
+  inpainting (LaMa), graded bright, with a slow diagonal 3D camera move
+  rendered from an AI depth map (MiDaS).
+- **Home page layout:** full-width bands that alternate like a concert
+  programme: the film on ink; this week's hymn as a burgundy card laid over
+  the film's corner; the verse on paper; the rehearsal details on burgundy
+  beside a choir photo; the four-part Amen on ink; notices on paper; the
+  invitation over a choir photo washed in burgundy (grayscale image with
+  `mix-blend-multiply`). The photos are stills from the same service
+  (`public/media/choir-*-YYYYMMDD.jpg`).
 - **Motion:** one entrance animation in the home header band. The film is a
   silent loop (`public/media/choir-loop-YYYYMMDD.*`; give a new date to every
   new cut so pages opened before a deploy keep their matching video) with soft
