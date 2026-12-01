@@ -1,0 +1,21 @@
+# EmptyState()
+
+> God node · 6 connections · `src/components/EmptyState.tsx`
+
+**Community:** [Weekly hymns page (audio)](Weekly_hymns_page_audio.md)
+
+## Connections by Relation
+
+### contains
+- EmptyState.tsx `EXTRACTED`
+
+### imports
+- scores/page.tsx `EXTRACTED`
+- audio/page.tsx `EXTRACTED`
+- gallery/page.tsx `EXTRACTED`
+- notices/page.tsx `EXTRACTED`
+- videos/page.tsx `EXTRACTED`
+
+---
+
+*Part of the graphify knowledge wiki. See [index](index.md) to navigate.*

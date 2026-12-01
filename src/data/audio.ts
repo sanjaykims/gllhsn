@@ -1,7 +1,8 @@
-// 주간 찬양 음원입니다. SoundCloud 공개 트랙을 임베드 방식으로 연결합니다.
+// Weekly hymn recordings, embedded from public SoundCloud tracks. Newest first.
+// See docs/weekly-audio-upload.md before adding one.
 export type AudioTrack = {
   id: string;
-  dateLabel: string; // 정확한 날짜(YYYY-MM-DD) 또는 "N개월 전" 표시용 라벨
+  dateLabel: string; // The date shown on the site, ideally YYYY-MM-DD
   title: string;
   soundcloudUrl: string;
 };

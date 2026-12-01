@@ -1,5 +1,5 @@
-// 성가대 조직도 정보입니다. 실제 성함/정보로 교체해주세요.
-// photo는 비워두면 이니셜 아이콘이 대신 표시됩니다. (예: "/members/conductor.jpg")
+// Choir leadership and voice parts.
+// `photo`, `note`, part `count` and part `leader` are optional; empty values are not shown.
 
 export type Leader = {
   role: string;

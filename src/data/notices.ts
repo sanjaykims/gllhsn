@@ -1,4 +1,4 @@
-// 공지사항 목록입니다. 배열 맨 위에 새 항목을 추가해주세요 (최신순).
+// Notices, newest first: add new items at the top of the array.
 export type Notice = {
   id: string;
   date: string; // YYYY-MM-DD

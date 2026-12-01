@@ -12,6 +12,10 @@ const eslintConfig = defineConfig([
     "out/**",
     "build/**",
     "next-env.d.ts",
+    // Vendored agent skills and generated graph output, not site code:
+    ".claude/**",
+    ".agents/**",
+    "graphify-out/**",
   ]),
 ]);
 

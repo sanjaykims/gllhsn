@@ -4,7 +4,7 @@ import { useEffect, useState } from "react";
 import PageHeader from "@/components/PageHeader";
 import SectionHeading from "@/components/SectionHeading";
 import EmptyState from "@/components/EmptyState";
-import { supabase, SCORES_BUCKET } from "@/lib/supabase";
+import { supabase, supabaseConfigured, SCORES_BUCKET } from "@/lib/supabase";
 
 type ScoreRow = {
   id: string;
@@ -22,6 +22,14 @@ function youtubeEmbedUrl(url: string) {
   return match ? `https://www.youtube.com/embed/${match[1]}` : null;
 }
 
+async function fetchRows(): Promise<ScoreRow[]> {
+  const { data } = await supabase
+    .from("gllhsn_scores")
+    .select("*")
+    .order("created_at", { ascending: false });
+  return (data as ScoreRow[]) ?? [];
+}
+
 export default function ScoresPage() {
   const [rows, setRows] = useState<ScoreRow[] | null>(null);
   const [showAdd, setShowAdd] = useState(false);
@@ -33,15 +41,18 @@ export default function ScoresPage() {
   const [error, setError] = useState<string | null>(null);
 
   async function loadRows() {
-    const { data } = await supabase
-      .from("gllhsn_scores")
-      .select("*")
-      .order("created_at", { ascending: false });
-    setRows((data as ScoreRow[]) ?? []);
+    setRows(await fetchRows());
   }
 
   useEffect(() => {
-    loadRows();
+    if (!supabaseConfigured) return;
+    let cancelled = false;
+    fetchRows().then((data) => {
+      if (!cancelled) setRows(data);
+    });
+    return () => {
+      cancelled = true;
+    };
   }, []);
 
   async function handleAdd(e: React.FormEvent) {
@@ -113,6 +124,13 @@ export default function ScoresPage() {
 
       <div className="mx-auto max-w-6xl px-5">
         <div className="max-w-3xl">
+        {!supabaseConfigured ? (
+          <EmptyState
+            title="자료실을 잠시 열 수 없습니다"
+            description="자료실 저장소가 연결되지 않았습니다. 관리자에게 알려 주세요."
+          />
+        ) : (
+        <>
         <div className="flex">
           <button
             type="button"
@@ -162,7 +180,7 @@ export default function ScoresPage() {
             </div>
             <div>
               <label htmlFor="score-youtube" className={label}>
-                참고 영상 (YouTube 링크)
+                참고 영상 (유튜브 링크)
               </label>
               <input
                 id="score-youtube"
@@ -259,6 +277,8 @@ export default function ScoresPage() {
             </>
           )}
         </div>
+        </>
+        )}
         </div>
       </div>
     </>
