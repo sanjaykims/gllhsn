@@ -41,6 +41,9 @@ export default function ChoirFilm({ alt }: { alt: string }) {
     }
   }
 
+  // Media file names carry a version (YYYYMMDD): a page left open from an
+  // older deploy keeps its matching video instead of loading a new one with a
+  // different shape. object-contain never crops anyone even if they disagree.
   // Shown at the clip's own 16:9 shape, never cropped, so every member of
   // the choir stays in view. Only light (no text) is laid over the singers;
   // the light layer sits outside the frame so it can overflow past it.
@@ -56,30 +59,30 @@ export default function ChoirFilm({ alt }: { alt: string }) {
       >
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img
-          src="/media/choir-poster.jpg"
+          src="/media/choir-poster-20261201.jpg"
           alt={alt}
           width={1280}
           height={720}
           fetchPriority="high"
           draggable={false}
-          className="absolute inset-0 h-full w-full object-cover"
+          className="absolute inset-0 h-full w-full object-contain"
         />
         {enabled && (
           <video
             ref={videoRef}
-            className="absolute inset-0 h-full w-full object-cover"
+            className="absolute inset-0 h-full w-full object-contain"
             autoPlay
             muted
             loop
             playsInline
             disablePictureInPicture
-            poster="/media/choir-poster.jpg"
+            poster="/media/choir-poster-20261201.jpg"
             aria-hidden
             onPlay={() => setPlaying(true)}
             onPause={() => setPlaying(false)}
           >
-            <source src="/media/choir-loop.webm" type="video/webm" />
-            <source src="/media/choir-loop.mp4" type="video/mp4" />
+            <source src="/media/choir-loop-20261201.webm" type="video/webm" />
+            <source src="/media/choir-loop-20261201.mp4" type="video/mp4" />
           </video>
         )}
         {/* Warm light falling on the choir from above. */}
