@@ -124,7 +124,8 @@ of their stoles, and clean sanctuary white.
   the choir looks bathed in light, and a slow diagonal 3D camera move is
   rendered from an AI depth map (MiDaS), keeping every singer in frame.
 - **Motion:** one entrance animation in the home header band. The film is a
-  silent loop (`public/media/choir-loop.*`) with "grace overflowing from the
+  silent loop (`public/media/choir-loop-YYYYMMDD.*`; give a new date to every
+  new cut so pages opened before a deploy keep their matching video) with "grace overflowing from the
   choir's praise" drawn over it (`GoldenLight`): light rays from above that
   breathe slowly, gold rising from the choir like incense and overflowing
   the frame into the dark band, a ripple of light where the visitor taps or

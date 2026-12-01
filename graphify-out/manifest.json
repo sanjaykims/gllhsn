@@ -84,9 +84,9 @@
     "semantic_hash": "65f95c87e45365a97ecf7bf643305149"
   },
   "src/components/ChoirFilm.tsx": {
-    "mtime": 1796099197.8747742,
-    "seen": 1796099300.1396968,
-    "ast_hash": "09eccc319a43579a1d563436ac7ae149",
+    "mtime": 1796107048.9003823,
+    "seen": 1796107097.7290606,
+    "ast_hash": "84049274f6b7cbd28980e56cdb59ffdf",
     "semantic_hash": ""
   },
   "src/components/EmptyState.tsx": {
@@ -180,9 +180,9 @@
     "semantic_hash": "79c903d0890e6bf6503992b62541cb03"
   },
   "README.md": {
-    "mtime": 1796103404.5213215,
-    "seen": 1796103409.366972,
-    "ast_hash": "c5dbf3e2ee44c4da444b32eb5e2a2645",
+    "mtime": 1796107058.701733,
+    "seen": 1796107097.729073,
+    "ast_hash": "82c65b48ac8d3307cf37e0625312b63b",
     "semantic_hash": ""
   },
   "docs/weekly-audio-upload.md": {

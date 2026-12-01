@@ -1058,7 +1058,7 @@
       "node_kind": "heading",
       "norm_label": "code graph and ai agents",
       "source_file": "README.md",
-      "source_location": "L146"
+      "source_location": "L147"
     },
     {
       "id": "readme_deploying",
@@ -1070,7 +1070,7 @@
       "node_kind": "heading",
       "norm_label": "deploying",
       "source_file": "README.md",
-      "source_location": "L140"
+      "source_location": "L141"
     },
     {
       "id": "readme_design",
@@ -3009,7 +3009,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "README.md",
-      "source_location": "L140",
+      "source_location": "L141",
       "weight": 1.0
     },
     {
@@ -3020,7 +3020,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "README.md",
-      "source_location": "L146",
+      "source_location": "L147",
       "weight": 1.0
     },
     {
@@ -3969,5 +3969,5 @@
     }
   ],
   "hyperedges": [],
-  "built_at_commit": "19f359810d0cb8079d067991c57e7357daa24571"
+  "built_at_commit": "439a19237daf97d472e28049bff763d6f210386b"
 }
