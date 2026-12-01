@@ -11,3 +11,8 @@ package.json
 tsconfig.json
 eslint.config.mjs
 postcss.config.mjs
+.agents/
+# Agent instructions and the graph tooling itself
+AGENTS.md
+CLAUDE.md
+scripts/

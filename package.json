@@ -6,7 +6,8 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "graph": "sh scripts/graph-refresh.sh"
   },
   "dependencies": {
     "@fontsource-variable/noto-serif-kr": "^5.3.1",

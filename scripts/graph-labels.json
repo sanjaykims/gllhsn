@@ -1,0 +1,18 @@
+{
+  "_comment": "Names for graph communities, keyed by a file the community contains. Used by scripts/graph-refresh.py; the first matching file wins.",
+  "src/app/page.tsx": "Home page & weekly hymns",
+  "src/components/ChoirFilm.tsx": "Choir film (home hero)",
+  "src/app/layout.tsx": "Site shell (layout, header, footer, tab bar, nav, site data)",
+  "src/app/about/page.tsx": "About & join pages",
+  "src/app/scores/page.tsx": "Scores library (Supabase)",
+  "src/app/notices/page.tsx": "Notices",
+  "next.config.ts": "Next.js config",
+  "src/app/error.tsx": "Page error screen",
+  "src/app/global-error.tsx": "Root error screen",
+  "src/app/not-found.tsx": "404 screen",
+  "src/app/audio/page.tsx": "Weekly hymns page (audio)",
+  "src/app/videos/page.tsx": "Videos",
+  "src/app/gallery/page.tsx": "Gallery",
+  "docs/weekly-audio-upload.md": "Docs: weekly upload guide",
+  "README.md": "Docs: README"
+}

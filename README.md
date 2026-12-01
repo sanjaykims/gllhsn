@@ -114,21 +114,30 @@ Vercel deploys every push to `main` automatically. If a build fails, Vercel
 keeps serving the last good deployment, so after merging check that the
 newest production deployment is **Ready** in the Vercel dashboard.
 
-## Code graph (graphify)
+## Code graph and AI agents
 
 `graphify-out/` holds a knowledge graph of the codebase built with
-[graphify](https://github.com/Graphify-Labs/graphify) (code is parsed locally;
-no API key needed). Agents and people use it to see what a change touches
-before making it; `CLAUDE.md` describes the workflow for the home page.
+[graphify](https://github.com/Graphify-Labs/graphify). Code is parsed locally;
+no API key is needed. AI coding agents use it to see what a change touches
+before making it. `AGENTS.md` is the guide for every agent (Claude Code reads
+it through `CLAUDE.md`), including the graph-first workflow for the home page.
 
 ```bash
 uv tool install graphifyy          # once (or: pipx install graphifyy)
-graphify explain "app/page.tsx"    # what the home page imports
+npm run graph                      # rebuild graph, community names and wiki
+graphify explain "app/page.tsx"    # what the home page uses
 graphify affected "site"           # what changes if site data changes
-graphify update .                  # rebuild after code changes, then commit graphify-out/
 ```
 
-Open `graphify-out/graph.html` in a browser for an interactive map, or read
-`graphify-out/GRAPH_REPORT.md` for the summary. Files that are not part of the
-site (agent skills, fonts, media, tooling config) are listed in
-`.graphifyignore`.
+| Path | What it is |
+| --- | --- |
+| `graphify-out/wiki/index.md` | Agent entry point: one article per area of the site |
+| `graphify-out/GRAPH_REPORT.md` | Summary: communities, most-connected nodes |
+| `graphify-out/graph.html` | Interactive map; open in a browser |
+| `graphify-out/graph.json` | The graph that `graphify` commands query |
+| `scripts/graph-refresh.*` | What `npm run graph` runs |
+| `scripts/graph-labels.json` | Community names, keyed by a file in each community |
+| `.claude/skills/graphify/`, `.agents/skills/graphify/` | graphify skill for Claude Code and other agents |
+| `.graphifyignore` | Files kept out of the graph |
+
+Commit the updated `graphify-out/` together with any code change.

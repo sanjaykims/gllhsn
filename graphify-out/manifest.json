@@ -179,22 +179,10 @@
     "ast_hash": "79c903d0890e6bf6503992b62541cb03",
     "semantic_hash": "79c903d0890e6bf6503992b62541cb03"
   },
-  "AGENTS.md": {
-    "mtime": 1796086656.5851092,
-    "seen": 1796089242.7634373,
-    "ast_hash": "01e8142356e15c3404e0d84c48187cd0",
-    "semantic_hash": ""
-  },
-  "CLAUDE.md": {
-    "mtime": 1796089242.3208451,
-    "seen": 1796089242.7634392,
-    "ast_hash": "a4b5140610225021c9dfa96d7992e3ae",
-    "semantic_hash": ""
-  },
   "README.md": {
-    "mtime": 1796089264.3402617,
-    "seen": 1796089264.796579,
-    "ast_hash": "a68795649ae8fc9bcd293801990084bf",
+    "mtime": 1796089437.2101257,
+    "seen": 1796089460.4705164,
+    "ast_hash": "fcbccad04c2f2f7c224b8e3ec7402342",
     "semantic_hash": ""
   },
   "docs/weekly-audio-upload.md": {
