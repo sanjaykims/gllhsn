@@ -126,8 +126,8 @@ of their stoles, and clean sanctuary white.
   choir's praise" drawn over it (`GoldenLight`): light rays from above that
   breathe slowly, gold rising from the choir like incense and overflowing
   the frame into the dark band, a ripple of light where the visitor taps or
-  clicks, and a press-and-hold that gathers light and releases a large wave
-  (rarely with a small dove of light). One big moment plays at a time and
+  clicks, and a press-and-hold that gathers light and releases a large
+  wave. One big moment plays at a time and
   the band where the faces are is kept dimmer. The pause button stops the
   film and the light; reduced motion and data saving get the still photo
   and no animation.

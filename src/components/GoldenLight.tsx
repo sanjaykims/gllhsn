@@ -16,8 +16,6 @@ import { useEffect, useRef } from "react";
  *    the frame, with sparks rising.
  * 4. Press and hold: light gathers at the point; on release it spreads as a
  *    large wave.
- * 5. Rarely (at most twice per visit, only after a long hold): a small dove
- *    of light rises and fades.
  *
  * Brightness inside the film is lowered over the band where the faces are.
  * Purely decorative (aria-hidden) and never captures pointer events, so the
@@ -32,11 +30,9 @@ type Mote = {
   kind: "incense" | "spark";
 };
 type Ripple = { x: number; y: number; age: number; dur: number; maxR: number; strength: number };
-type Dove = { x: number; y: number; age: number; dur: number; size: number; dir: number };
 
 const GOLD = "255, 190, 70";
 const HOLD_MS = 350; // longer than this is a hold, shorter is a tap
-const MAX_DOVES = 2;
 
 function glowSprite(size: number) {
   const c = document.createElement("canvas");
@@ -74,26 +70,6 @@ function raySprite(w: number, h: number) {
   return c;
 }
 
-/** A small dove of light, centred on (0, 0), flying up and to the right. */
-function drawDove(ctx: CanvasRenderingContext2D, s: number, flap: number) {
-  ctx.beginPath();
-  ctx.ellipse(0, 0, 0.5 * s, 0.16 * s, -0.45, 0, Math.PI * 2); // body
-  ctx.moveTo(0.58 * s, -0.33 * s);
-  ctx.arc(0.5 * s, -0.33 * s, 0.11 * s, 0, Math.PI * 2); // head
-  const lift = 0.45 * flap;
-  ctx.moveTo(-0.1 * s, -0.02 * s); // far wing
-  ctx.quadraticCurveTo(-0.35 * s, -(0.55 + lift) * s, -0.95 * s, -(0.45 + lift) * s);
-  ctx.quadraticCurveTo(-0.4 * s, -0.12 * s, 0.1 * s, 0.04 * s);
-  ctx.moveTo(0.02 * s, -0.08 * s); // near wing
-  ctx.quadraticCurveTo(0.05 * s, -(0.8 + lift) * s, -0.4 * s, -(0.95 + lift) * s);
-  ctx.quadraticCurveTo(-0.05 * s, -0.35 * s, 0.25 * s, -0.12 * s);
-  ctx.moveTo(-0.42 * s, 0.14 * s); // tail
-  ctx.lineTo(-0.85 * s, 0.38 * s);
-  ctx.lineTo(-0.78 * s, 0.12 * s);
-  ctx.closePath();
-  ctx.fill();
-}
-
 export default function GoldenLight({
   active,
   surface,
@@ -123,8 +99,6 @@ export default function GoldenLight({
     const film = { x: 0, y: 0, w: 0, h: 0 }; // film frame inside the canvas, device px
     let motes: Mote[] = [];
     let ripples: Ripple[] = [];
-    let doves: Dove[] = [];
-    let dovesShown = 0;
     let bigUntil = 0; // seconds; no second big moment before this
     let spawnDebt = 0;
     const hold = { on: false, x: 0, y: 0, since: 0, id: -1 };
@@ -212,12 +186,6 @@ export default function GoldenLight({
         ripples.push({ x: hold.x, y: hold.y, age: -0.35, dur: 2.6, maxR: film.w * (0.6 + 0.4 * charge), strength: 0.5 + 0.4 * charge });
         for (let i = 0; i < 30 + 20 * charge; i++) motes.push(spark(hold.x, hold.y, 170));
         bigUntil = t + 2.4;
-        if (charge > 0.6 && dovesShown < MAX_DOVES) {
-          dovesShown++;
-          const size = Math.min(70, Math.max(38, film.w / dpr / 14)) * dpr;
-          doves.push({ x: hold.x, y: hold.y, age: 0, dur: 3.2, size, dir: hold.x < film.x + film.w / 2 ? 1 : -1 });
-          bigUntil = t + 3.2;
-        }
       } else if (ripples.length < 4) {
         ripples.push({ x: hold.x, y: hold.y, age: 0, dur: 1.8, maxR: film.w * 0.45, strength: 0.7 });
         for (let i = 0; i < 14; i++) motes.push(spark(hold.x, hold.y, 120));
@@ -322,27 +290,6 @@ export default function GoldenLight({
       }
       motes = motes.filter((m) => m.life > 0 && m.y > -m.r * 2).slice(-260);
 
-      // 5. Doves of light.
-      for (const d of doves) {
-        d.age += dt;
-        const p = d.age / d.dur;
-        const x = d.x + d.dir * film.w * 0.12 * p;
-        const y = d.y - film.h * 0.9 * (1 - Math.pow(1 - p, 2));
-        const a = Math.min(1, d.age / 0.4) * Math.min(1, (d.dur - d.age) / 1.2);
-        const R = d.size * 1.8;
-        ctx!.globalAlpha = 0.5 * a;
-        ctx!.drawImage(glow, x - R, y - R, R * 2, R * 2);
-        ctx!.save();
-        ctx!.translate(x, y);
-        ctx!.scale(d.dir, 1);
-        ctx!.rotate(-0.25);
-        ctx!.globalAlpha = 0.85 * a;
-        ctx!.fillStyle = "rgba(255, 238, 196, 1)";
-        drawDove(ctx!, d.size, Math.sin(d.age * 9));
-        ctx!.restore();
-      }
-      doves = doves.filter((d) => d.age < d.dur);
-
       ctx!.globalAlpha = 1;
       if (visible) raf = requestAnimationFrame(frame);
     }
@@ -393,9 +340,10 @@ export default function GoldenLight({
     <canvas
       ref={canvasRef}
       aria-hidden
-      // Reaches above and beside the film so light can overflow the frame into
-      // the dark band; the home page hero clips it (overflow-hidden).
-      className="pointer-events-none absolute -left-24 -top-[22rem] z-10 h-[calc(100%+22rem)] w-[calc(100%+12rem)]"
+      // Spans the full viewport width and reaches above the film, so light can
+      // overflow the frame into the dark band without hitting a visible edge;
+      // the home page hero clips it (overflow-hidden).
+      className="pointer-events-none absolute -top-[22rem] left-1/2 z-10 h-[calc(100%+22rem)] w-screen -translate-x-1/2"
     />
   );
 }

@@ -2,7 +2,7 @@
 
 > God node · 8 connections · `src/components/PageHeader.tsx`
 
-**Community:** [About & join pages](About_&_join_pages.md)
+**Community:** [Notices](Notices.md)
 
 ## Connections by Relation
 

@@ -180,9 +180,9 @@
     "semantic_hash": "79c903d0890e6bf6503992b62541cb03"
   },
   "README.md": {
-    "mtime": 1796099299.3031967,
-    "seen": 1796099300.139714,
-    "ast_hash": "e8c5b989c2e19eccba258b51cdab24a9",
+    "mtime": 1796099376.4384134,
+    "seen": 1796099463.5635269,
+    "ast_hash": "085e3c7ff4b7d7b85a5654e24c7a4698",
     "semantic_hash": ""
   },
   "docs/weekly-audio-upload.md": {
@@ -216,9 +216,9 @@
     "semantic_hash": ""
   },
   "src/components/GoldenLight.tsx": {
-    "mtime": 1796099197.8759816,
-    "seen": 1796099300.1397007,
-    "ast_hash": "30ad0de38995c0621e6cd15faf2b3b58",
+    "mtime": 1796099428.7290747,
+    "seen": 1796099463.5635152,
+    "ast_hash": "817853621e7f0c94864e169f97dee8d0",
     "semantic_hash": ""
   }
 }
