@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import SectionHeading from "@/components/SectionHeading";
+import PageHeader from "@/components/PageHeader";
 import EmptyState from "@/components/EmptyState";
 import AudioPlaylist from "@/components/AudioPlaylist";
 import { site } from "@/data/site";
@@ -11,24 +11,21 @@ export const metadata: Metadata = {
 
 export default function AudioPage() {
   return (
-    <div className="mx-auto max-w-3xl px-5 py-16">
-      <SectionHeading
+    <>
+      <PageHeader
         title="주간 찬양"
-        description="주일 예배 찬양 음원입니다. 제목을 클릭하면 바로 재생됩니다."
+        description="주일 예배에서 드린 찬양입니다. 찬양 목록에서 곡 제목을 누르면 플레이어에 담겨 재생됩니다."
       />
-
-      {audioTracks.length === 0 ? (
-        <div className="mt-10">
+      <div className="mx-auto max-w-6xl px-5">
+        {audioTracks.length === 0 ? (
           <EmptyState
-            title="아직 등록된 음원이 없습니다"
-            description="public/audio 폴더에 mp3 파일을 추가하고 src/data/audio.ts 파일에 경로를 등록해주세요."
+            title="아직 올라온 음원이 없습니다"
+            description="주일 찬양 음원이 올라오면 이곳에서 들으실 수 있습니다."
           />
-        </div>
-      ) : (
-        <div className="mt-10">
+        ) : (
           <AudioPlaylist tracks={audioTracks} />
-        </div>
-      )}
-    </div>
+        )}
+      </div>
+    </>
   );
 }

@@ -2,36 +2,24 @@ import { site } from "@/data/site";
 
 export default function Footer() {
   return (
-    <footer className="border-t border-border/70 bg-primary text-white/85">
-      <div className="mx-auto max-w-6xl px-5 py-10">
-        <div className="flex flex-col gap-6 sm:flex-row sm:items-start sm:justify-between">
-          <div>
-            <p className="font-display text-lg font-semibold text-white">
-              {site.choirName}
-            </p>
-            <p className="mt-1 text-sm text-white/70">
-              {site.churchName} · {site.service}
-            </p>
-          </div>
-          <div className="text-sm text-white/70">
-            <p className="italic">
-              &ldquo;{site.tagline}&rdquo;
-            </p>
-            <p className="mt-1">{site.verseRef}</p>
-          </div>
-        </div>
-        <div className="mt-8 flex flex-col gap-2 border-t border-white/15 pt-6 text-xs text-white/55 sm:flex-row sm:items-center sm:justify-between">
-          <p>
-            © {new Date().getFullYear()} {site.choirName}. All rights
-            reserved.
+    <footer className="bg-ink pb-24 text-paper sm:pb-0">
+      <div className="mx-auto flex max-w-6xl flex-col gap-8 px-5 py-12 sm:flex-row sm:items-end sm:justify-between">
+        <div>
+          <p className="font-myeongjo text-2xl font-bold">{site.choirName}</p>
+          <p className="mt-1 text-sm text-paper/70">
+            {site.churchName} · {site.service}
           </p>
+        </div>
+        <div className="text-sm text-paper/70 sm:text-right">
+          <p className="font-myeongjo text-paper/90">{site.tagline}</p>
+          <p className="mt-0.5">{site.verseRef}</p>
           <a
             href={site.churchUrl}
             target="_blank"
             rel="noreferrer"
-            className="underline decoration-white/30 underline-offset-4 hover:text-white"
+            className="mt-4 inline-block border-b border-paper/40 pb-0.5 text-paper transition-colors hover:border-paper"
           >
-            {site.churchName} 홈페이지 바로가기
+            {site.churchName} 홈페이지
           </a>
         </div>
       </div>

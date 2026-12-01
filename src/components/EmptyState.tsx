@@ -3,16 +3,14 @@ export default function EmptyState({
   description,
 }: {
   title: string;
-  description: string;
+  description?: string;
 }) {
   return (
-    <div className="border border-dashed border-border bg-background-alt/60 px-6 py-16 text-center">
-      <p className="font-display text-lg font-semibold text-primary">
-        {title}
-      </p>
-      <p className="mx-auto mt-2 max-w-md text-sm text-foreground-muted">
-        {description}
-      </p>
+    <div className="border-y border-rule py-12">
+      <p className="font-myeongjo text-lg font-semibold text-ink">{title}</p>
+      {description && (
+        <p className="mt-1.5 max-w-md text-[15px] text-ink-2">{description}</p>
+      )}
     </div>
   );
 }
