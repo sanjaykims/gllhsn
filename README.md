@@ -1,48 +1,115 @@
-# 호산나찬양대 (갈릴리교회)
+# Hosanna Choir (호산나찬양대) — Galilee Church
 
-갈릴리교회 호산나찬양대 홈페이지입니다. Next.js(App Router) + TypeScript + Tailwind CSS로 제작되었습니다.
+The website of the Hosanna Choir at Galilee Church (갈릴리교회), the choir that
+leads worship at the second Sunday service. Live at
+<https://gllhsn.vercel.app>.
 
-## 개발 서버 실행
+The code, comments and docs are in English. Everything visitors read on the
+site is Korean.
+
+## Stack
+
+- [Next.js](https://nextjs.org) 16 (App Router) with React 19 and TypeScript
+- [Tailwind CSS](https://tailwindcss.com) 4 (tokens in `src/app/globals.css`)
+- [Supabase](https://supabase.com) for the sheet-music library (`/scores`)
+- SoundCloud embeds for weekly recordings, YouTube embeds for videos
+- Hosted on [Vercel](https://vercel.com); every push to `main` deploys
+
+This Next.js version differs from older ones. Before changing framework code,
+read the guide in `node_modules/next/dist/docs/` (see `AGENTS.md`).
+
+## Getting started
+
+Requires Node.js 20 or later.
 
 ```bash
 npm install
-npm run dev
+cp .env.example .env.local   # then fill in the Supabase values
+npm run dev                  # http://localhost:3000
 ```
 
-http://localhost:3000 에서 확인할 수 있습니다.
+The site builds and runs without the Supabase values; only `/scores` needs
+them and shows a notice when they are missing.
 
-## 콘텐츠 수정하기
-
-대부분의 콘텐츠는 코드를 몰라도 아래 파일들만 수정하면 사이트에 반영됩니다.
-
-| 내용 | 파일 |
+| Command | What it does |
 | --- | --- |
-| 사이트 이름/태그라인/연습 요일·시간·장소 | `src/data/site.ts` |
-| 지휘자·반주자·성가대장, 파트 인원 | `src/data/members.ts` |
-| 공지사항 | `src/data/notices.ts` |
-| 찬양 영상 (유튜브) | `src/data/videos.ts` |
-| 사진 갤러리 | `src/data/gallery.ts` (이미지는 `public/gallery/`에 추가) |
-| 주간 찬양 음원 | `src/data/audio.ts` (mp3는 `public/audio/`에 추가) |
-| 악보 · 파트연습 자료 | 사이트의 `/scores` 페이지에서 '자료 올리기' (비밀번호 필요, Supabase 저장) |
+| `npm run dev` | Start the dev server |
+| `npm run build` | Production build |
+| `npm run start` | Serve the production build |
+| `npm run lint` | ESLint |
 
-각 파일 상단에 작성 예시와 안내 주석이 있습니다.
+## Environment variables
 
-매주 새 찬양 음원을 올리는 절차와 배포 관련 트러블슈팅은
-[`docs/weekly-audio-upload.md`](docs/weekly-audio-upload.md)를 참고하세요.
+| Name | Used by |
+| --- | --- |
+| `NEXT_PUBLIC_SUPABASE_URL` | `/scores` (sheet-music library) |
+| `NEXT_PUBLIC_SUPABASE_ANON_KEY` | `/scores` (sheet-music library) |
 
-## 배포 (Vercel)
+Set both in Vercel for **Production and Preview** (Project Settings →
+Environment Variables). The Supabase project must have the `gllhsn_scores`
+table, the `gllhsn_scores_insert` / `gllhsn_scores_delete` functions (which
+check the upload password) and the public `gllhsn-scores` storage bucket.
 
-1. [vercel.com](https://vercel.com)에 GitHub 계정으로 로그인
-2. "Add New Project" → 이 저장소(gllhsn) 선택 → Deploy
-3. 이후 `main` 브랜치에 푸시할 때마다 자동으로 재배포됩니다.
+## Editing content
 
-## 디자인
+Most content lives in plain data files; no other code needs to change.
 
-방향: **성전의 오전** — 색은 주일 예배 성가대석에서 가져왔습니다. 대원들 뒤 성전 벽의 청자색, 영대의 버건디, 깨끗한 흰색.
+| Content | File |
+| --- | --- |
+| Choir name, verse, service, rehearsal day/time/place | `src/data/site.ts` |
+| Conductor, accompanist, choir leader, voice parts | `src/data/members.ts` |
+| Notices | `src/data/notices.ts` |
+| Worship videos (YouTube) | `src/data/videos.ts` |
+| Photo gallery | `src/data/gallery.ts` (images in `public/gallery/`) |
+| Weekly hymn recordings (SoundCloud) | `src/data/audio.ts` — see [`docs/weekly-audio-upload.md`](docs/weekly-audio-upload.md) |
+| Sheet music and part-practice videos | On the site at `/scores` → “자료 올리기” (password required; stored in Supabase) |
+| Main menu | `src/data/nav.ts` |
 
-- 색 (`src/app/globals.css`의 `:root`): 바탕 `--canvas #f7f9f8`, 청자 `--celadon #a9cbcf` / `--celadon-soft #e4eff0`, 영대 버건디 `--stole #6b2233`, 먹색 `--ink #17181c`, 밤 `--night #121316`(푸터). 넓은 면은 청자만 쓰고, 버건디는 페이지의 주요 버튼·숫자·현재 위치에만 씁니다.
-- 글꼴: 모든 글은 Pretendard 한 가지(`src/app/fonts/pretendard/`에 자체 호스팅, OFL)로, 굵기는 400/500/600만 씁니다. 명조(Noto Serif KR)는 성경 말씀(`.scripture`)에만 씁니다.
-- 글자 크기 단계: 13 라벨(`.t-label`) · 16 본문 · 20 리드(`.t-lead`) · 28 섹션(`.t-section`) · 페이지 제목(`.t-title`) · 홈 제목(`.t-display`). 새 크기를 만들지 말고 이 단계를 쓰세요.
-- 시그니처: 홈 첫 화면의 어두운 띠 — 이름을 크게 쓰고, 그 아래 성가대 영상을 원래 비율(20:9) 그대로 잘라내지 않고 보여 줘서 대원 전체가 보이게 합니다. 영상 위에는 글자를 얹지 않습니다.
-- 모션: 홈 첫 화면 글자의 한 번의 등장 애니메이션만. 영상은 무음 반복(`public/media/choir-loop.*`)이며 '움직임 줄이기'/데이터 절약 설정이면 정지 사진만 보여주고, 멈춤 버튼이 있습니다.
-- 공유 미리보기 이미지: `src/app/opengraph-image.jpg` (성가대 사진).
+Each data file starts with a comment showing the format.
+
+## Project layout
+
+```
+src/
+  app/            routes (home, about, videos, gallery, audio, scores, notices, join)
+    globals.css   colour and type tokens
+    fonts/        self-hosted Pretendard
+  components/     Header, Footer, TabBar (mobile), ChoirFilm, AudioPlaylist, …
+  data/           editable content
+  lib/supabase.ts Supabase client
+public/media/     home-page choir film and poster
+docs/             how-to guides
+```
+
+## Design
+
+Direction: **the sanctuary at eleven** (성전의 오전). The colours come from the
+choir's own Sunday: the celadon wall of the chancel behind them, the burgundy
+of their stoles, and clean sanctuary white.
+
+- **Colour** (`:root` in `src/app/globals.css`): canvas `--canvas #f7f9f8`,
+  celadon `--celadon #a9cbcf` / `--celadon-soft #e4eff0`, stole burgundy
+  `--stole #6b2233`, ink `--ink #17181c`, night `--night #121316` (home
+  header band and footer). Celadon is the only large field; burgundy is kept
+  for the main action, numerals and the current page.
+- **Type:** Pretendard for everything (self-hosted in `src/app/fonts/pretendard/`,
+  OFL) at weights 400/500/600. Noto Serif KR (myeongjo) is used only for
+  Scripture (`.scripture`).
+- **Type ladder:** 13 label (`.t-label`) · 16 body · 20 lead (`.t-lead`) ·
+  28 section (`.t-section`) · page title (`.t-title`) · home title
+  (`.t-display`). Use these steps rather than adding new sizes.
+- **Signature:** the dark band at the top of the home page — the choir's name
+  set large, with the choir film below it at its own 20:9 shape, uncropped
+  and with nothing laid over the singers, so every member is visible.
+- **Motion:** one entrance animation in the home header band. The film is a
+  silent loop (`public/media/choir-loop.*`) with a pause button; visitors who
+  ask for reduced motion or data saving get the still photo instead.
+- **Mobile:** below 640px a bottom tab bar (`TabBar`) replaces the header
+  menu, and the layout keeps clear of the iPhone home indicator and notch.
+- **Link previews:** `src/app/opengraph-image.jpg` (a photo of the choir).
+
+## Deploying
+
+Vercel deploys every push to `main` automatically. If a build fails, Vercel
+keeps serving the last good deployment, so after merging check that the
+newest production deployment is **Ready** in the Vercel dashboard.
