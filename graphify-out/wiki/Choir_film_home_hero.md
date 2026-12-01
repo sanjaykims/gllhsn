@@ -1,19 +1,24 @@
-# Grace light effect (home film)
+# Choir film (home hero)
 
-> 16 nodes · cohesion 0.17
+> 21 nodes · cohesion 0.14
 
 ## Key Concepts
 
 - **GoldenLight()** (15 connections) — `src/components/GoldenLight.tsx`
+- **ChoirFilm.tsx** (6 connections) — `src/components/ChoirFilm.tsx`
+- **ChoirFilm()** (5 connections) — `src/components/ChoirFilm.tsx`
 - **GoldenLight.tsx** (5 connections) — `src/components/GoldenLight.tsx`
 - **frame()** (3 connections) — `src/components/GoldenLight.tsx`
 - **local()** (3 connections) — `src/components/GoldenLight.tsx`
+- **motionAllowed()** (2 connections) — `src/components/ChoirFilm.tsx`
+- **subscribe()** (2 connections) — `src/components/ChoirFilm.tsx`
 - **glowSprite()** (2 connections) — `src/components/GoldenLight.tsx`
 - **faceDim()** (2 connections) — `src/components/GoldenLight.tsx`
 - **onDown()** (2 connections) — `src/components/GoldenLight.tsx`
 - **onMove()** (2 connections) — `src/components/GoldenLight.tsx`
 - **start()** (2 connections) — `src/components/GoldenLight.tsx`
 - **raySprite()** (2 connections) — `src/components/GoldenLight.tsx`
+- **toggle()** (1 connections) — `src/components/ChoirFilm.tsx`
 - **onCancel()** (1 connections) — `src/components/GoldenLight.tsx`
 - **onLeave()** (1 connections) — `src/components/GoldenLight.tsx`
 - **onUp()** (1 connections) — `src/components/GoldenLight.tsx`
@@ -27,12 +32,13 @@
 
 ## Source Files
 
+- `src/components/ChoirFilm.tsx`
 - `src/components/GoldenLight.tsx`
 
 ## Audit Trail
 
-- EXTRACTED: 16 (70%)
-- INFERRED: 7 (30%)
+- EXTRACTED: 22 (71%)
+- INFERRED: 9 (29%)
 - AMBIGUOUS: 0 (0%)
 
 ---

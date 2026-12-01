@@ -1,6 +1,6 @@
 # ScoresPage()
 
-> God node · 6 connections · `src/app/scores/page.tsx`
+> God node · 7 connections · `src/app/scores/page.tsx`
 
 **Community:** [Scores library (Supabase)](Scores_library_Supabase.md)
 
@@ -8,6 +8,7 @@
 
 ### calls
 - fetchRows() `EXTRACTED`
+- slidesOf() `EXTRACTED`
 - youtubeEmbedUrl() `EXTRACTED`
 
 ### contains

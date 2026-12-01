@@ -125,13 +125,19 @@ Everything else is space and thin lines, so the choir film carries the colour.
   cut from the 2026-11-29 service with the burned-in lyrics removed by AI
   inpainting (LaMa), graded bright, with a slow diagonal 3D camera move
   rendered from an AI depth map (MiDaS).
-- **Home page layout:** full-width bands that alternate like a concert
-  programme: the film on ink; this week's hymn as a burgundy card laid over
-  the film's corner; the verse on paper; the rehearsal details on ink
-  beside a choir photo; notices on paper; the
-  invitation over a choir photo washed in burgundy (grayscale image with
-  `mix-blend-multiply`). The photos are stills from the same service
-  (`public/media/choir-*-YYYYMMDD.jpg`).
+- **Slides:** every page is a stack of full-screen slides (`Slide`). Each
+  slide fills the screen between the header and the phone tab bar; one
+  swipe or wheel step snaps to the next slide (CSS scroll snap, turned on by
+  `Deck` in the layout), and the slide's content rises in as it arrives.
+  Keep each slide short enough for a small phone (360×640); split longer
+  content into more slides (`chunk()` in `src/lib/chunk.ts`). Lists are
+  split this way: five songs, four notices, six photos or one video per
+  slide. Without JavaScript the pages scroll normally with everything shown.
+- **Home page:** the choir film on ink; this week's hymn on burgundy; the
+  verse on paper, lit word by word; the rehearsal details on ink beside a
+  choir photo; notices (when there are any); and the invitation over a choir
+  photo washed in burgundy (grayscale image with `mix-blend-multiply`). The
+  photos are stills from the same service (`public/media/choir-*-YYYYMMDD.jpg`).
 - **Motion:** one entrance animation in the home header band. The film is a
   silent loop (`public/media/choir-loop-YYYYMMDD.*`; give a new date to every
   new cut so pages opened before a deploy keep their matching video) with soft
@@ -141,10 +147,8 @@ Everything else is space and thin lines, so the choir film carries the colour.
   wave. One big moment plays at a time and the band where the faces are is
   kept dimmer. The pause button stops the film and the light; reduced motion
   and data saving get the still photo and no animation.
-- **Home page interactions:** the verse (Psalm 150:6) lights up word by word
-  as it scrolls past (`VerseScroll`); a live countdown to the
-  next rehearsal in Korea time (`NextGathering`); sections below the fold
-  fade up as they arrive (`Reveal`). The invitation sits on a burgundy band.
+- **Home page interactions:** a live countdown to the next rehearsal in Korea
+  time (`NextGathering`).
 - **Mobile:** below 640px a bottom tab bar (`TabBar`) replaces the header
   menu, and the layout keeps clear of the iPhone home indicator and notch.
 - **Link previews:** `src/app/opengraph-image.jpg` (a photo of the choir).

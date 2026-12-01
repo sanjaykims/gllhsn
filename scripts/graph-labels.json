@@ -15,5 +15,7 @@
   "src/app/gallery/page.tsx": "Gallery",
   "docs/weekly-audio-upload.md": "Docs: weekly upload guide",
   "README.md": "Docs: README",
-  "src/components/GoldenLight.tsx": "Grace light effect (home film)"
+  "src/components/GoldenLight.tsx": "Grace light effect (home film)",
+  "src/components/Slide.tsx": "Slides (one screen per slide)",
+  "src/components/Deck.tsx": "Slides (one screen per slide)"
 }

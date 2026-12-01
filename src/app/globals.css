@@ -138,14 +138,67 @@ h3 {
   outline-color: var(--canvas);
 }
 
-/* Scroll reveal (see Reveal.tsx): only content below the fold waits. */
-.reveal {
-  transition: opacity 0.9s cubic-bezier(0.2, 0.7, 0.2, 1),
+/*
+  Slides (see Slide.tsx and Deck.tsx). Each slide fills the screen between
+  the sticky header (4rem) and, on phones, the tab bar; scrolling snaps one
+  slide at a time and a slide's content rises in when it arrives. The
+  hidden starting state only applies once Deck has set `html.deck`.
+*/
+:root {
+  --tabbar: calc(53px + env(safe-area-inset-bottom));
+}
+@media (min-width: 640px) {
+  :root {
+    --tabbar: 0px;
+  }
+}
+html.deck {
+  scroll-snap-type: y mandatory;
+  scroll-padding-top: 4rem;
+}
+html.deck main {
+  padding-bottom: 0;
+}
+html.deck body > footer {
+  scroll-snap-align: end;
+}
+.slide {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-height: calc(100svh - 4rem - var(--tabbar));
+  scroll-snap-align: start;
+  scroll-snap-stop: always;
+}
+html.deck .slide-inner > * {
+  opacity: 0;
+  transform: translateY(32px);
+  transition:
+    opacity 0.7s ease,
     transform 0.9s cubic-bezier(0.2, 0.7, 0.2, 1);
 }
-.reveal-wait {
-  opacity: 0;
-  transform: translateY(28px);
+html.deck .slide-inner > :nth-child(2) { transition-delay: 0.1s; }
+html.deck .slide-inner > :nth-child(3) { transition-delay: 0.2s; }
+html.deck .slide-inner > :nth-child(4) { transition-delay: 0.3s; }
+html.deck .slide-inner > :nth-child(n + 5) { transition-delay: 0.4s; }
+html.deck .slide.is-active .slide-inner > * {
+  opacity: 1;
+  transform: none;
+}
+html.deck .verse-word {
+  opacity: 0.15;
+  transition: opacity 0.6s ease;
+  transition-delay: calc(0.3s + var(--w, 0) * 0.14s);
+}
+html.deck .slide.is-active .verse-word {
+  opacity: 1;
+}
+@keyframes nudge {
+  0%, 100% { transform: translate(-50%, 0); }
+  50% { transform: translate(-50%, 6px); }
+}
+.slide-hint {
+  animation: nudge 2.4s ease-in-out infinite;
 }
 
 /* One orchestrated entrance, in the hero only. */

@@ -4,7 +4,7 @@ import ChoirFilm from "@/components/ChoirFilm";
 import SoundCloudPlayer from "@/components/SoundCloudPlayer";
 import VerseScroll from "@/components/VerseScroll";
 import NextGathering from "@/components/NextGathering";
-import Reveal from "@/components/Reveal";
+import Slide from "@/components/Slide";
 import { site } from "@/data/site";
 import { notices } from "@/data/notices";
 import { audioTracks } from "@/data/audio";
@@ -13,10 +13,10 @@ import { parts } from "@/data/members";
 const delay = (ms: number) => ({ "--d": `${ms}ms` }) as React.CSSProperties;
 
 /*
-  The page alternates full-width bands, like a concert programme: the choir
-  film on ink, this week's hymn as a burgundy card laid over its corner, the
-  verse on paper, the gathering on ink beside a photo, notices on paper,
-  and the invitation over a burgundy-washed photo of the choir.
+  Six slides, one screen each, alternating like a concert programme: the
+  choir film on ink, this week's hymn on burgundy, the verse on paper, the
+  gathering on ink beside a photo, notices on paper (when there are any), and
+  the invitation over a burgundy-washed photo of the choir.
 */
 export default function Home() {
   const recentNotices = notices.slice(0, 3);
@@ -50,11 +50,11 @@ export default function Home() {
     <>
       {/*
         The choir, edge to edge. Phones: the name above the film so every
-        singer is on the first screen. Wide screens: the name sits over the
-        bottom of the film, on a fade that stays below the faces.
+        singer is on screen. Wide screens: the name sits over the bottom of
+        the film, on a fade that stays below the faces.
       */}
-      <section className="on-dark relative overflow-hidden bg-night text-canvas">
-        <div className="px-5 pb-6 pt-9 sm:pb-8 sm:pt-12 lg:hidden">
+      <Slide tone="ink" bare className="overflow-hidden">
+        <div className="px-5 pb-6 pt-6 sm:pb-8 lg:hidden">
           <p className="rise t-label text-canvas/70">
             {site.churchName} · {site.service}
           </p>
@@ -68,7 +68,7 @@ export default function Home() {
               aria-hidden
               className="pointer-events-none absolute inset-0 z-20 hidden bg-[linear-gradient(to_top,var(--night)_0%,color-mix(in_srgb,var(--night)_55%,transparent)_20%,transparent_40%)] lg:block"
             />
-            <div className="absolute bottom-0 left-0 z-20 hidden max-w-[52%] px-10 pb-10 lg:block xl:px-16 xl:pb-14">
+            <div className="absolute bottom-0 left-0 z-20 hidden max-w-[60%] px-10 pb-10 lg:block xl:px-16 xl:pb-14">
               <p className="rise t-label text-canvas/80" style={delay(300)}>
                 {site.churchName} · {site.service}
               </p>
@@ -81,39 +81,51 @@ export default function Home() {
             </div>
           </ChoirFilm>
         </div>
-        <div className="px-5 pb-14 pt-7 sm:pb-16 lg:hidden">{actions}</div>
-      </section>
+        <div className="px-5 pb-6 pt-7 lg:hidden">{actions}</div>
+      </Slide>
 
-      {/* This week's hymn: a programme card laid over the film's corner. */}
       {latestTrack && (
-        <section aria-labelledby="this-week" className="relative z-30 px-5 lg:px-10 xl:px-16">
-          <div className="on-dark -mt-8 rounded-md bg-stole p-6 text-canvas shadow-[0_28px_60px_-24px_rgba(14,42,53,0.6)] sm:p-9 lg:-mt-28 lg:ml-auto lg:w-[min(44rem,48%)]">
-            <p id="this-week" className="t-label text-canvas/75">
-              이번 주 찬양
+        <Slide tone="stole" aria-labelledby="this-week">
+          <p id="this-week" className="t-label text-canvas/75">
+            이번 주 찬양
+          </p>
+          <div>
+            <p className="t-display mt-2 max-w-4xl">{latestTrack.title}</p>
+            <p className="num mt-3 text-lg text-canvas/80">
+              {latestTrack.dateLabel} 주일
             </p>
-            <p className="t-title mt-2">{latestTrack.title}</p>
-            <p className="num mt-2 text-base text-canvas/80">{latestTrack.dateLabel} 주일</p>
-            <div className="mt-6 overflow-hidden rounded-[4px] bg-canvas">
-              <SoundCloudPlayer url={latestTrack.soundcloudUrl} title={latestTrack.title} height={166} />
-            </div>
+          </div>
+          <div className="mt-8 max-w-2xl overflow-hidden rounded-[4px] bg-canvas">
+            <SoundCloudPlayer
+              url={latestTrack.soundcloudUrl}
+              title={latestTrack.title}
+              height={166}
+            />
+          </div>
+          <div>
             <Link
               href="/audio"
-              className="-my-2 mt-3 inline-flex min-h-11 items-center py-2 text-[15px] font-medium text-canvas underline decoration-canvas/60 decoration-[1.5px] underline-offset-4 transition-colors hover:decoration-canvas"
+              className="mt-4 inline-flex min-h-11 items-center text-base font-medium text-canvas underline decoration-canvas/60 decoration-[1.5px] underline-offset-4 transition-colors hover:decoration-canvas"
             >
               지난 찬양 {audioTracks.length - 1}곡 더 듣기
             </Link>
           </div>
-        </section>
+        </Slide>
       )}
 
-      {/* The verse the choir is named for, lit word by word as it is read. */}
-      <section aria-label="찬양대 말씀" className="mx-auto max-w-6xl px-5 py-20 sm:py-32">
+      {/* The verse the choir is named for, lit word by word. */}
+      <Slide aria-label="찬양대 말씀">
         <VerseScroll text={site.tagline} cite={site.verseRef} />
-      </section>
+      </Slide>
 
       {/* When and where, beside the singers. */}
-      <section aria-labelledby="gather" className="on-dark grid bg-night text-canvas lg:grid-cols-2">
-        <div className="relative aspect-[4/3] lg:aspect-auto lg:min-h-[34rem]">
+      <Slide
+        tone="ink"
+        bare
+        aria-labelledby="gather"
+        className="lg:grid lg:grid-cols-2"
+      >
+        <div className="relative h-[24svh] shrink-0 lg:h-auto">
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
             src="/media/choir-centre-20261201.jpg"
@@ -124,46 +136,61 @@ export default function Home() {
             className="absolute inset-0 h-full w-full object-cover object-[50%_30%]"
           />
         </div>
-        <div className="px-5 py-14 sm:px-10 sm:py-20 lg:px-16 lg:py-24">
+        <div className="slide-inner flex flex-1 flex-col justify-center px-5 py-8 sm:px-10 lg:px-16">
           <h2 id="gather" className="t-title">
             모임 안내
           </h2>
-          <div className="mt-4">
+          <div className="mt-3">
             <NextGathering onDark />
           </div>
-          <dl className="mt-8 max-w-lg">
+          <dl className="mt-6 max-w-lg">
             {schedule.map((row) => (
               <div
                 key={row.label}
-                className="grid grid-cols-[5.5rem_1fr] items-baseline gap-4 border-t border-canvas/25 py-4 last:border-b"
+                className="grid grid-cols-[5.5rem_1fr] items-baseline gap-4 border-t border-canvas/25 py-3 last:border-b sm:py-4"
               >
                 <dt className="t-label text-canvas/75">{row.label}</dt>
-                <dd className="text-lg font-semibold leading-snug">{row.value}</dd>
+                <dd className="text-lg font-semibold leading-snug">
+                  {row.value}
+                </dd>
               </div>
             ))}
           </dl>
         </div>
-      </section>
+      </Slide>
 
       {recentNotices.length > 0 && (
-        <section aria-labelledby="notices" className="mx-auto max-w-6xl px-5 pt-20 sm:pt-28">
-          <SectionHeading id="notices" title="공지사항" action={{ href: "/notices", label: "전체 보기" }} />
+        <Slide aria-labelledby="notices">
+          <SectionHeading
+            id="notices"
+            title="공지사항"
+            action={{ href: "/notices", label: "전체 보기" }}
+          />
           <ul className="mt-8 border-t border-ink">
             {recentNotices.map((n) => (
-              <li key={n.id} className="flex items-baseline gap-4 border-b border-line py-4">
-                <span className="shrink-0 text-sm font-semibold text-stole">{n.category}</span>
+              <li
+                key={n.id}
+                className="flex items-baseline gap-4 border-b border-line py-4"
+              >
+                <span className="shrink-0 text-sm font-semibold text-stole">
+                  {n.category}
+                </span>
                 <span className="min-w-0 flex-1 font-medium">{n.title}</span>
-                <span className="num shrink-0 text-sm text-ink-2">{n.date}</span>
+                <span className="num shrink-0 text-sm text-ink-2">
+                  {n.date}
+                </span>
               </li>
             ))}
           </ul>
-        </section>
+        </Slide>
       )}
 
       {/* The invitation, over the choir washed in the stole's burgundy. */}
-      <section
+      <Slide
+        tone="stole"
+        bare
         aria-labelledby="invite"
-        className={`on-dark relative isolate -mb-16 overflow-hidden bg-stole text-canvas sm:-mb-28 ${recentNotices.length > 0 ? "mt-20 sm:mt-28" : ""}`}
+        className="isolate overflow-hidden"
       >
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img
@@ -176,27 +203,31 @@ export default function Home() {
         />
         <div
           aria-hidden
-          className="absolute inset-0 -z-10 bg-[linear-gradient(to_top,var(--stole)_15%,transparent_75%)] lg:bg-[linear-gradient(to_right,var(--stole)_25%,transparent_80%)]"
+          className="absolute inset-0 -z-10 bg-[linear-gradient(to_top,var(--stole)_20%,transparent_80%)] lg:bg-[linear-gradient(to_right,var(--stole)_25%,transparent_80%)]"
         />
-        <Reveal className="mx-auto max-w-6xl px-5 pb-20 pt-48 sm:pb-28 sm:pt-64 lg:py-36">
+        <div className="slide-inner mx-auto mt-auto w-full max-w-6xl px-5 py-12 sm:py-16 lg:my-auto">
           <h2 id="invite" className="t-display">
             함께
             <br />
             찬양해요
           </h2>
           <p className="t-lead mt-6 max-w-md text-canvas/90">
-            {site.churchName} 성도라면 누구나 함께하실 수 있습니다. 주일 점심식사 후{" "}
-            {site.rehearsal.place}로 오세요.
+            {site.churchName} 성도라면 누구나 함께하실 수 있습니다. 주일
+            점심식사 후 {site.rehearsal.place}로 오세요.
           </p>
-          <p className="mt-3 text-base text-canvas/80">{parts.map((p) => p.name).join(" · ")}</p>
-          <Link
-            href="/join"
-            className="mt-8 inline-flex h-12 items-center rounded-full bg-canvas px-7 text-base font-semibold text-stole transition-colors hover:bg-mist active:bg-mist"
-          >
-            새가족 안내 보기
-          </Link>
-        </Reveal>
-      </section>
+          <p className="mt-3 text-base text-canvas/80">
+            {parts.map((p) => p.name).join(" · ")}
+          </p>
+          <div>
+            <Link
+              href="/join"
+              className="mt-8 inline-flex h-12 items-center rounded-full bg-canvas px-7 text-base font-semibold text-stole transition-colors hover:bg-mist active:bg-mist"
+            >
+              새가족 안내 보기
+            </Link>
+          </div>
+        </div>
+      </Slide>
     </>
   );
 }

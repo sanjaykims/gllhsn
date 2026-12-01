@@ -4,6 +4,7 @@ import "@fontsource-variable/noto-serif-kr";
 import "./globals.css";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
+import Deck from "@/components/Deck";
 import TabBar from "@/components/TabBar";
 import { site } from "@/data/site";
 
@@ -55,6 +56,7 @@ export default function RootLayout({
         </main>
         <Footer />
         <TabBar />
+        <Deck />
       </body>
     </html>
   );

@@ -1,19 +1,20 @@
-/** Title block for inner pages: the page's one h1 above a thin rule. */
+import Slide from "@/components/Slide";
+
+/** The first slide of an inner page: the page's one h1 and a short lead. */
 export default function PageHeader({
   title,
   description,
+  children,
 }: {
   title: string;
   description?: string;
+  children?: React.ReactNode;
 }) {
   return (
-    <header className="mb-12 border-b border-line">
-      <div className="mx-auto max-w-6xl px-5 pb-6 pt-16 sm:pt-24">
-        <h1 className="t-title text-ink">{title}</h1>
-        {description && (
-          <p className="t-lead mt-5 max-w-2xl text-ink-2">{description}</p>
-        )}
-      </div>
-    </header>
+    <Slide hint>
+      <h1 className="t-display text-ink">{title}</h1>
+      {description && <p className="t-lead mt-6 max-w-2xl text-ink-2">{description}</p>}
+      {children && <div className="mt-8">{children}</div>}
+    </Slide>
   );
 }

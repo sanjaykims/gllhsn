@@ -11,12 +11,12 @@
 
 ### imports
 - app/page.tsx `EXTRACTED`
+- gallery/page.tsx `EXTRACTED`
+- notices/page.tsx `EXTRACTED`
+- layout.tsx `EXTRACTED`
 - about/page.tsx `EXTRACTED`
 - audio/page.tsx `EXTRACTED`
 - join/page.tsx `EXTRACTED`
-- layout.tsx `EXTRACTED`
-- gallery/page.tsx `EXTRACTED`
-- notices/page.tsx `EXTRACTED`
 - videos/page.tsx `EXTRACTED`
 - Header.tsx `EXTRACTED`
 - Footer.tsx `EXTRACTED`
