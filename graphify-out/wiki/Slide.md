@@ -2,7 +2,7 @@
 
 > God node · 12 connections · `src/components/Slide.tsx`
 
-**Community:** [About & join pages](About_&_join_pages.md)
+**Community:** [Notices](Notices.md)
 
 ## Connections by Relation
 

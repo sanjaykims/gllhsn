@@ -2,7 +2,6 @@ import Link from "next/link";
 import SectionHeading from "@/components/SectionHeading";
 import ChoirFilm from "@/components/ChoirFilm";
 import SoundCloudPlayer from "@/components/SoundCloudPlayer";
-import VerseScroll from "@/components/VerseScroll";
 import NextGathering from "@/components/NextGathering";
 import Slide from "@/components/Slide";
 import { site } from "@/data/site";
@@ -13,10 +12,10 @@ import { parts } from "@/data/members";
 const delay = (ms: number) => ({ "--d": `${ms}ms` }) as React.CSSProperties;
 
 /*
-  Six slides, one screen each, alternating like a concert programme: the
-  choir film on ink, this week's hymn on burgundy, the verse on paper, the
-  gathering on ink beside a photo, notices on paper (when there are any), and
-  the invitation over a burgundy-washed photo of the choir.
+  Five slides, one screen each, alternating like a concert programme: the
+  choir film on ink, this week's hymn on burgundy, the gathering on ink
+  beside a photo, notices on paper (when there are any), and the invitation
+  over a burgundy-washed photo of the choir.
 */
 export default function Home() {
   const recentNotices = notices.slice(0, 3);
@@ -112,11 +111,6 @@ export default function Home() {
           </div>
         </Slide>
       )}
-
-      {/* The verse the choir is named for, lit word by word. */}
-      <Slide aria-label="찬양대 말씀">
-        <VerseScroll text={site.tagline} cite={site.verseRef} />
-      </Slide>
 
       {/* When and where, beside the singers. */}
       <Slide

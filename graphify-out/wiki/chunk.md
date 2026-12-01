@@ -2,7 +2,7 @@
 
 > God node · 9 connections · `src/lib/chunk.ts`
 
-**Community:** [Scores library (Supabase)](Scores_library_Supabase.md)
+**Community:** [Notices](Notices.md)
 
 ## Connections by Relation
 

@@ -146,7 +146,7 @@ Everything else is space and thin lines, so the choir film carries the colour.
   - The header is solid, not see-through, so it reads the same over every
     slide colour.
 - **Home page:** the choir film on ink; this week's hymn on burgundy; the
-  verse on paper, lit word by word; the rehearsal details on ink beside a
+  rehearsal details on ink beside a
   choir photo; notices (when there are any); and the invitation over a choir
   photo washed in burgundy (grayscale image with `mix-blend-multiply`). The
   photos are stills from the same service (`public/media/choir-*-YYYYMMDD.jpg`).

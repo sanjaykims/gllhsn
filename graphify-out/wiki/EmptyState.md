@@ -2,7 +2,7 @@
 
 > God node · 6 connections · `src/components/EmptyState.tsx`
 
-**Community:** [Scores library (Supabase)](Scores_library_Supabase.md)
+**Community:** [Notices](Notices.md)
 
 ## Connections by Relation
 
