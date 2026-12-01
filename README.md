@@ -122,11 +122,14 @@ of their stoles, and clean sanctuary white.
   with the burned-in lyrics removed by AI inpainting (LaMa); no text is laid
   over the singers.
 - **Motion:** one entrance animation in the home header band. The film is a
-  silent loop (`public/media/choir-loop.*`) with golden light over it
-  (`GoldenLight`): a warm haze from above, golden motes rising and
-  twinkling, a halo that follows the mouse, and a burst of light where the
-  visitor taps or clicks. The pause button stops the film and the light;
-  visitors who ask for reduced motion or data saving get the still photo
+  silent loop (`public/media/choir-loop.*`) with "grace overflowing from the
+  choir's praise" drawn over it (`GoldenLight`): light rays from above that
+  breathe slowly, gold rising from the choir like incense and overflowing
+  the frame into the dark band, a ripple of light where the visitor taps or
+  clicks, and a press-and-hold that gathers light and releases a large wave
+  (rarely with a small dove of light). One big moment plays at a time and
+  the band where the faces are is kept dimmer. The pause button stops the
+  film and the light; reduced motion and data saving get the still photo
   and no animation.
 - **Mobile:** below 640px a bottom tab bar (`TabBar`) replaces the header
   menu, and the layout keeps clear of the iPhone home indicator and notch.

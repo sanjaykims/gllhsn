@@ -22,10 +22,11 @@
 
 ## Relationships
 
-- [Notices](Notices.md) (6 shared connections)
+- [About & join pages](About_&_join_pages.md) (6 shared connections)
 - [Site shell (layout, header, footer, tab bar, nav, site data)](Site_shell_layout,_header,_footer,_tab_bar,_nav,_site_data.md) (4 shared connections)
-- [About & join pages](About_&_join_pages.md) (4 shared connections)
+- [Videos](Videos.md) (2 shared connections)
 - [Choir film (home hero)](Choir_film_home_hero.md) (2 shared connections)
+- [Notices](Notices.md) (2 shared connections)
 
 ## Source Files
 

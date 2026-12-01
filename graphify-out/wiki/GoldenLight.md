@@ -1,18 +1,22 @@
 # GoldenLight()
 
-> God node · 11 connections · `src/components/GoldenLight.tsx`
+> God node · 17 connections · `src/components/GoldenLight.tsx`
 
 **Community:** [Choir film (home hero)](Choir_film_home_hero.md)
 
 ## Connections by Relation
 
 ### calls
-- makeSprite() `EXTRACTED`
+- glowSprite() `EXTRACTED`
+- raySprite() `EXTRACTED`
 
 ### contains
 - GoldenLight.tsx `EXTRACTED`
+- [frame()](frame.md) `EXTRACTED`
 - local() `EXTRACTED`
-- frame() `EXTRACTED`
+- spark() `EXTRACTED`
+- faceDim() `EXTRACTED`
+- incense() `EXTRACTED`
 - start() `EXTRACTED`
 - stop() `EXTRACTED`
 
@@ -22,6 +26,8 @@
 ### indirect_call
 - onDown() `INFERRED`
 - onMove() `INFERRED`
+- onUp() `INFERRED`
+- onCancel() `INFERRED`
 - onLeave() `INFERRED`
 - resize() `INFERRED`
 

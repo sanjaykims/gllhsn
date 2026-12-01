@@ -27,7 +27,7 @@ export default function Home() {
         comes straight after the name so the choir is on the first screen; on
         wide screens the verse and actions move up beside the name.
       */}
-      <section className="grid bg-night text-canvas lg:grid-cols-[1fr_minmax(0,36rem)_minmax(0,36rem)_1fr]">
+      <section className="relative grid overflow-hidden bg-night text-canvas lg:grid-cols-[1fr_minmax(0,36rem)_minmax(0,36rem)_1fr]">
         <div className="px-5 pb-7 pt-10 sm:pb-10 sm:pt-16 lg:col-start-2 lg:row-start-1">
           <p className="rise t-label text-canvas/70">
             {site.churchName} · {site.service}

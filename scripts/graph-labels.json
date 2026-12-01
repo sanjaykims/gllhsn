@@ -15,5 +15,5 @@
   "src/app/gallery/page.tsx": "Gallery",
   "docs/weekly-audio-upload.md": "Docs: weekly upload guide",
   "README.md": "Docs: README",
-  "src/components/GoldenLight.tsx": "Golden light effect (home film)"
+  "src/components/GoldenLight.tsx": "Grace light effect (home film)"
 }

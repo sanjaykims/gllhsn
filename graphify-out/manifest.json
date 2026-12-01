@@ -60,10 +60,10 @@
     "semantic_hash": "de4d990b27ff7f13a0adee22108f7a8c"
   },
   "src/app/page.tsx": {
-    "mtime": 1796088995.863532,
-    "seen": 1796089203.290369,
-    "ast_hash": "2eafecaa0d9f084263374fc11ace1361",
-    "semantic_hash": "2eafecaa0d9f084263374fc11ace1361"
+    "mtime": 1796099197.8767803,
+    "seen": 1796099300.139692,
+    "ast_hash": "47b9382f484fba250acd07845a5d23ea",
+    "semantic_hash": ""
   },
   "src/app/scores/page.tsx": {
     "mtime": 1796089154.5615509,
@@ -84,9 +84,9 @@
     "semantic_hash": "65f95c87e45365a97ecf7bf643305149"
   },
   "src/components/ChoirFilm.tsx": {
-    "mtime": 1796098562.3992074,
-    "seen": 1796098583.435778,
-    "ast_hash": "663969e269f29e20e26e9abb673d1125",
+    "mtime": 1796099197.8747742,
+    "seen": 1796099300.1396968,
+    "ast_hash": "09eccc319a43579a1d563436ac7ae149",
     "semantic_hash": ""
   },
   "src/components/EmptyState.tsx": {
@@ -180,9 +180,9 @@
     "semantic_hash": "79c903d0890e6bf6503992b62541cb03"
   },
   "README.md": {
-    "mtime": 1796098582.7140224,
-    "seen": 1796098583.435792,
-    "ast_hash": "19eaa3517ff75945add8486e66e0e607",
+    "mtime": 1796099299.3031967,
+    "seen": 1796099300.139714,
+    "ast_hash": "e8c5b989c2e19eccba258b51cdab24a9",
     "semantic_hash": ""
   },
   "docs/weekly-audio-upload.md": {
@@ -216,9 +216,9 @@
     "semantic_hash": ""
   },
   "src/components/GoldenLight.tsx": {
-    "mtime": 1796098562.3987,
-    "seen": 1796098583.435781,
-    "ast_hash": "7bbc6d1cbf5369f0f194f3c5ac2c8d4e",
+    "mtime": 1796099197.8759816,
+    "seen": 1796099300.1397007,
+    "ast_hash": "30ad0de38995c0621e6cd15faf2b3b58",
     "semantic_hash": ""
   }
 }

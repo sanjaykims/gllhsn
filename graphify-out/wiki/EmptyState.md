@@ -2,7 +2,7 @@
 
 > God node · 6 connections · `src/components/EmptyState.tsx`
 
-**Community:** [Notices](Notices.md)
+**Community:** [Videos](Videos.md)
 
 ## Connections by Relation
 
