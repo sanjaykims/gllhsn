@@ -21,9 +21,9 @@ function motionAllowed() {
  * Silent loop of the choir singing. Renders the still first; the video is
  * only attached when the visitor hasn't asked for reduced motion or data
  * saving. A visible pause control satisfies WCAG 2.2.2 for looping media;
- * it stops the golden light layer too.
+ * it stops the light layer too.
  */
-export default function ChoirFilm({ alt }: { alt: string }) {
+export default function ChoirFilm({ alt, children }: { alt: string; children?: React.ReactNode }) {
   const videoRef = useRef<HTMLVideoElement>(null);
   const frameRef = useRef<HTMLDivElement>(null);
   const enabled = useSyncExternalStore(subscribe, motionAllowed, () => false);
@@ -49,9 +49,11 @@ export default function ChoirFilm({ alt }: { alt: string }) {
   // the light layer sits outside the frame so it can overflow past it.
   return (
     <div
-      // On wide screens, shrink to fit under the title so the whole choir is
-      // visible on the first screen (lg: title band ≈ 19.5rem incl. header).
-      className="relative mx-auto w-full max-w-[1600px] lg:w-[min(100%,calc((100svh-19.5rem)*16/9))]"
+      // Phones: full width. Tablets and laptops: the title and buttons sit
+      // above and below the film, so it shrinks to leave them room (~18rem).
+      // xl and up: the title sits over the film's lower edge, below the
+      // faces, so the film takes the whole screen under the header.
+      className="relative mx-auto w-full sm:w-[min(100%,calc((100svh-4rem-var(--tabbar)-18rem)*16/9))] xl:w-[min(100%,calc((100svh-4rem)*16/9))]"
     >
       <div
         ref={frameRef}
@@ -85,19 +87,15 @@ export default function ChoirFilm({ alt }: { alt: string }) {
             <source src="/media/choir-loop-20261201.mp4" type="video/mp4" />
           </video>
         )}
-        {/* Warm light falling on the choir from above. */}
-        <div
-          aria-hidden
-          className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_75%_65%_at_50%_-10%,rgb(255_196_92/0.42),transparent_72%)] mix-blend-soft-light"
-        />
       </div>
+      {children}
       {enabled && <GoldenLight active={playing} surface={frameRef} />}
       {enabled && (
         <button
           type="button"
           onClick={toggle}
           aria-label={playing ? "배경 영상과 빛 효과 멈춤" : "배경 영상과 빛 효과 재생"}
-          className="absolute right-3 top-3 z-20 flex h-10 w-10 items-center justify-center rounded-full bg-night/50 text-canvas backdrop-blur-sm transition-colors hover:bg-night/80 sm:right-5 sm:top-5"
+          className="absolute right-3 top-3 z-20 flex h-11 w-11 items-center justify-center rounded-full bg-night/75 text-canvas transition-colors hover:bg-night sm:right-5 sm:top-5"
         >
           <svg viewBox="0 0 16 16" width={14} height={14} aria-hidden fill="currentColor">
             {playing ? (

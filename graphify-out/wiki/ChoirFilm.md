@@ -2,7 +2,7 @@
 
 > God node · 5 connections · `src/components/ChoirFilm.tsx`
 
-**Community:** [Choir film (home hero)](Choir_film_home_hero.md)
+**Community:** [Home page & weekly hymns](Home_page_&_weekly_hymns.md)
 
 ## Connections by Relation
 

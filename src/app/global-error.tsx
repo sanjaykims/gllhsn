@@ -13,8 +13,8 @@ export default function GlobalError({ retry }: { error: unknown; retry: () => vo
           minHeight: "100vh",
           display: "grid",
           placeItems: "center",
-          background: "#f7f9f8",
-          color: "#17181c",
+          background: "#fbfcfc",
+          color: "#0e2a35",
           fontFamily: '"Apple SD Gothic Neo", "Malgun Gothic", system-ui, sans-serif',
           wordBreak: "keep-all",
           padding: "0 20px",
@@ -25,7 +25,7 @@ export default function GlobalError({ retry }: { error: unknown; retry: () => vo
           <h1 style={{ fontSize: 32, fontWeight: 600, margin: 0 }}>
             페이지를 불러오지 못했습니다
           </h1>
-          <p style={{ fontSize: 18, lineHeight: 1.7, color: "#555b61" }}>
+          <p style={{ fontSize: 18, lineHeight: 1.7, color: "#4b6068" }}>
             잠시 문제가 생겼습니다. 다시 시도해 주세요.
           </p>
           <button
@@ -38,7 +38,7 @@ export default function GlobalError({ retry }: { error: unknown; retry: () => vo
               border: 0,
               borderRadius: 6,
               background: "#6b2233",
-              color: "#f7f9f8",
+              color: "#fbfcfc",
               fontSize: 16,
               fontWeight: 600,
               cursor: "pointer",

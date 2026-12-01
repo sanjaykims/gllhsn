@@ -101,39 +101,66 @@ docs/             how-to guides
 
 ## Design
 
-Direction: **the sanctuary at eleven** (성전의 오전). The colours come from the
-choir's own Sunday: the celadon wall of the chancel behind them, the burgundy
-of their stoles, and clean sanctuary white.
+Direction: **three colours from the choir's Sunday** — white paper, the ink
+teal of the chancel wall behind the choir, and the burgundy of their stoles.
+Everything else is space and thin lines, so the choir film carries the colour.
 
-- **Colour** (`:root` in `src/app/globals.css`): canvas `--canvas #f7f9f8`,
-  celadon `--celadon #a9cbcf` / `--celadon-soft #e4eff0`, stole burgundy
-  `--stole #6b2233`, ink `--ink #17181c`, night `--night #121316` (home
-  header band and footer). Celadon is the only large field; burgundy is kept
-  for the main action, numerals and the current page.
-- **Type:** Pretendard for everything (self-hosted in `src/app/fonts/pretendard/`,
-  OFL) at weights 400/500/600. Noto Serif KR (myeongjo) is used only for
-  Scripture (`.scripture`).
+- **Colour** (`:root` in `src/app/globals.css`): three colours. White paper
+  `--canvas #fbfcfc` for every page; ink teal `--ink #0e2a35` (the chancel
+  wall behind the choir, darkened) for all text, the home page's top band and
+  the footer; robe burgundy `--stole #6b2233` only for the main action, links
+  and the current page. `--mist #eef2f3` is a faint ink tint for hover and
+  loading states only. Sections are separated by space and thin lines, not
+  colour fills or shadowed cards.
+- **Type:** Pretendard for body text (self-hosted in `src/app/fonts/pretendard/`,
+  OFL) at weights 400/500/600. Noto Serif KR (myeongjo) for titles
+  (`.t-display`, `.t-title`, `.t-section`) and Scripture (`.scripture`).
 - **Type ladder:** 13 label (`.t-label`) · 16 body · 20 lead (`.t-lead`) ·
   28 section (`.t-section`) · page title (`.t-title`) · home title
   (`.t-display`). Use these steps rather than adding new sizes.
-- **Signature:** the dark band at the top of the home page: the choir's name
-  set large, with the choir film below it at its own 16:9 shape, uncropped,
-  so every member is visible. The film is cut from the 2026-11-29 service
-  with the burned-in lyrics removed by AI inpainting (LaMa); no text is laid
-  over the singers. The film is graded bright and warm with a soft glow, so
-  the choir looks bathed in light, and a slow diagonal 3D camera move is
-  rendered from an AI depth map (MiDaS), keeping every singer in frame.
+- **Signature:** the choir film edge to edge at the top of the home page,
+  at its own 16:9 shape, uncropped, so every member is visible. On wide
+  screens the choir's name sits over the bottom of the film on a dark fade
+  that stays below the faces; on phones it sits above the film. The film is
+  cut from the 2026-11-29 service with the burned-in lyrics removed by AI
+  inpainting (LaMa), graded bright, with a slow diagonal 3D camera move
+  rendered from an AI depth map (MiDaS).
+- **Slides:** every page is a stack of full-screen slides (`Slide`). Each
+  slide fills the screen between the header and the phone tab bar; one
+  swipe or wheel step snaps to the next slide (CSS scroll snap, turned on by
+  `Deck` in the layout), and the slide's content rises in as it arrives.
+  Keep each slide short enough for a small phone (360×640); split longer
+  content into more slides (`chunk()` in `src/lib/chunk.ts`). Lists are
+  split this way: five songs, four notices, six photos or one video per
+  slide. Without JavaScript the pages scroll normally with everything shown.
+- **Responsive:** checked at 360×640, 390×844, 768×1024, 1024×768,
+  1440×900 and 1920×1080 (every slide fits, no sideways scrolling).
+  - Wide screens (lg): `Slide split` puts the title in a left column and the
+    content beside it.
+  - Home film: full width on phones; on tablets and laptops it shrinks so
+    the title and buttons fit above and below it; from xl the title sits
+    over the film's lower edge, below the faces.
+  - Short windows (height ≤ 520px, e.g. a phone held sideways): snapping
+    turns off and slides grow with their content.
+  - Hover effects apply only on devices that can hover (Tailwind default).
+  - The header is solid, not see-through, so it reads the same over every
+    slide colour.
+- **Home page:** the choir film on ink; this week's hymn on burgundy; the
+  rehearsal details on ink beside a
+  choir photo; notices (when there are any); and the invitation over a choir
+  photo washed in burgundy (grayscale image with `mix-blend-multiply`). The
+  photos are stills from the same service (`public/media/choir-*-YYYYMMDD.jpg`).
 - **Motion:** one entrance animation in the home header band. The film is a
   silent loop (`public/media/choir-loop-YYYYMMDD.*`; give a new date to every
-  new cut so pages opened before a deploy keep their matching video) with "grace overflowing from the
-  choir's praise" drawn over it (`GoldenLight`): light rays from above that
-  breathe slowly, gold rising from the choir like incense and overflowing
-  the frame into the dark band, a ripple of light where the visitor taps or
-  clicks, and a press-and-hold that gathers light and releases a large
-  wave. One big moment plays at a time and
-  the band where the faces are is kept dimmer. The pause button stops the
-  film and the light; reduced motion and data saving get the still photo
-  and no animation.
+  new cut so pages opened before a deploy keep their matching video) with soft
+  white light over it (`GoldenLight`): light rays from above that breathe
+  slowly, a ripple of light where the visitor taps or clicks that runs past
+  the frame, and a press-and-hold that gathers light and releases a large
+  wave. One big moment plays at a time and the band where the faces are is
+  kept dimmer. The pause button stops the film and the light; reduced motion
+  and data saving get the still photo and no animation.
+- **Home page interactions:** a live countdown to the next rehearsal in Korea
+  time (`NextGathering`).
 - **Mobile:** below 640px a bottom tab bar (`TabBar`) replaces the header
   menu, and the layout keeps clear of the iPhone home indicator and notch.
 - **Link previews:** `src/app/opengraph-image.jpg` (a photo of the choir).

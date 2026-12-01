@@ -1,14 +1,15 @@
 # Scores library (Supabase)
 
-> 12 nodes · cohesion 0.29
+> 13 nodes · cohesion 0.27
 
 ## Key Concepts
 
-- **scores/page.tsx** (14 connections) — `src/app/scores/page.tsx`
-- **ScoresPage()** (6 connections) — `src/app/scores/page.tsx`
+- **scores/page.tsx** (17 connections) — `src/app/scores/page.tsx`
+- **ScoresPage()** (7 connections) — `src/app/scores/page.tsx`
 - **loadRows()** (4 connections) — `src/app/scores/page.tsx`
 - **supabase.ts** (4 connections) — `src/lib/supabase.ts`
 - **fetchRows()** (3 connections) — `src/app/scores/page.tsx`
+- **slidesOf()** (3 connections) — `src/app/scores/page.tsx`
 - **handleAdd()** (2 connections) — `src/app/scores/page.tsx`
 - **handleDelete()** (2 connections) — `src/app/scores/page.tsx`
 - **youtubeEmbedUrl()** (2 connections) — `src/app/scores/page.tsx`
@@ -19,8 +20,7 @@
 
 ## Relationships
 
-- [Notices](Notices.md) (4 shared connections)
-- [About & join pages](About_&_join_pages.md) (2 shared connections)
+- [Notices](Notices.md) (9 shared connections)
 
 ## Source Files
 
@@ -29,7 +29,7 @@
 
 ## Audit Trail
 
-- EXTRACTED: 25 (100%)
+- EXTRACTED: 30 (100%)
 - INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 

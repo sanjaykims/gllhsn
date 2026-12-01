@@ -1,44 +1,46 @@
 # Home page & weekly hymns
 
-> 15 nodes · cohesion 0.23
+> 16 nodes · cohesion 0.19
 
 ## Key Concepts
 
-- **app/page.tsx** (16 connections) — `src/app/page.tsx`
-- **audio/page.tsx** (12 connections) — `src/app/audio/page.tsx`
-- **AudioPlaylist.tsx** (6 connections) — `src/components/AudioPlaylist.tsx`
-- **audio.ts** (5 connections) — `src/data/audio.ts`
-- **SoundCloudPlayer.tsx** (4 connections) — `src/components/SoundCloudPlayer.tsx`
-- **SoundCloudPlayer()** (4 connections) — `src/components/SoundCloudPlayer.tsx`
-- **AudioPlaylist()** (3 connections) — `src/components/AudioPlaylist.tsx`
-- **audioTracks** (3 connections) — `src/data/audio.ts`
+- **app/page.tsx** (20 connections) — `src/app/page.tsx`
+- **ChoirFilm.tsx** (6 connections) — `src/components/ChoirFilm.tsx`
+- **ChoirFilm()** (5 connections) — `src/components/ChoirFilm.tsx`
+- **notices.ts** (4 connections) — `src/data/notices.ts`
+- **NextGathering.tsx** (3 connections) — `src/components/NextGathering.tsx`
+- **NextGathering()** (3 connections) — `src/components/NextGathering.tsx`
+- **notices** (3 connections) — `src/data/notices.ts`
 - **delay()** (2 connections) — `src/app/page.tsx`
 - **Home()** (2 connections) — `src/app/page.tsx`
-- **soundcloudEmbedSrc()** (2 connections) — `src/components/SoundCloudPlayer.tsx`
-- **AudioTrack** (2 connections) — `src/data/audio.ts`
-- **AudioPage()** (1 connections) — `src/app/audio/page.tsx`
-- **metadata** (1 connections) — `src/app/audio/page.tsx`
-- **pick()** (1 connections) — `src/components/AudioPlaylist.tsx`
+- **motionAllowed()** (2 connections) — `src/components/ChoirFilm.tsx`
+- **subscribe()** (2 connections) — `src/components/ChoirFilm.tsx`
+- **status()** (2 connections) — `src/components/NextGathering.tsx`
+- **SectionHeading.tsx** (2 connections) — `src/components/SectionHeading.tsx`
+- **SectionHeading()** (2 connections) — `src/components/SectionHeading.tsx`
+- **toggle()** (1 connections) — `src/components/ChoirFilm.tsx`
+- **Notice** (1 connections) — `src/data/notices.ts`
 
 ## Relationships
 
-- [Notices](Notices.md) (6 shared connections)
-- [Site shell (layout, header, footer, tab bar, nav, site data)](Site_shell_layout,_header,_footer,_tab_bar,_nav,_site_data.md) (4 shared connections)
-- [About & join pages](About_&_join_pages.md) (4 shared connections)
-- [Choir film (home hero)](Choir_film_home_hero.md) (2 shared connections)
+- [Notices](Notices.md) (4 shared connections)
+- [Weekly hymns page (audio)](Weekly_hymns_page_audio.md) (4 shared connections)
+- [About & join pages](About_&_join_pages.md) (2 shared connections)
+- [Site shell (layout, header, footer, tab bar, nav, site data)](Site_shell_layout,_header,_footer,_tab_bar,_nav,_site_data.md) (2 shared connections)
+- [Grace light effect (home film)](Grace_light_effect_home_film.md) (2 shared connections)
 
 ## Source Files
 
-- `src/app/audio/page.tsx`
 - `src/app/page.tsx`
-- `src/components/AudioPlaylist.tsx`
-- `src/components/SoundCloudPlayer.tsx`
-- `src/data/audio.ts`
+- `src/components/ChoirFilm.tsx`
+- `src/components/NextGathering.tsx`
+- `src/components/SectionHeading.tsx`
+- `src/data/notices.ts`
 
 ## Audit Trail
 
-- EXTRACTED: 40 (100%)
-- INFERRED: 0 (0%)
+- EXTRACTED: 35 (95%)
+- INFERRED: 2 (5%)
 - AMBIGUOUS: 0 (0%)
 
 ---

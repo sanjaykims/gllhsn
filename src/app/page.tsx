@@ -2,6 +2,8 @@ import Link from "next/link";
 import SectionHeading from "@/components/SectionHeading";
 import ChoirFilm from "@/components/ChoirFilm";
 import SoundCloudPlayer from "@/components/SoundCloudPlayer";
+import NextGathering from "@/components/NextGathering";
+import Slide from "@/components/Slide";
 import { site } from "@/data/site";
 import { notices } from "@/data/notices";
 import { audioTracks } from "@/data/audio";
@@ -9,6 +11,12 @@ import { parts } from "@/data/members";
 
 const delay = (ms: number) => ({ "--d": `${ms}ms` }) as React.CSSProperties;
 
+/*
+  Five slides, one screen each, alternating like a concert programme: the
+  choir film on ink, this week's hymn on burgundy, the gathering on ink
+  beside a photo, notices on paper (when there are any), and the invitation
+  over a burgundy-washed photo of the choir.
+*/
 export default function Home() {
   const recentNotices = notices.slice(0, 3);
   const latestTrack = audioTracks[0];
@@ -20,97 +28,133 @@ export default function Home() {
     { label: "연습 장소", value: site.rehearsal.place },
   ];
 
+  const actions = (
+    <div className="grid grid-cols-2 gap-3 sm:flex sm:flex-wrap">
+      <Link
+        href="/audio"
+        className="inline-flex h-12 items-center justify-center rounded-full bg-canvas px-6 text-base font-semibold text-ink transition-colors hover:bg-mist active:bg-mist"
+      >
+        이번 주 찬양 듣기
+      </Link>
+      <Link
+        href="/join"
+        className="inline-flex h-12 items-center justify-center rounded-full border border-canvas/50 px-6 text-base font-medium text-canvas transition-colors hover:border-canvas hover:bg-canvas/10 active:bg-canvas/10"
+      >
+        새가족 안내
+      </Link>
+    </div>
+  );
+
   return (
     <>
       {/*
-        The thesis: the name, then the whole choir singing. On phones the film
-        comes straight after the name so the choir is on the first screen; on
-        wide screens the verse and actions move up beside the name.
+        The choir, edge to edge. Phones: the name above the film so every
+        singer is on screen. Wide screens: the name sits over the bottom of
+        the film, on a fade that stays below the faces.
       */}
-      <section className="relative grid overflow-hidden bg-night text-canvas lg:grid-cols-[1fr_minmax(0,36rem)_minmax(0,36rem)_1fr]">
-        <div className="px-5 pb-7 pt-10 sm:pb-10 sm:pt-16 lg:col-start-2 lg:row-start-1">
+      <Slide tone="ink" bare className="overflow-hidden">
+        <div className="px-5 pb-6 pt-6 sm:pb-8 xl:hidden">
           <p className="rise t-label text-canvas/70">
             {site.churchName} · {site.service}
           </p>
-          <h1 className="rise t-display mt-2 sm:mt-3" style={delay(100)}>
+          <h1 className="rise t-display mt-2" style={delay(100)}>
             {site.choirName}
           </h1>
         </div>
-        <div className="rise lg:col-span-full lg:row-start-2" style={delay(200)}>
-          <ChoirFilm alt="버건디 영대와 아이보리 가운을 입고 악보를 들고 찬양하는 호산나찬양대 대원 전체" />
+        <div className="rise" style={delay(200)}>
+          <ChoirFilm alt="버건디 영대와 아이보리 가운을 입고 악보를 들고 찬양하는 호산나찬양대 대원 전체">
+            <div
+              aria-hidden
+              className="pointer-events-none absolute inset-0 z-20 hidden bg-[linear-gradient(to_top,var(--night)_0%,color-mix(in_srgb,var(--night)_55%,transparent)_20%,transparent_40%)] lg:block"
+            />
+            <div className="absolute bottom-0 left-0 z-20 hidden max-w-[60%] px-10 pb-10 xl:block xl:px-16 xl:pb-14">
+              <p className="rise t-label text-canvas/80" style={delay(300)}>
+                {site.churchName} · {site.service}
+              </p>
+              <h1 className="rise t-display mt-2" style={delay(400)}>
+                {site.choirName}
+              </h1>
+              <div className="rise mt-6" style={delay(550)}>
+                {actions}
+              </div>
+            </div>
+          </ChoirFilm>
         </div>
-        <div
-          className="rise flex flex-col gap-6 px-5 pb-10 pt-7 sm:pb-14 lg:col-start-3 lg:row-start-1 lg:items-end lg:self-end lg:pb-10 lg:pt-16 lg:text-right"
-          style={delay(300)}
-        >
-          <blockquote>
-            <p className="scripture text-xl leading-relaxed text-canvas">{site.tagline}</p>
-            <footer className="mt-1 text-[13px] text-canvas/60">{site.verseRef}</footer>
-          </blockquote>
-          <div className="grid grid-cols-2 gap-3 sm:flex sm:flex-wrap">
+        <div className="px-5 pb-6 pt-7 xl:hidden">{actions}</div>
+      </Slide>
+
+      {latestTrack && (
+        <Slide split tone="stole" aria-labelledby="this-week">
+          <div>
+            <p id="this-week" className="t-label text-canvas/75">
+              이번 주 찬양
+            </p>
+            <p className="t-display mt-2 max-w-4xl lg:text-[clamp(3rem,5vw,5rem)]">
+              {latestTrack.title}
+            </p>
+            <p className="num mt-3 text-lg text-canvas/80">
+              {latestTrack.dateLabel} 주일
+            </p>
             <Link
               href="/audio"
-              className="inline-flex h-12 items-center justify-center rounded-md bg-canvas px-5 text-base font-semibold text-ink transition-colors hover:bg-celadon-soft active:bg-celadon-soft sm:px-6"
+              className="mt-3 inline-flex min-h-11 items-center text-base font-medium text-canvas underline decoration-canvas/60 decoration-[1.5px] underline-offset-4 transition-colors hover:decoration-canvas"
             >
-              이번 주 찬양 듣기
-            </Link>
-            <Link
-              href="/join"
-              className="inline-flex h-12 items-center justify-center rounded-md border border-canvas/40 px-5 text-base font-medium text-canvas transition-colors hover:border-canvas hover:bg-canvas/10 active:bg-canvas/10 sm:px-6"
-            >
-              새가족 안내
+              지난 찬양 {audioTracks.length - 1}곡 더 듣기
             </Link>
           </div>
-        </div>
-      </section>
-
-      {/* This week's praise, on the chancel's celadon. */}
-      {latestTrack && (
-        <section aria-labelledby="this-week" className="bg-celadon-soft">
-          <div className="mx-auto grid max-w-6xl gap-8 px-5 py-14 sm:gap-10 sm:py-24 lg:grid-cols-[1fr_1.15fr] lg:items-center lg:gap-16">
-            <div>
-              <p id="this-week" className="t-label text-celadon-deep">
-                이번 주 찬양
-              </p>
-              <p className="t-title mt-3 text-ink sm:mt-4">{latestTrack.title}</p>
-              <p className="num mt-3 text-base text-ink-2">{latestTrack.dateLabel} 주일</p>
-              <Link
-                href="/audio"
-                className="group -my-2 mt-4 inline-flex min-h-11 items-center gap-1 py-2 text-[15px] font-medium text-stole sm:mt-6"
-              >
-                지난 찬양 {audioTracks.length - 1}곡 더 듣기
-                <span aria-hidden className="transition-transform group-hover:translate-x-0.5">
-                  →
-                </span>
-              </Link>
-            </div>
-            <div className="overflow-hidden rounded-xl bg-canvas shadow-[0_24px_48px_-28px_rgb(47_82_87/0.45)]">
-              <SoundCloudPlayer
-                url={latestTrack.soundcloudUrl}
-                title={latestTrack.title}
-                height={166}
-              />
-            </div>
+          <div className="mt-8 overflow-hidden rounded-[4px] bg-canvas lg:mt-0">
+            <SoundCloudPlayer
+              url={latestTrack.soundcloudUrl}
+              title={latestTrack.title}
+              height={166}
+            />
           </div>
-        </section>
+        </Slide>
       )}
 
-      {/* When and where. */}
-      <section aria-labelledby="gather" className="mx-auto max-w-6xl px-5 pt-16 sm:pt-24">
-        <SectionHeading id="gather" title="모임 안내" />
-        <dl className="mt-6 grid grid-cols-2 gap-px overflow-hidden rounded-xl border border-line bg-line sm:mt-10 lg:grid-cols-4">
-          {schedule.map((row) => (
-            <div key={row.label} className="bg-canvas p-4 sm:p-6">
-              <dt className="t-label text-ink-2">{row.label}</dt>
-              <dd className="mt-1.5 text-base font-semibold leading-snug text-ink sm:mt-2 sm:text-lg">{row.value}</dd>
-            </div>
-          ))}
-        </dl>
-      </section>
+      {/* When and where, beside the singers. */}
+      <Slide
+        tone="ink"
+        bare
+        aria-labelledby="gather"
+        className="lg:grid lg:grid-cols-2"
+      >
+        <div className="relative h-[24svh] shrink-0 lg:h-auto">
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img
+            src="/media/choir-centre-20261201.jpg"
+            alt="악보를 펼쳐 들고 노래하는 테너와 소프라노 대원들"
+            width={780}
+            height={810}
+            loading="lazy"
+            className="absolute inset-0 h-full w-full object-cover object-[50%_30%]"
+          />
+        </div>
+        <div className="slide-inner flex flex-1 flex-col justify-center px-5 py-8 sm:px-10 lg:px-16">
+          <h2 id="gather" className="t-title">
+            모임 안내
+          </h2>
+          <div className="mt-3">
+            <NextGathering onDark />
+          </div>
+          <dl className="mt-6 max-w-lg">
+            {schedule.map((row) => (
+              <div
+                key={row.label}
+                className="grid grid-cols-[5.5rem_1fr] items-baseline gap-4 border-t border-canvas/25 py-3 last:border-b sm:py-4"
+              >
+                <dt className="t-label text-canvas/75">{row.label}</dt>
+                <dd className="text-lg font-semibold leading-snug">
+                  {row.value}
+                </dd>
+              </div>
+            ))}
+          </dl>
+        </div>
+      </Slide>
 
-      {/* Notices if there are any, then the invitation. */}
       {recentNotices.length > 0 && (
-        <section aria-labelledby="notices" className="mx-auto max-w-6xl px-5 pt-16 sm:pt-24">
+        <Slide split aria-labelledby="notices">
           <SectionHeading
             id="notices"
             title="공지사항"
@@ -118,42 +162,66 @@ export default function Home() {
           />
           <ul className="mt-8 border-t border-ink">
             {recentNotices.map((n) => (
-              <li key={n.id} className="flex items-baseline gap-4 border-b border-line py-4">
-                <span className="shrink-0 text-sm font-semibold text-stole">{n.category}</span>
+              <li
+                key={n.id}
+                className="flex items-baseline gap-4 border-b border-line py-4"
+              >
+                <span className="shrink-0 text-sm font-semibold text-stole">
+                  {n.category}
+                </span>
                 <span className="min-w-0 flex-1 font-medium">{n.title}</span>
-                <span className="num shrink-0 text-sm text-ink-2">{n.date}</span>
+                <span className="num shrink-0 text-sm text-ink-2">
+                  {n.date}
+                </span>
               </li>
             ))}
           </ul>
-        </section>
+        </Slide>
       )}
 
-      <section aria-labelledby="invite" className="mx-auto max-w-6xl px-5 pt-16 sm:pt-24">
-        <div className="grid gap-10 rounded-2xl bg-stole px-6 py-10 text-canvas sm:px-12 sm:py-16 lg:grid-cols-[1.2fr_1fr] lg:items-end">
+      {/* The invitation, over the choir washed in the stole's burgundy. */}
+      <Slide
+        tone="stole"
+        bare
+        aria-labelledby="invite"
+        className="isolate overflow-hidden"
+      >
+        {/* eslint-disable-next-line @next/next/no-img-element */}
+        <img
+          src="/media/choir-right-20261201.jpg"
+          alt=""
+          width={880}
+          height={760}
+          loading="lazy"
+          className="absolute inset-0 -z-10 h-full w-full object-cover object-[60%_25%] opacity-70 mix-blend-multiply grayscale"
+        />
+        <div
+          aria-hidden
+          className="absolute inset-0 -z-10 bg-[linear-gradient(to_top,var(--stole)_20%,transparent_80%)] lg:bg-[linear-gradient(to_right,var(--stole)_25%,transparent_80%)]"
+        />
+        <div className="slide-inner mx-auto mt-auto w-full max-w-6xl px-5 py-12 sm:py-16 lg:my-auto">
+          <h2 id="invite" className="t-display">
+            함께
+            <br />
+            찬양해요
+          </h2>
+          <p className="t-lead mt-6 max-w-md text-canvas/90">
+            {site.churchName} 성도라면 누구나 함께하실 수 있습니다. 주일
+            점심식사 후 {site.rehearsal.place}로 오세요.
+          </p>
+          <p className="mt-3 text-base text-canvas/80">
+            {parts.map((p) => p.name).join(" · ")}
+          </p>
           <div>
-            <h2 id="invite" className="t-section text-canvas">
-              함께 찬양해요
-            </h2>
-            <p className="t-lead mt-4 max-w-lg text-canvas/80">
-              {site.churchName} 성도라면 누구나 함께하실 수 있습니다. 주일 점심식사 후{" "}
-              {site.rehearsal.place}로 오세요.
-            </p>
             <Link
               href="/join"
-              className="mt-7 inline-flex h-12 items-center rounded-md bg-canvas px-6 text-base font-semibold text-stole transition-colors hover:bg-celadon-soft active:bg-celadon-soft sm:mt-8"
+              className="mt-8 inline-flex h-12 items-center rounded-full bg-canvas px-7 text-base font-semibold text-stole transition-colors hover:bg-mist active:bg-mist"
             >
               새가족 안내 보기
             </Link>
           </div>
-          <ul aria-label="파트" className="grid grid-cols-2 gap-px overflow-hidden rounded-xl bg-canvas/15">
-            {parts.map((p) => (
-              <li key={p.name} className="bg-stole-deep/60 px-4 py-3 text-base font-medium sm:px-5 sm:py-4 sm:text-lg">
-                {p.name}
-              </li>
-            ))}
-          </ul>
         </div>
-      </section>
+      </Slide>
     </>
   );
 }

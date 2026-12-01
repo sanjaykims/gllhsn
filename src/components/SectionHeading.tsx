@@ -21,12 +21,9 @@ export default function SectionHeading({
         {action && (
           <Link
             href={action.href}
-            className="group inline-flex items-center gap-1 text-[15px] font-medium text-stole"
+            className="-my-3 inline-flex min-h-11 items-center py-3 text-[15px] font-medium text-stole underline decoration-stole/60 decoration-[1.5px] underline-offset-4 transition-colors hover:decoration-stole"
           >
             {action.label}
-            <span aria-hidden className="transition-transform group-hover:translate-x-0.5">
-              →
-            </span>
           </Link>
         )}
       </div>

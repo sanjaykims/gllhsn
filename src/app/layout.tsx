@@ -4,6 +4,7 @@ import "@fontsource-variable/noto-serif-kr";
 import "./globals.css";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
+import Deck from "@/components/Deck";
 import TabBar from "@/components/TabBar";
 import { site } from "@/data/site";
 
@@ -29,7 +30,7 @@ export const metadata: Metadata = {
 };
 
 export const viewport: Viewport = {
-  themeColor: "#f7f9f8",
+  themeColor: "#fbfcfc",
   // Lets env(safe-area-inset-*) report the iPhone home indicator, which the
   // mobile tab bar pads for.
   viewportFit: "cover",
@@ -55,6 +56,7 @@ export default function RootLayout({
         </main>
         <Footer />
         <TabBar />
+        <Deck />
       </body>
     </html>
   );

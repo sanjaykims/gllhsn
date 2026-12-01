@@ -10,11 +10,9 @@ import { useEffect, useRef } from "react";
  * Layers, quietest first; at most one "big" moment plays at a time:
  * 1. Light rays falling from above onto the choir, breathing slowly
  *    ("호흡이 있는 자마다", Psalm 150:6).
- * 2. Gold rising from the choir like incense (Psalm 141:2); some of it
- *    overflows the frame (John 7:38).
- * 3. Tap or click: a ripple of light spreads from that point and runs past
- *    the frame, with sparks rising.
- * 4. Press and hold: light gathers at the point; on release it spreads as a
+ * 2. Tap or click: a ripple of light spreads from that point and runs past
+ *    the frame.
+ * 3. Press and hold: light gathers at the point; on release it spreads as a
  *    large wave.
  *
  * Brightness inside the film is lowered over the band where the faces are.
@@ -23,15 +21,9 @@ import { useEffect, useRef } from "react";
  * it; it also sleeps while off screen or in a hidden tab.
  */
 
-type Mote = {
-  x: number; y: number; vx: number; vy: number;
-  r: number; phase: number; twinkle: number;
-  life: number; max: number;
-  kind: "incense" | "spark";
-};
 type Ripple = { x: number; y: number; age: number; dur: number; maxR: number; strength: number };
 
-const GOLD = "255, 190, 70";
+const LIGHT = "255, 252, 244"; // soft white light
 const HOLD_MS = 350; // longer than this is a hold, shorter is a tap
 
 function glowSprite(size: number) {
@@ -39,10 +31,10 @@ function glowSprite(size: number) {
   c.width = c.height = size;
   const g = c.getContext("2d")!;
   const grad = g.createRadialGradient(size / 2, size / 2, 0, size / 2, size / 2, size / 2);
-  grad.addColorStop(0, "rgba(255, 246, 214, 1)");
-  grad.addColorStop(0.12, `rgba(${GOLD}, 0.95)`);
-  grad.addColorStop(0.45, `rgba(${GOLD}, 0.3)`);
-  grad.addColorStop(1, `rgba(${GOLD}, 0)`);
+  grad.addColorStop(0, "rgba(255, 255, 255, 1)");
+  grad.addColorStop(0.12, `rgba(${LIGHT}, 0.95)`);
+  grad.addColorStop(0.45, `rgba(${LIGHT}, 0.3)`);
+  grad.addColorStop(1, `rgba(${LIGHT}, 0)`);
   g.fillStyle = grad;
   g.fillRect(0, 0, size, size);
   return c;
@@ -55,9 +47,9 @@ function raySprite(w: number, h: number) {
   c.height = h;
   const g = c.getContext("2d")!;
   const across = g.createLinearGradient(0, 0, w, 0);
-  across.addColorStop(0, "rgba(255, 220, 150, 0)");
-  across.addColorStop(0.5, "rgba(255, 228, 170, 1)");
-  across.addColorStop(1, "rgba(255, 220, 150, 0)");
+  across.addColorStop(0, "rgba(255, 253, 248, 0)");
+  across.addColorStop(0.5, "rgba(255, 255, 252, 1)");
+  across.addColorStop(1, "rgba(255, 253, 248, 0)");
   g.fillStyle = across;
   g.fillRect(0, 0, w, h);
   g.globalCompositeOperation = "destination-in";
@@ -97,14 +89,11 @@ export default function GoldenLight({
     let w = 0;
     let h = 0;
     const film = { x: 0, y: 0, w: 0, h: 0 }; // film frame inside the canvas, device px
-    let motes: Mote[] = [];
     let ripples: Ripple[] = [];
     let bigUntil = 0; // seconds; no second big moment before this
-    let spawnDebt = 0;
     const hold = { on: false, x: 0, y: 0, since: 0, id: -1 };
     const pointer = { x: 0, y: 0, tx: 0, ty: 0, glow: 0, mouse: false };
 
-    const rand = (a: number, b: number) => a + Math.random() * (b - a);
     const now = () => performance.now() / 1000;
 
     /** Lower brightness over the band of the film where the faces are. */
@@ -128,32 +117,6 @@ export default function GoldenLight({
       film.y = (f.top - rect.top) * dpr;
       film.w = f.width * dpr;
       film.h = f.height * dpr;
-    }
-
-    function incense(): Mote {
-      const long = Math.random() < 0.35; // these live long enough to overflow the frame
-      const life = long ? rand(9, 13) : rand(4.5, 7.5);
-      return {
-        x: film.x + film.w * rand(0.06, 0.94),
-        y: film.y + film.h * rand(0.3, 0.75),
-        vx: 0,
-        vy: rand(16, 34) * dpr,
-        r: rand(7, 18) * dpr,
-        phase: rand(0, Math.PI * 2),
-        twinkle: rand(1.2, 2.4),
-        life, max: life,
-        kind: "incense",
-      };
-    }
-    function spark(x: number, y: number, speed: number): Mote {
-      const a = rand(-Math.PI * 0.95, -Math.PI * 0.05);
-      const s = rand(0.35, 1) * speed * dpr;
-      const life = rand(1, 1.8);
-      return {
-        x, y, vx: Math.cos(a) * s, vy: -Math.sin(a) * s,
-        r: rand(7, 16) * dpr, phase: rand(0, Math.PI * 2), twinkle: rand(3, 6),
-        life, max: life, kind: "spark",
-      };
     }
 
     function local(e: PointerEvent) {
@@ -184,11 +147,9 @@ export default function GoldenLight({
       if (big) {
         ripples.push({ x: hold.x, y: hold.y, age: 0, dur: 2.6, maxR: film.w * (0.8 + 0.5 * charge), strength: 0.8 + 0.6 * charge });
         ripples.push({ x: hold.x, y: hold.y, age: -0.35, dur: 2.6, maxR: film.w * (0.6 + 0.4 * charge), strength: 0.5 + 0.4 * charge });
-        for (let i = 0; i < 30 + 20 * charge; i++) motes.push(spark(hold.x, hold.y, 170));
         bigUntil = t + 2.4;
       } else if (ripples.length < 4) {
         ripples.push({ x: hold.x, y: hold.y, age: 0, dur: 1.8, maxR: film.w * 0.45, strength: 0.7 });
-        for (let i = 0; i < 14; i++) motes.push(spark(hold.x, hold.y, 120));
       }
     }
     function onCancel() { hold.on = false; } // e.g. the visitor started scrolling
@@ -219,11 +180,7 @@ export default function GoldenLight({
         ctx!.restore();
       });
 
-      // 2. Incense rising from the choir; spawn rate follows the film's size.
-      spawnDebt += dt * Math.max(5, Math.min(12, film.w / dpr / 110));
-      while (spawnDebt > 1) { motes.push(incense()); spawnDebt--; }
-
-      // 4. Holding: light gathers at the point.
+      // 3. Holding: light gathers at the point.
       if (hold.on) {
         const held = t - hold.since;
         if (held > HOLD_MS / 1000) {
@@ -231,15 +188,6 @@ export default function GoldenLight({
           const R = (40 + 120 * c) * dpr;
           ctx!.globalAlpha = (0.35 + 0.5 * c) * (0.85 + 0.15 * Math.sin(t * 9));
           ctx!.drawImage(glow, hold.x - R, hold.y - R, R * 2, R * 2);
-          if (Math.random() < dt * 25) {
-            const a = rand(0, Math.PI * 2);
-            const d = rand(60, 140) * dpr;
-            const m = spark(hold.x + Math.cos(a) * d, hold.y + Math.sin(a) * d, 0);
-            m.vx = -Math.cos(a) * d * 1.4; // drawn inward toward the point
-            m.vy = Math.sin(a) * d * 1.4;
-            m.life = m.max = 0.6;
-            motes.push(m);
-          }
         }
       }
 
@@ -253,42 +201,23 @@ export default function GoldenLight({
         ctx!.drawImage(glow, pointer.x - R, pointer.y - R, R * 2, R * 2);
       }
 
-      // 3. Ripples spreading past the frame.
+      // 2. Ripples spreading past the frame.
       for (const r of ripples) {
         r.age += dt;
         if (r.age <= 0) continue;
         const p = Math.min(1, r.age / r.dur);
         const rad = r.maxR * (1 - Math.pow(1 - p, 3));
-        const band = (14 + 26 * p) * dpr;
-        const a = r.strength * Math.pow(1 - p, 1.4) * 0.55 * breath;
+        const band = (40 + 70 * p) * dpr; // wide and soft: light, not a ring
+        const a = r.strength * Math.pow(1 - p, 1.6) * 0.3 * breath;
         const g = ctx!.createRadialGradient(r.x, r.y, Math.max(0, rad - band), r.x, r.y, rad + band);
-        g.addColorStop(0, `rgba(${GOLD}, 0)`);
-        g.addColorStop(0.5, `rgba(255, 220, 140, ${a})`);
-        g.addColorStop(1, `rgba(${GOLD}, 0)`);
+        g.addColorStop(0, `rgba(${LIGHT}, 0)`);
+        g.addColorStop(0.5, `rgba(255, 254, 250, ${a})`);
+        g.addColorStop(1, `rgba(${LIGHT}, 0)`);
         ctx!.globalAlpha = 1;
         ctx!.fillStyle = g;
         ctx!.fillRect(r.x - rad - band, r.y - rad - band, (rad + band) * 2, (rad + band) * 2);
       }
       ripples = ripples.filter((r) => r.age < r.dur);
-
-      // Motes: incense and sparks.
-      for (const m of motes) {
-        m.life -= dt;
-        m.y -= m.vy * dt;
-        if (m.kind === "incense") {
-          m.x += Math.sin(t * 0.7 + m.phase) * 10 * dpr * dt; // gentle curl
-        } else {
-          m.x += m.vx * dt;
-          m.vx *= 0.97;
-          m.vy *= 0.985;
-        }
-        const age = m.max - m.life;
-        const env = Math.min(1, age / 0.8) * Math.min(1, m.life / (m.kind === "incense" ? 2 : m.max));
-        const tw = 0.6 + 0.4 * Math.sin(t * m.twinkle + m.phase);
-        ctx!.globalAlpha = (m.kind === "incense" ? 0.75 : 1) * env * tw * faceDim(m.x, m.y) * breath;
-        ctx!.drawImage(glow, m.x - m.r, m.y - m.r, m.r * 2, m.r * 2);
-      }
-      motes = motes.filter((m) => m.life > 0 && m.y > -m.r * 2).slice(-260);
 
       ctx!.globalAlpha = 1;
       if (visible) raf = requestAnimationFrame(frame);
