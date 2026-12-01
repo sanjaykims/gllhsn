@@ -1,88 +1,108 @@
 @import "tailwindcss";
 
+/*
+  Design direction: "찬송가 × 성가대 가운"
+  A printed hymnal / Sunday bulletin, coloured by the choir's own robes:
+  ivory gowns (paper), burgundy stoles (wine), black hymnal ink.
+  60 paper · 30 ink · 10 wine. Wine is reserved for numerals, links and the
+  one primary action on a page — never for large fills except the robe band.
+*/
 :root {
-  /* Design system: ui-ux-pro-max "Accessible & Ethical" style —
-     spiritual purple + warm gold, adapted to Korean type since
-     the skill's Inter/Playfair Display pairing has no Hangul glyphs. */
-  --background: #faf5ff;
-  --background-alt: #ece5fb;
-  --foreground: #3b1370;
-  --foreground-muted: #475569;
-  --primary: #6d28d9;
-  --primary-dark: #4c1d95;
-  --secondary: #a78bfa;
-  --accent: #a16207;
-  --accent-soft: #f5e6c8;
-  --border: #ddd6fe;
-  --ring: #7c3aed;
-  --font-sans-stack: "Pretendard Variable", Pretendard, "Apple SD Gothic Neo",
-    "Malgun Gothic", -apple-system, BlinkMacSystemFont, system-ui,
-    "Segoe UI", sans-serif;
-  --font-serif-stack: "Noto Serif KR", "Apple SD Gothic Neo", "Batang",
-    ui-serif, Georgia, serif;
+  --paper: #f6f1e9;
+  --paper-2: #ede5d9;
+  --ink: #1f1a1b;
+  --ink-2: #5a5054;
+  --wine: #6e2434;
+  --wine-2: #551a27;
+  --rule: #d6cbbd;
+
+  --font-body-stack: "Pretendard Variable", Pretendard, "Apple SD Gothic Neo",
+    "Malgun Gothic", system-ui, sans-serif;
+  --font-myeongjo-stack: "Noto Serif KR Variable", "Noto Serif KR",
+    "AppleMyungjo", "Batang", serif;
 }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-background-alt: var(--background-alt);
-  --color-foreground: var(--foreground);
-  --color-foreground-muted: var(--foreground-muted);
-  --color-primary: var(--primary);
-  --color-primary-dark: var(--primary-dark);
-  --color-secondary: var(--secondary);
-  --color-accent: var(--accent);
-  --color-accent-soft: var(--accent-soft);
-  --color-border: var(--border);
-  --color-ring: var(--ring);
-  --font-sans: var(--font-sans-stack);
-  --font-serif: var(--font-serif-stack);
+  --color-paper: var(--paper);
+  --color-paper-2: var(--paper-2);
+  --color-ink: var(--ink);
+  --color-ink-2: var(--ink-2);
+  --color-wine: var(--wine);
+  --color-wine-2: var(--wine-2);
+  --color-rule: var(--rule);
+  --font-sans: var(--font-body-stack);
+  --font-serif: var(--font-myeongjo-stack);
 }
 
 html {
   scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: var(--font-sans), ui-sans-serif, system-ui, sans-serif;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--font-sans);
+  line-height: 1.7;
+  /* Korean wraps between words, not mid-word. */
+  word-break: keep-all;
+  overflow-wrap: break-word;
 }
 
-.font-display {
-  font-family: var(--font-serif), ui-serif, Georgia, serif;
+.font-myeongjo {
+  font-family: var(--font-serif);
+  letter-spacing: -0.01em;
+}
+
+/* Hymnal numerals: lining, fixed-width, in the stole colour. */
+.numeral {
+  font-family: var(--font-serif);
+  font-variant-numeric: lining-nums tabular-nums;
+  color: var(--wine);
+}
+
+/* Signature: the hymnal's double rule — a heavy line over a hairline. */
+.rule-double {
+  background-image: linear-gradient(var(--ink), var(--ink)),
+    linear-gradient(var(--ink), var(--ink));
+  background-size: 100% 2px, 100% 1px;
+  background-position: 0 0, 0 5px;
+  background-repeat: no-repeat;
+}
+
+/* Table-of-contents dot leader between a label and its value. */
+.leader {
+  flex: 1 1 auto;
+  min-width: 1.5rem;
+  align-self: flex-end;
+  margin: 0 0.6rem 0.45em;
+  border-bottom: 1.5px dotted color-mix(in srgb, var(--ink-2) 55%, transparent);
 }
 
 ::selection {
-  background: var(--accent-soft);
-  color: var(--primary-dark);
+  background: var(--wine);
+  color: var(--paper);
 }
 
-/* Signature motif: fine staff-lines, standing in for a music staff.
-   Used instead of a blurred gradient glow. */
-.staff-lines {
-  background-image: repeating-linear-gradient(
-    to bottom,
-    rgba(255, 255, 255, 0.14) 0px,
-    rgba(255, 255, 255, 0.14) 1px,
-    transparent 1px,
-    transparent 22px
-  );
-}
-
-.staff-lines-ink {
-  background-image: repeating-linear-gradient(
-    to bottom,
-    rgba(76, 29, 149, 0.08) 0px,
-    rgba(76, 29, 149, 0.08) 1px,
-    transparent 1px,
-    transparent 22px
-  );
-}
-
-/* Accessibility: visible focus ring for keyboard navigation. */
 :focus-visible {
-  outline: 2px solid var(--ring);
-  outline-offset: 2px;
+  outline: 2px solid var(--wine);
+  outline-offset: 3px;
+}
+
+/* One entrance, on the masthead only. Nothing else animates in. */
+@keyframes enter {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+.enter {
+  animation: enter 0.8s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+  animation-delay: var(--d, 0ms);
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -94,28 +114,4 @@ body {
     transition-duration: 0.01ms !important;
     scroll-behavior: auto !important;
   }
-}
-
-/* Signature detail: a small music equalizer accent for the choir theme. */
-@keyframes equalize {
-  0%, 100% { transform: scaleY(0.4); }
-  50% { transform: scaleY(1); }
-}
-.equalizer-bar {
-  transform-origin: bottom;
-  animation: equalize 1.1s ease-in-out infinite;
-}
-
-.kicker {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.6rem;
-  color: var(--foreground-muted);
-}
-.kicker::before {
-  content: "";
-  display: inline-block;
-  width: 1.75rem;
-  height: 1px;
-  background: var(--accent);
 }

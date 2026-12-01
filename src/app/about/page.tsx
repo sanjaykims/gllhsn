@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import PageHeader from "@/components/PageHeader";
 import SectionHeading from "@/components/SectionHeading";
 import { site } from "@/data/site";
 import { leadership, parts } from "@/data/members";
@@ -7,95 +8,64 @@ export const metadata: Metadata = {
   title: `성가대 소개 | ${site.choirName}`,
 };
 
+function LeaderRow({ label, value }: { label: string; value: string }) {
+  return (
+    <div className="flex items-baseline border-b border-rule py-4">
+      <dt className="shrink-0 text-[15px] text-ink-2">{label}</dt>
+      <span aria-hidden className="leader" />
+      <dd className="font-myeongjo text-right text-lg font-semibold text-ink">{value}</dd>
+    </div>
+  );
+}
+
 export default function AboutPage() {
   const totalMembers = parts.reduce((sum, p) => sum + p.count, 0);
+  const hasCounts = totalMembers > 0;
 
   return (
-    <div>
-      <section className="border-b border-border bg-background-alt">
-        <div className="mx-auto max-w-6xl px-5 py-16">
-          <SectionHeading
-            title="성가대 소개"
-            description={`${site.churchName} ${site.service}에서 찬양을 섬기는 ${site.choirName}입니다.`}
-          />
-        </div>
-      </section>
+    <>
+      <PageHeader
+        title="성가대 소개"
+        description={`${site.choirName}는 ${site.churchName} ${site.service}에서 찬양으로 섬기는 성가대입니다.`}
+      />
 
-      {/* Leadership — a masthead-style credits list, not identical cards */}
-      <section className="mx-auto max-w-3xl px-5 py-16">
-        <h3 className="kicker text-xs font-medium uppercase tracking-[0.2em]">
-          섬기는 사람들
-        </h3>
-        <ul className="mt-6 divide-y divide-border border-y border-border">
-          {leadership.map((l) => (
-            <li
-              key={l.role}
-              className="flex items-baseline justify-between gap-6 py-5"
-            >
-              <span className="text-sm font-semibold uppercase tracking-[0.15em] text-accent">
-                {l.role}
-              </span>
-              <span className="font-display flex-1 text-right text-lg font-medium text-primary">
-                {l.name}
-              </span>
+      <div className="mx-auto grid max-w-6xl gap-16 px-5 lg:grid-cols-2">
+        <section aria-labelledby="leaders">
+          <SectionHeading id="leaders" title="섬기는 사람들" />
+          <dl className="mt-4">
+            {leadership.map((l) => (
+              <LeaderRow key={l.role} label={l.role} value={l.name} />
+            ))}
+          </dl>
+        </section>
+
+        <section aria-labelledby="rehearsal">
+          <SectionHeading id="rehearsal" title="정기 연습" />
+          <dl className="mt-4">
+            <LeaderRow label="요일" value={site.rehearsal.day} />
+            <LeaderRow label="시간" value={site.rehearsal.time} />
+            <LeaderRow label="장소" value={site.rehearsal.place} />
+          </dl>
+        </section>
+      </div>
+
+      <section aria-labelledby="parts" className="mx-auto mt-20 max-w-6xl px-5">
+        <SectionHeading
+          id="parts"
+          title="파트 구성"
+          description={hasCounts ? `전체 대원 ${totalMembers}명` : "네 파트가 함께 화음을 이룹니다."}
+        />
+        <ol className="mt-8 grid grid-cols-2 gap-x-8 sm:grid-cols-4">
+          {parts.map((p, i) => (
+            <li key={p.name} className="border-t border-ink pb-2 pt-4">
+              <span className="numeral text-sm">{i + 1}</span>
+              <p className="font-myeongjo mt-1 text-2xl font-bold">{p.name}</p>
+              {hasCounts && <p className="mt-1 text-sm text-ink-2">{p.count}명</p>}
+              {p.leader && <p className="mt-1 text-sm text-ink-2">파트장 {p.leader}</p>}
             </li>
           ))}
-        </ul>
+        </ol>
       </section>
-
-      {/* Parts — a rule-divided data row, not boxed cards */}
-      <section className="border-t border-border bg-background-alt">
-        <div className="mx-auto max-w-6xl px-5 py-16">
-          <div className="flex flex-wrap items-end justify-between gap-3">
-            <h3 className="kicker text-xs font-medium uppercase tracking-[0.2em]">
-              파트 구성
-            </h3>
-            {totalMembers > 0 && (
-              <p className="text-sm text-foreground-muted">
-                전체 대원 {totalMembers}명
-              </p>
-            )}
-          </div>
-          <div className="mt-6 grid grid-cols-2 divide-y divide-border border-y border-border sm:grid-cols-4 sm:divide-x sm:divide-y-0">
-            {parts.map((p) => (
-              <div key={p.name} className="px-4 py-6 text-center">
-                <p className="font-display text-3xl font-bold text-primary">
-                  {p.count}
-                </p>
-                <p className="mt-1 text-sm font-medium text-foreground">
-                  {p.name}
-                </p>
-                {p.leader && (
-                  <p className="mt-1 text-xs text-foreground-muted">
-                    파트장 {p.leader}
-                  </p>
-                )}
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* Rehearsal info */}
-      <section className="mx-auto max-w-6xl px-5 py-16">
-        <h3 className="kicker text-xs font-medium uppercase tracking-[0.2em]">
-          정기 연습 안내
-        </h3>
-        <div className="mt-6 grid grid-cols-1 divide-y divide-border border-y border-border sm:grid-cols-3 sm:divide-x sm:divide-y-0">
-          {[
-            { label: "요일", value: site.rehearsal.day },
-            { label: "시간", value: site.rehearsal.time },
-            { label: "장소", value: site.rehearsal.place },
-          ].map((item) => (
-            <div key={item.label} className="px-4 py-6">
-              <p className="text-[11px] font-semibold uppercase tracking-[0.2em] text-accent">
-                {item.label}
-              </p>
-              <p className="mt-1.5 font-medium text-primary">{item.value}</p>
-            </div>
-          ))}
-        </div>
-      </section>
-    </div>
+    </>
   );
 }

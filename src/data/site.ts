@@ -4,6 +4,7 @@ export const site = {
   choirNameEn: "Hosanna Choir",
   churchName: "갈릴리교회",
   churchUrl: "http://www.gll.kr",
+  siteUrl: "https://gllhsn.vercel.app", // 이 홈페이지 주소 (공유 미리보기 이미지에 사용)
   service: "주일 2부 예배",
   tagline: "호흡이 있는 자마다 여호와를 찬양할지어다",
   verseRef: "시편 150:6",

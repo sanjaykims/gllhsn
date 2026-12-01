@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import PageHeader from "@/components/PageHeader";
 import SectionHeading from "@/components/SectionHeading";
 import EmptyState from "@/components/EmptyState";
 import { supabase, SCORES_BUCKET } from "@/lib/supabase";
@@ -99,135 +100,167 @@ export default function ScoresPage() {
     await loadRows();
   }
 
+  const field =
+    "mt-1.5 w-full border border-rule bg-paper px-3 py-2.5 text-[15px] text-ink placeholder:text-ink-2/60 transition-colors hover:border-ink-2 focus:border-wine focus:outline-none focus-visible:outline-2 focus-visible:outline-offset-0 focus-visible:outline-wine";
+  const label = "block text-sm font-medium text-ink";
+
   return (
-    <div className="mx-auto max-w-3xl px-5 py-16">
-      <div className="flex flex-wrap items-end justify-between gap-4">
-        <SectionHeading
-          title="악보 · 자료실"
-          description="연습 악보와 참고 영상을 확인하고, 직접 등록할 수 있습니다."
-        />
-        <button
-          type="button"
-          onClick={() => setShowAdd((v) => !v)}
-          className="rounded-full border border-primary bg-primary px-5 py-2 text-sm font-semibold text-white transition-[transform,background-color,color] duration-150 hover:bg-transparent hover:text-primary active:scale-95"
-        >
-          {showAdd ? "취소" : "자료 등록"}
-        </button>
-      </div>
+    <>
+      <PageHeader
+        title="악보 · 자료실"
+        description="연습 악보와 파트 연습 영상을 모아 둔 곳입니다. 비밀번호를 아는 분은 자료를 직접 올릴 수 있습니다."
+      />
 
-      {showAdd && (
-        <form
-          onSubmit={handleAdd}
-          className="mt-6 space-y-4 border border-border bg-background-alt/50 p-6"
-        >
-          <div>
-            <label className="block text-sm font-medium text-primary">
-              제목
-            </label>
-            <input
-              required
-              value={title}
-              onChange={(e) => setTitle(e.target.value)}
-              className="mt-1 w-full border border-border bg-background px-3 py-2 text-sm"
-              placeholder="예: 주의 사랑 넘치네 - 소프라노 파트"
-            />
-          </div>
-          <div>
-            <label className="block text-sm font-medium text-primary">
-              파일 (PDF, 이미지)
-            </label>
-            <input
-              type="file"
-              accept="application/pdf,image/*"
-              onChange={(e) => setFile(e.target.files?.[0] ?? null)}
-              className="mt-1 w-full text-sm"
-            />
-          </div>
-          <div>
-            <label className="block text-sm font-medium text-primary">
-              참고 영상 (YouTube 링크)
-            </label>
-            <input
-              value={youtubeUrl}
-              onChange={(e) => setYoutubeUrl(e.target.value)}
-              className="mt-1 w-full border border-border bg-background px-3 py-2 text-sm"
-              placeholder="https://youtube.com/watch?v=..."
-            />
-          </div>
-          <div>
-            <label className="block text-sm font-medium text-primary">
-              비밀번호
-            </label>
-            <input
-              required
-              type="password"
-              value={password}
-              onChange={(e) => setPassword(e.target.value)}
-              className="mt-1 w-full border border-border bg-background px-3 py-2 text-sm"
-            />
-          </div>
-          {error && <p className="text-sm text-red-600">{error}</p>}
+      <div className="mx-auto max-w-6xl px-5">
+        <div className="max-w-3xl">
+        <div className="flex">
           <button
-            type="submit"
-            disabled={busy}
-            className="rounded-full bg-accent px-6 py-2.5 text-sm font-semibold text-white disabled:opacity-50"
+            type="button"
+            onClick={() => setShowAdd((v) => !v)}
+            aria-expanded={showAdd}
+            aria-controls="score-form"
+            className={`px-5 py-2.5 text-[15px] font-semibold transition-colors ${
+              showAdd
+                ? "border border-ink text-ink hover:bg-paper-2"
+                : "bg-wine text-paper hover:bg-wine-2"
+            }`}
           >
-            {busy ? "등록 중..." : "등록하기"}
+            {showAdd ? "등록 취소" : "자료 올리기"}
           </button>
-        </form>
-      )}
-
-      {rows === null ? (
-        <p className="mt-10 text-sm text-foreground-muted">불러오는 중...</p>
-      ) : rows.length === 0 ? (
-        <div className="mt-10">
-          <EmptyState
-            title="아직 등록된 자료가 없습니다"
-            description="위의 '자료 등록' 버튼을 눌러 악보 파일이나 참고 영상을 추가해주세요."
-          />
         </div>
-      ) : (
-        <ul className="mt-10 divide-y divide-border border-y border-border">
-          {rows.map((row) => {
-            const embed = row.youtube_url ? youtubeEmbedUrl(row.youtube_url) : null;
-            return (
-              <li key={row.id} className="py-5">
-                <div className="flex items-start justify-between gap-4">
-                  <div>
-                    <p className="font-medium text-primary">{row.title}</p>
-                    {row.file_url && (
-                      <a
-                        href={row.file_url}
-                        target="_blank"
-                        rel="noreferrer"
-                        className="mt-1 inline-block text-xs text-accent underline underline-offset-2"
-                      >
-                        ↓ {row.file_name ?? "파일 다운로드"}
-                      </a>
-                    )}
-                  </div>
-                  <button
-                    type="button"
-                    onClick={() => handleDelete(row.id)}
-                    className="shrink-0 text-xs text-foreground-muted hover:text-red-600"
-                  >
-                    삭제
-                  </button>
-                </div>
-                {embed && (
-                  <iframe
-                    title={row.title}
-                    className="mt-3 aspect-video w-full"
-                    src={embed}
-                    allowFullScreen
-                    loading="lazy"
-                  />
-                )}
-              </li>
-            );
-          })}
-        </ul>
-      )}
-    </div>
+
+        {showAdd && (
+          <form
+            id="score-form"
+            onSubmit={handleAdd}
+            className="mt-6 space-y-5 border-t-2 border-ink bg-paper-2 p-6"
+          >
+            <div>
+              <label htmlFor="score-title" className={label}>
+                제목 <span className="text-wine">*</span>
+              </label>
+              <input
+                id="score-title"
+                required
+                value={title}
+                onChange={(e) => setTitle(e.target.value)}
+                className={field}
+                placeholder="예: 주의 사랑 넘치네 - 소프라노 파트"
+              />
+            </div>
+            <div>
+              <label htmlFor="score-file" className={label}>
+                악보 파일 (PDF, 이미지)
+              </label>
+              <input
+                id="score-file"
+                type="file"
+                accept="application/pdf,image/*"
+                onChange={(e) => setFile(e.target.files?.[0] ?? null)}
+                className="mt-1.5 w-full text-[15px] file:mr-3 file:border file:border-ink file:bg-paper file:px-3 file:py-1.5 file:text-sm file:font-medium file:text-ink hover:file:bg-paper-2"
+              />
+            </div>
+            <div>
+              <label htmlFor="score-youtube" className={label}>
+                참고 영상 (YouTube 링크)
+              </label>
+              <input
+                id="score-youtube"
+                inputMode="url"
+                value={youtubeUrl}
+                onChange={(e) => setYoutubeUrl(e.target.value)}
+                className={field}
+                placeholder="https://youtube.com/watch?v=..."
+              />
+            </div>
+            <div>
+              <label htmlFor="score-password" className={label}>
+                비밀번호 <span className="text-wine">*</span>
+              </label>
+              <input
+                id="score-password"
+                required
+                type="password"
+                autoComplete="current-password"
+                value={password}
+                onChange={(e) => setPassword(e.target.value)}
+                className={field}
+              />
+            </div>
+            {error && (
+              <p role="alert" className="text-[15px] font-medium text-wine">
+                {error}
+              </p>
+            )}
+            <button
+              type="submit"
+              disabled={busy}
+              className="bg-wine px-6 py-2.5 text-[15px] font-semibold text-paper transition-colors hover:bg-wine-2 disabled:cursor-wait disabled:opacity-60"
+            >
+              {busy ? "올리는 중…" : "올리기"}
+            </button>
+          </form>
+        )}
+
+        <div className="mt-10">
+          {rows === null ? (
+            <p className="text-[15px] text-ink-2" aria-live="polite">
+              자료를 불러오는 중…
+            </p>
+          ) : rows.length === 0 ? (
+            <EmptyState
+              title="아직 올라온 자료가 없습니다"
+              description="‘자료 올리기’로 악보 파일이나 연습 영상을 추가할 수 있습니다."
+            />
+          ) : (
+            <>
+              <SectionHeading title="자료 목록" />
+              <ol className="mt-3">
+                {rows.map((row, i) => {
+                  const embed = row.youtube_url ? youtubeEmbedUrl(row.youtube_url) : null;
+                  return (
+                    <li key={row.id} className="border-b border-rule py-5">
+                      <div className="flex items-baseline gap-4">
+                        <span className="numeral w-8 shrink-0 text-lg">{rows.length - i}</span>
+                        <div className="min-w-0 flex-1">
+                          <p className="font-myeongjo text-[17px] font-semibold">{row.title}</p>
+                          {row.file_url && (
+                            <a
+                              href={row.file_url}
+                              target="_blank"
+                              rel="noreferrer"
+                              className="mt-1 inline-block border-b border-wine/40 pb-0.5 text-sm font-medium text-wine transition-colors hover:border-wine"
+                            >
+                              악보 내려받기 · {row.file_name ?? "파일"}
+                            </a>
+                          )}
+                        </div>
+                        <button
+                          type="button"
+                          onClick={() => handleDelete(row.id)}
+                          className="shrink-0 text-sm text-ink-2 underline-offset-4 transition-colors hover:text-wine hover:underline"
+                        >
+                          삭제
+                        </button>
+                      </div>
+                      {embed && (
+                        <iframe
+                          title={row.title}
+                          className="mt-4 aspect-video w-full bg-paper-2 sm:ml-12 sm:w-[calc(100%-3rem)]"
+                          src={embed}
+                          allowFullScreen
+                          loading="lazy"
+                        />
+                      )}
+                    </li>
+                  );
+                })}
+              </ol>
+            </>
+          )}
+        </div>
+        </div>
+      </div>
+    </>
   );
 }

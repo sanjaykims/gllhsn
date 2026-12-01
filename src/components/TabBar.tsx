@@ -65,19 +65,25 @@ export default function TabBar() {
           type="button"
           aria-label="닫기"
           onClick={() => setMoreOpen(false)}
-          className="fixed inset-0 z-40 bg-primary-dark/40 backdrop-blur-[2px] sm:hidden"
+          className="fixed inset-0 z-40 bg-ink/30 sm:hidden"
         />
       )}
 
       {moreOpen && (
-        <div className="fixed inset-x-0 bottom-16 z-50 mx-3 mb-2 overflow-hidden rounded-2xl border border-white/60 bg-background/85 shadow-xl backdrop-blur-xl backdrop-saturate-150 sm:hidden">
-          <ul className="divide-y divide-border">
+        <div
+          id="more-menu"
+          className="fixed inset-x-0 bottom-[calc(53px+env(safe-area-inset-bottom))] z-50 border-t border-ink bg-paper sm:hidden"
+        >
+          <ul className="divide-y divide-rule px-5">
             {moreItems.map((item) => (
               <li key={item.href}>
                 <Link
                   href={item.href}
                   onClick={() => setMoreOpen(false)}
-                  className="block px-5 py-3.5 text-[15px] font-medium text-foreground active:bg-background-alt"
+                  aria-current={pathname === item.href ? "page" : undefined}
+                  className={`block py-3.5 text-base ${
+                    pathname === item.href ? "font-semibold text-wine" : "text-ink active:text-wine"
+                  }`}
                 >
                   {item.label}
                 </Link>
@@ -89,7 +95,7 @@ export default function TabBar() {
 
       <nav
         aria-label="주요 메뉴"
-        className="fixed inset-x-0 bottom-0 z-50 border-t border-white/60 bg-background/75 pb-[env(safe-area-inset-bottom)] shadow-[0_-1px_20px_-4px_rgba(76,29,149,0.15)] backdrop-blur-xl backdrop-saturate-150 supports-[backdrop-filter]:bg-background/55 sm:hidden"
+        className="fixed inset-x-0 bottom-0 z-50 border-t border-rule bg-paper pb-[env(safe-area-inset-bottom)] sm:hidden"
       >
         <ul className="flex items-stretch justify-around">
           {primaryTabs.map((tab) => {
@@ -98,14 +104,15 @@ export default function TabBar() {
               <li key={tab.href} className="flex-1">
                 <Link
                   href={tab.href}
-                  className={`flex min-h-[52px] flex-col items-center justify-center gap-0.5 py-1.5 transition-transform active:scale-90 ${
-                    active ? "text-accent" : "text-foreground-muted"
+                  aria-current={active ? "page" : undefined}
+                  className={`flex min-h-[52px] flex-col items-center justify-center gap-0.5 border-t-2 py-1.5 transition-colors ${
+                    active ? "border-wine text-wine" : "border-transparent text-ink-2"
                   }`}
                 >
                   <svg viewBox="0 0 24 24" width={24} height={24} aria-hidden>
                     {tab.icon(active)}
                   </svg>
-                  <span className="text-[11px] font-medium">{tab.label}</span>
+                  <span className="text-xs font-medium">{tab.label}</span>
                 </Link>
               </li>
             );
@@ -115,9 +122,10 @@ export default function TabBar() {
               type="button"
               aria-label="더보기"
               aria-expanded={moreOpen}
+              aria-controls="more-menu"
               onClick={() => setMoreOpen((v) => !v)}
-              className={`flex min-h-[52px] w-full flex-col items-center justify-center gap-0.5 py-1.5 transition-transform active:scale-90 ${
-                moreOpen || moreActive ? "text-accent" : "text-foreground-muted"
+              className={`flex min-h-[52px] w-full flex-col items-center justify-center gap-0.5 border-t-2 py-1.5 transition-colors ${
+                moreOpen || moreActive ? "border-wine text-wine" : "border-transparent text-ink-2"
               }`}
             >
               <svg
@@ -131,7 +139,7 @@ export default function TabBar() {
                 <circle cx={12} cy={12} r={1.9} />
                 <circle cx={19} cy={12} r={1.9} />
               </svg>
-              <span className="text-[11px] font-medium">더보기</span>
+              <span className="text-xs font-medium">더보기</span>
             </button>
           </li>
         </ul>

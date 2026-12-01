@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import SectionHeading from "@/components/SectionHeading";
+import PageHeader from "@/components/PageHeader";
 import EmptyState from "@/components/EmptyState";
 import { site } from "@/data/site";
 import { videos } from "@/data/videos";
@@ -10,50 +10,38 @@ export const metadata: Metadata = {
 
 export default function VideosPage() {
   return (
-    <div className="mx-auto max-w-6xl px-5 py-16">
-      <SectionHeading
-        title="찬양 영상"
-        description="지난 예배 찬양 영상을 다시 볼 수 있습니다."
-      />
-
-      {videos.length === 0 ? (
-        <div className="mt-10">
+    <>
+      <PageHeader title="찬양 영상" description="지난 예배의 찬양 영상을 다시 보실 수 있습니다." />
+      <div className="mx-auto max-w-6xl px-5">
+        {videos.length === 0 ? (
           <EmptyState
-            title="아직 등록된 영상이 없습니다"
-            description="src/data/videos.ts 파일에 유튜브 영상 ID를 추가하면 이 페이지에 표시됩니다."
+            title="아직 올라온 영상이 없습니다"
+            description="예배 찬양 영상이 올라오면 이곳에서 보실 수 있습니다."
           />
-        </div>
-      ) : (
-        <div className="mt-10 grid grid-cols-1 gap-8 sm:grid-cols-2">
-          {videos.map((v) => (
-            <div
-              key={v.id}
-              className="overflow-hidden border border-border"
-            >
-              <div className="aspect-video w-full">
-                <iframe
-                  className="h-full w-full"
-                  src={`https://www.youtube.com/embed/${v.youtubeId}`}
-                  title={v.title}
-                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                  allowFullScreen
-                />
-              </div>
-              <div className="p-5">
-                <p className="text-xs text-foreground-muted">{v.date}</p>
-                <p className="font-display mt-1 font-semibold text-primary">
-                  {v.title}
-                </p>
-                {v.description && (
-                  <p className="mt-1 text-sm text-foreground-muted">
-                    {v.description}
-                  </p>
-                )}
-              </div>
-            </div>
-          ))}
-        </div>
-      )}
-    </div>
+        ) : (
+          <div className="grid grid-cols-1 gap-x-10 gap-y-14 md:grid-cols-2">
+            {videos.map((v) => (
+              <figure key={v.id}>
+                <div className="aspect-video w-full bg-paper-2">
+                  <iframe
+                    className="h-full w-full"
+                    src={`https://www.youtube.com/embed/${v.youtubeId}`}
+                    title={v.title}
+                    loading="lazy"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    allowFullScreen
+                  />
+                </div>
+                <figcaption className="mt-3 border-t border-ink pt-3">
+                  <p className="font-myeongjo text-lg font-bold">{v.title}</p>
+                  <p className="text-sm text-ink-2">{v.date}</p>
+                  {v.description && <p className="mt-1 text-[15px] text-ink-2">{v.description}</p>}
+                </figcaption>
+              </figure>
+            ))}
+          </div>
+        )}
+      </div>
+    </>
   );
 }
