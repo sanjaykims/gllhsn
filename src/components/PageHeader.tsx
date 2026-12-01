@@ -11,7 +11,7 @@ export default function PageHeader({
   children?: React.ReactNode;
 }) {
   return (
-    <Slide hint>
+    <Slide hint split>
       <h1 className="t-display text-ink">{title}</h1>
       {description && <p className="t-lead mt-6 max-w-2xl text-ink-2">{description}</p>}
       {children && <div className="mt-8">{children}</div>}

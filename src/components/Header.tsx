@@ -11,7 +11,7 @@ export default function Header() {
   const [open, setOpen] = useState(false);
 
   return (
-    <header className="sticky top-0 z-50 border-b border-line/70 bg-canvas/95 backdrop-blur-sm supports-[backdrop-filter]:bg-canvas/85">
+    <header className="sticky top-0 z-50 border-b border-line/70 bg-canvas">
       <div className="mx-auto flex h-16 max-w-6xl items-center justify-between gap-6 px-5">
         <Link
           href="/"

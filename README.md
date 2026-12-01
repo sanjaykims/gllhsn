@@ -133,6 +133,18 @@ Everything else is space and thin lines, so the choir film carries the colour.
   content into more slides (`chunk()` in `src/lib/chunk.ts`). Lists are
   split this way: five songs, four notices, six photos or one video per
   slide. Without JavaScript the pages scroll normally with everything shown.
+- **Responsive:** checked at 360×640, 390×844, 768×1024, 1024×768,
+  1440×900 and 1920×1080 (every slide fits, no sideways scrolling).
+  - Wide screens (lg): `Slide split` puts the title in a left column and the
+    content beside it.
+  - Home film: full width on phones; on tablets and laptops it shrinks so
+    the title and buttons fit above and below it; from xl the title sits
+    over the film's lower edge, below the faces.
+  - Short windows (height ≤ 520px, e.g. a phone held sideways): snapping
+    turns off and slides grow with their content.
+  - Hover effects apply only on devices that can hover (Tailwind default).
+  - The header is solid, not see-through, so it reads the same over every
+    slide colour.
 - **Home page:** the choir film on ink; this week's hymn on burgundy; the
   verse on paper, lit word by word; the rehearsal details on ink beside a
   choir photo; notices (when there are any); and the invitation over a choir

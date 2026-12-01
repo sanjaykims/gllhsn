@@ -310,7 +310,7 @@
       "file_type": "code",
       "norm_label": "slidesof()",
       "source_file": "src/app/scores/page.tsx",
-      "source_location": "L309"
+      "source_location": "L316"
     },
     {
       "id": "src_app_videos_page_videospage",
@@ -418,7 +418,7 @@
       "file_type": "code",
       "norm_label": "handleadd()",
       "source_file": "src/app/scores/page.tsx",
-      "source_location": "L65"
+      "source_location": "L66"
     },
     {
       "id": "src_app_scores_page_scorespage_handledelete",
@@ -430,7 +430,7 @@
       "file_type": "code",
       "norm_label": "handledelete()",
       "source_file": "src/app/scores/page.tsx",
-      "source_location": "L107"
+      "source_location": "L108"
     },
     {
       "id": "src_app_scores_page_scorespage_loadrows",
@@ -442,7 +442,7 @@
       "file_type": "code",
       "norm_label": "loadrows()",
       "source_file": "src/app/scores/page.tsx",
-      "source_location": "L50"
+      "source_location": "L51"
     },
     {
       "id": "src_app_scores_page_youtubeembedurl",
@@ -1150,7 +1150,7 @@
       "node_kind": "heading",
       "norm_label": "code graph and ai agents",
       "source_file": "README.md",
-      "source_location": "L162"
+      "source_location": "L174"
     },
     {
       "id": "readme_deploying",
@@ -1162,7 +1162,7 @@
       "node_kind": "heading",
       "norm_label": "deploying",
       "source_file": "README.md",
-      "source_location": "L156"
+      "source_location": "L168"
     },
     {
       "id": "readme_design",
@@ -1680,7 +1680,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "src/app/scores/page.tsx",
-      "source_location": "L249",
+      "source_location": "L255",
       "weight": 1.0
     },
     {
@@ -1692,7 +1692,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "src/app/scores/page.tsx",
-      "source_location": "L260",
+      "source_location": "L267",
       "weight": 1.0
     },
     {
@@ -1704,7 +1704,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "src/app/scores/page.tsx",
-      "source_location": "L57",
+      "source_location": "L58",
       "weight": 1.0
     },
     {
@@ -1716,7 +1716,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "src/app/scores/page.tsx",
-      "source_location": "L95",
+      "source_location": "L96",
       "weight": 1.0
     },
     {
@@ -1728,7 +1728,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "src/app/scores/page.tsx",
-      "source_location": "L118",
+      "source_location": "L119",
       "weight": 1.0
     },
     {
@@ -1740,7 +1740,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "src/app/scores/page.tsx",
-      "source_location": "L51",
+      "source_location": "L52",
       "weight": 1.0
     },
     {
@@ -1752,7 +1752,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "src/app/scores/page.tsx",
-      "source_location": "L314",
+      "source_location": "L321",
       "weight": 1.0
     },
     {
@@ -1860,7 +1860,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "src/app/scores/page.tsx",
-      "source_location": "L107",
+      "source_location": "L108",
       "weight": 1.0
     },
     {
@@ -3530,7 +3530,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "README.md",
-      "source_location": "L156",
+      "source_location": "L168",
       "weight": 1.0
     },
     {
@@ -3541,7 +3541,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "README.md",
-      "source_location": "L162",
+      "source_location": "L174",
       "weight": 1.0
     },
     {
@@ -3871,7 +3871,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "src/app/scores/page.tsx",
-      "source_location": "L309",
+      "source_location": "L316",
       "weight": 1.0
     },
     {
@@ -3893,7 +3893,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "src/app/scores/page.tsx",
-      "source_location": "L50",
+      "source_location": "L51",
       "weight": 1.0
     },
     {
@@ -3904,7 +3904,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "src/app/scores/page.tsx",
-      "source_location": "L65",
+      "source_location": "L66",
       "weight": 1.0
     },
     {
@@ -4556,5 +4556,5 @@
     }
   ],
   "hyperedges": [],
-  "built_at_commit": "c7bc27aec9438848c4d357e68fcd4e5e967f50d2"
+  "built_at_commit": "1846b45496e83377db09f2a55dfa6c05bdd57de1"
 }

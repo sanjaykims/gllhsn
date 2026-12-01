@@ -49,10 +49,11 @@ export default function ChoirFilm({ alt, children }: { alt: string; children?: R
   // the light layer sits outside the frame so it can overflow past it.
   return (
     <div
-      // Full-bleed. On wide screens the title sits over the bottom of the
-      // film (below the faces); capped so the film plus header fits the
-      // first screen and every singer stays visible.
-      className="relative mx-auto w-full lg:w-[min(100%,calc((100svh-4rem)*16/9))]"
+      // Phones: full width. Tablets and laptops: the title and buttons sit
+      // above and below the film, so it shrinks to leave them room (~18rem).
+      // xl and up: the title sits over the film's lower edge, below the
+      // faces, so the film takes the whole screen under the header.
+      className="relative mx-auto w-full sm:w-[min(100%,calc((100svh-4rem-var(--tabbar)-18rem)*16/9))] xl:w-[min(100%,calc((100svh-4rem)*16/9))]"
     >
       <div
         ref={frameRef}

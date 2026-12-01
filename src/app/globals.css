@@ -162,6 +162,19 @@ html.deck main {
 html.deck body > footer {
   scroll-snap-align: end;
 }
+/*
+  A phone turned sideways (or any very short window) cannot fit a slide on
+  one screen: scroll normally there instead of snapping, and let slides grow
+  with their content.
+*/
+@media (max-height: 520px) {
+  html.deck {
+    scroll-snap-type: none;
+  }
+  html .slide {
+    min-height: 0;
+  }
+}
 .slide {
   display: flex;
   flex-direction: column;

@@ -30,15 +30,15 @@ export default function AudioPlaylist({ tracks }: { tracks: AudioTrack[] }) {
 
   return (
     <>
-      <Slide ref={playerRef} tone="ink" aria-label="지금 듣는 곡">
-        <p className="t-label text-canvas/75">지금 듣는 곡</p>
+      <Slide ref={playerRef} split tone="ink" aria-label="지금 듣는 곡">
         <div>
+          <p className="t-label text-canvas/75">지금 듣는 곡</p>
           <p className="t-title mt-2 max-w-4xl">{active.title}</p>
           <p className="num mt-3 text-lg text-canvas/80">
             {number(activeIndex)}번째 찬양 · {active.dateLabel}
           </p>
         </div>
-        <div className="mt-8 max-w-2xl overflow-hidden rounded-[4px] bg-canvas">
+        <div className="mt-8 max-w-2xl overflow-hidden rounded-[4px] bg-canvas lg:mt-0">
           <SoundCloudPlayer
             url={active.soundcloudUrl}
             title={active.title}
@@ -51,6 +51,7 @@ export default function AudioPlaylist({ tracks }: { tracks: AudioTrack[] }) {
       {chunk(tracks, PER_SLIDE).map((group, g) => (
         <Slide
           key={g}
+          split
           tone={g % 2 ? "mist" : "paper"}
           aria-label={`찬양 목록 ${g + 1}`}
         >
@@ -61,7 +62,7 @@ export default function AudioPlaylist({ tracks }: { tracks: AudioTrack[] }) {
               {tracks.length}곡
             </p>
           </div>
-          <ol className="mt-4 border-t border-ink sm:mt-6">
+          <ol className="mt-4 border-t border-ink sm:mt-6 lg:mt-0">
             {group.map((track, j) => {
               const i = g * PER_SLIDE + j;
               const isActive = track.id === active.id;

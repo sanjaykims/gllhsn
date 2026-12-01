@@ -54,7 +54,7 @@ export default function Home() {
         the film, on a fade that stays below the faces.
       */}
       <Slide tone="ink" bare className="overflow-hidden">
-        <div className="px-5 pb-6 pt-6 sm:pb-8 lg:hidden">
+        <div className="px-5 pb-6 pt-6 sm:pb-8 xl:hidden">
           <p className="rise t-label text-canvas/70">
             {site.churchName} · {site.service}
           </p>
@@ -68,7 +68,7 @@ export default function Home() {
               aria-hidden
               className="pointer-events-none absolute inset-0 z-20 hidden bg-[linear-gradient(to_top,var(--night)_0%,color-mix(in_srgb,var(--night)_55%,transparent)_20%,transparent_40%)] lg:block"
             />
-            <div className="absolute bottom-0 left-0 z-20 hidden max-w-[60%] px-10 pb-10 lg:block xl:px-16 xl:pb-14">
+            <div className="absolute bottom-0 left-0 z-20 hidden max-w-[60%] px-10 pb-10 xl:block xl:px-16 xl:pb-14">
               <p className="rise t-label text-canvas/80" style={delay(300)}>
                 {site.churchName} · {site.service}
               </p>
@@ -81,34 +81,34 @@ export default function Home() {
             </div>
           </ChoirFilm>
         </div>
-        <div className="px-5 pb-6 pt-7 lg:hidden">{actions}</div>
+        <div className="px-5 pb-6 pt-7 xl:hidden">{actions}</div>
       </Slide>
 
       {latestTrack && (
-        <Slide tone="stole" aria-labelledby="this-week">
-          <p id="this-week" className="t-label text-canvas/75">
-            이번 주 찬양
-          </p>
+        <Slide split tone="stole" aria-labelledby="this-week">
           <div>
-            <p className="t-display mt-2 max-w-4xl">{latestTrack.title}</p>
+            <p id="this-week" className="t-label text-canvas/75">
+              이번 주 찬양
+            </p>
+            <p className="t-display mt-2 max-w-4xl lg:text-[clamp(3rem,5vw,5rem)]">
+              {latestTrack.title}
+            </p>
             <p className="num mt-3 text-lg text-canvas/80">
               {latestTrack.dateLabel} 주일
             </p>
+            <Link
+              href="/audio"
+              className="mt-3 inline-flex min-h-11 items-center text-base font-medium text-canvas underline decoration-canvas/60 decoration-[1.5px] underline-offset-4 transition-colors hover:decoration-canvas"
+            >
+              지난 찬양 {audioTracks.length - 1}곡 더 듣기
+            </Link>
           </div>
-          <div className="mt-8 max-w-2xl overflow-hidden rounded-[4px] bg-canvas">
+          <div className="mt-8 overflow-hidden rounded-[4px] bg-canvas lg:mt-0">
             <SoundCloudPlayer
               url={latestTrack.soundcloudUrl}
               title={latestTrack.title}
               height={166}
             />
-          </div>
-          <div>
-            <Link
-              href="/audio"
-              className="mt-4 inline-flex min-h-11 items-center text-base font-medium text-canvas underline decoration-canvas/60 decoration-[1.5px] underline-offset-4 transition-colors hover:decoration-canvas"
-            >
-              지난 찬양 {audioTracks.length - 1}곡 더 듣기
-            </Link>
           </div>
         </Slide>
       )}
@@ -160,7 +160,7 @@ export default function Home() {
       </Slide>
 
       {recentNotices.length > 0 && (
-        <Slide aria-labelledby="notices">
+        <Slide split aria-labelledby="notices">
           <SectionHeading
             id="notices"
             title="공지사항"

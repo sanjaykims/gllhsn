@@ -38,7 +38,8 @@ export default function ScoresPage() {
 
   // Opening the form adds its slide; slide down to it.
   useEffect(() => {
-    if (showAdd) formRef.current?.scrollIntoView({ behavior: "smooth", block: "start" });
+    if (showAdd)
+      formRef.current?.scrollIntoView({ behavior: "smooth", block: "start" });
   }, [showAdd]);
   const [title, setTitle] = useState("");
   const [youtubeUrl, setYoutubeUrl] = useState("");
@@ -156,7 +157,12 @@ export default function ScoresPage() {
       </PageHeader>
 
       {supabaseConfigured && showAdd && (
-        <Slide ref={formRef} tone="mist" aria-labelledby="score-form-title">
+        <Slide
+          ref={formRef}
+          split
+          tone="mist"
+          aria-labelledby="score-form-title"
+        >
           <h2 id="score-form-title" className="t-section">
             자료 올리기
           </h2>
@@ -249,6 +255,7 @@ export default function ScoresPage() {
         slidesOf(rows).map((group, g) => (
           <Slide
             key={g}
+            split
             tone={g % 2 ? "mist" : "paper"}
             aria-label={`자료 목록 ${g + 1}`}
           >

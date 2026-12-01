@@ -38,11 +38,11 @@ export default function JoinPage() {
         description={`노래를 사랑하고 찬양으로 하나님께 영광 돌리고 싶은 ${site.churchName} 성도님이라면 누구나 ${site.choirName}에 함께하실 수 있습니다.`}
       />
 
-      <Slide aria-labelledby="steps">
+      <Slide split aria-labelledby="steps">
         <h2 id="steps" className="t-title">
           함께하는 순서
         </h2>
-        <ol className="mt-4 max-w-2xl border-t border-ink sm:mt-6">
+        <ol className="mt-4 max-w-2xl border-t border-ink sm:mt-6 lg:mt-0">
           {steps.map((s, i) => (
             <li key={s.title} className="flex items-baseline gap-4 border-b border-line py-3 sm:py-4">
               <span className="num w-6 shrink-0 font-serif text-2xl font-semibold text-stole">{i + 1}</span>
@@ -55,11 +55,11 @@ export default function JoinPage() {
         </ol>
       </Slide>
 
-      <Slide tone="stole" aria-labelledby="contact">
+      <Slide split tone="stole" aria-labelledby="contact">
         <h2 id="contact" className="t-title">
           문의
         </h2>
-        <dl className="mt-8 max-w-2xl border-t border-canvas/40">
+        <dl className="mt-8 max-w-2xl border-t border-canvas/40 lg:mt-0">
           <ContactRow label="연습 장소" value={site.rehearsal.place} />
           <ContactRow label="연습 시간" value={`${site.rehearsal.day}, ${site.rehearsal.time}`} />
           {leader && <ContactRow label={leader.role} value={leader.name} />}
