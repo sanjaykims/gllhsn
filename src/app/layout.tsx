@@ -29,7 +29,7 @@ export const metadata: Metadata = {
 };
 
 export const viewport: Viewport = {
-  themeColor: "#f6f1e9",
+  themeColor: "#f7f9f8",
 };
 
 export default function RootLayout({
@@ -42,12 +42,12 @@ export default function RootLayout({
       <body className="flex min-h-screen flex-col antialiased">
         <a
           href="#main"
-          className="sr-only focus:not-sr-only focus:fixed focus:left-3 focus:top-3 focus:z-[60] focus:bg-ink focus:px-4 focus:py-2 focus:text-paper"
+          className="sr-only focus:not-sr-only focus:fixed focus:left-3 focus:top-3 focus:z-[60] focus:bg-ink focus:px-4 focus:py-2 focus:text-canvas"
         >
           본문으로 건너뛰기
         </a>
         <Header />
-        <main id="main" className="flex-1 pb-24">
+        <main id="main" className="flex-1 pb-28">
           {children}
         </main>
         <Footer />

@@ -1,7 +1,7 @@
 export function soundcloudEmbedSrc(soundcloudUrl: string, autoPlay = false) {
   const params = new URLSearchParams({
     url: soundcloudUrl,
-    color: "6e2434", // stole wine, matches --wine
+    color: "6b2233", // stole stole, matches --stole
     auto_play: autoPlay ? "true" : "false",
     show_user: "true",
     show_comments: "false",
@@ -26,7 +26,7 @@ export default function SoundCloudPlayer({
     <iframe
       key={url}
       title={`${title} — SoundCloud 플레이어`}
-      className="block w-full bg-paper-2"
+      className="block w-full bg-celadon-soft"
       height={height}
       allow="autoplay"
       loading="lazy"

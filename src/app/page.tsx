@@ -5,6 +5,9 @@ import SoundCloudPlayer from "@/components/SoundCloudPlayer";
 import { site } from "@/data/site";
 import { notices } from "@/data/notices";
 import { audioTracks } from "@/data/audio";
+import { parts } from "@/data/members";
+
+const delay = (ms: number) => ({ "--d": `${ms}ms` }) as React.CSSProperties;
 
 export default function Home() {
   const recentNotices = notices.slice(0, 3);
@@ -19,124 +22,131 @@ export default function Home() {
 
   return (
     <>
-      {/* Masthead: the name set large, verse to the side, then the choir itself. */}
-      <section className="mx-auto grid max-w-6xl gap-8 px-5 pb-10 pt-12 sm:pt-20 md:grid-cols-[1.5fr_1fr] md:items-end">
-        <div>
-          <p className="enter text-sm text-ink-2">
+      {/* The thesis: the choir itself, with its name set over the singing. */}
+      <ChoirFilm alt="버건디 영대와 아이보리 가운을 입고 악보를 들고 찬양하는 호산나찬양대">
+        <div className="mx-auto max-w-6xl px-5 pb-12 pt-40 text-canvas sm:pb-16">
+          <p className="rise t-label text-canvas/80">
             {site.churchName} · {site.service}
           </p>
-          <h1
-            className="enter font-myeongjo mt-3 text-[clamp(3.25rem,11vw,6.75rem)] font-extrabold leading-[1.02] tracking-[-0.03em] text-ink"
-            style={{ "--d": "80ms" } as React.CSSProperties}
-          >
+          <h1 className="rise t-display mt-4" style={delay(100)}>
             {site.choirName}
           </h1>
-        </div>
-        <blockquote
-          className="enter border-t border-ink pt-4 md:mb-3"
-          style={{ "--d": "160ms" } as React.CSSProperties}
-        >
-          <p className="font-myeongjo text-lg leading-relaxed text-ink sm:text-xl">
-            {site.tagline}
-          </p>
-          <footer className="mt-1 text-sm text-wine">{site.verseRef}</footer>
-        </blockquote>
-      </section>
-
-      <div className="enter" style={{ "--d": "240ms" } as React.CSSProperties}>
-        <ChoirFilm
-          alt="버건디 영대와 아이보리 가운을 입고 악보를 들고 찬양하는 호산나찬양대"
-          caption="「주 은혜 감사」를 부르는 호산나찬양대"
-        />
-      </div>
-
-      {/* This week's praise */}
-      {latestTrack && (
-        <section
-          aria-labelledby="this-week"
-          className="mx-auto mt-20 grid max-w-6xl gap-8 px-5 lg:grid-cols-[1fr_1.3fr] lg:gap-16"
-        >
-          <div>
-            <SectionHeading
-              id="this-week"
-              title="이번 주 찬양"
-              action={{ href: "/audio", label: "지난 찬양 모두 듣기" }}
-            />
-            <div className="mt-8 flex items-baseline gap-4">
-              <span className="numeral text-5xl font-bold">{audioTracks.length}</span>
-              <div>
-                <p className="font-myeongjo text-2xl font-bold leading-snug">
-                  {latestTrack.title}
-                </p>
-                <p className="mt-0.5 text-sm text-ink-2">{latestTrack.dateLabel}</p>
-              </div>
+          <div
+            className="rise mt-8 flex flex-col gap-8 md:flex-row md:items-end md:justify-between"
+            style={delay(220)}
+          >
+            <blockquote className="max-w-md">
+              <p className="scripture text-xl leading-relaxed text-canvas sm:text-[1.375rem]">
+                {site.tagline}
+              </p>
+              <footer className="mt-1.5 text-[13px] text-canvas/65">{site.verseRef}</footer>
+            </blockquote>
+            <div className="flex flex-wrap gap-3">
+              <Link
+                href="/audio"
+                className="inline-flex h-12 items-center rounded-md bg-canvas px-6 text-base font-semibold text-ink transition-colors hover:bg-celadon-soft"
+              >
+                이번 주 찬양 듣기
+              </Link>
+              <Link
+                href="/join"
+                className="inline-flex h-12 items-center rounded-md border border-canvas/40 px-6 text-base font-medium text-canvas transition-colors hover:border-canvas hover:bg-canvas/10"
+              >
+                새가족 안내
+              </Link>
             </div>
           </div>
-          <div className="lg:pt-6">
-            <SoundCloudPlayer
-              url={latestTrack.soundcloudUrl}
-              title={latestTrack.title}
-              height={166}
-            />
+        </div>
+      </ChoirFilm>
+
+      {/* This week's praise, on the chancel's celadon. */}
+      {latestTrack && (
+        <section aria-labelledby="this-week" className="bg-celadon-soft">
+          <div className="mx-auto grid max-w-6xl gap-10 px-5 py-20 sm:py-24 lg:grid-cols-[1fr_1.15fr] lg:items-center lg:gap-16">
+            <div>
+              <p id="this-week" className="t-label text-celadon-deep">
+                이번 주 찬양
+              </p>
+              <p className="t-title mt-4 text-ink">{latestTrack.title}</p>
+              <p className="num mt-3 text-base text-ink-2">{latestTrack.dateLabel} 주일</p>
+              <Link
+                href="/audio"
+                className="group mt-8 inline-flex items-center gap-1 text-[15px] font-medium text-stole"
+              >
+                지난 찬양 {audioTracks.length - 1}곡 더 듣기
+                <span aria-hidden className="transition-transform group-hover:translate-x-0.5">
+                  →
+                </span>
+              </Link>
+            </div>
+            <div className="overflow-hidden rounded-xl bg-canvas shadow-[0_24px_48px_-28px_rgb(47_82_87/0.45)]">
+              <SoundCloudPlayer
+                url={latestTrack.soundcloudUrl}
+                title={latestTrack.title}
+                height={166}
+              />
+            </div>
           </div>
         </section>
       )}
 
-      {/* Bulletin: schedule on the left; notices (or the invitation) on the right. */}
-      <section className="mx-auto mt-20 grid max-w-6xl gap-16 px-5 lg:grid-cols-2">
-        <div>
-          <SectionHeading title="모임 안내" />
-          <dl className="mt-6">
-            {schedule.map((row) => (
-              <div key={row.label} className="flex items-baseline border-b border-rule py-3.5">
-                <dt className="shrink-0 text-[15px] text-ink-2">{row.label}</dt>
-                <span aria-hidden className="leader" />
-                <dd className="text-right text-[15px] font-medium text-ink">{row.value}</dd>
-              </div>
-            ))}
-          </dl>
-        </div>
+      {/* When and where. */}
+      <section aria-labelledby="gather" className="mx-auto max-w-6xl px-5 pt-24">
+        <SectionHeading id="gather" title="모임 안내" />
+        <dl className="mt-10 grid gap-px overflow-hidden rounded-xl border border-line bg-line sm:grid-cols-2 lg:grid-cols-4">
+          {schedule.map((row) => (
+            <div key={row.label} className="bg-canvas p-6">
+              <dt className="t-label text-ink-2">{row.label}</dt>
+              <dd className="mt-2 text-lg font-semibold leading-snug text-ink">{row.value}</dd>
+            </div>
+          ))}
+        </dl>
+      </section>
 
-        {recentNotices.length > 0 ? (
+      {/* Notices if there are any, then the invitation. */}
+      {recentNotices.length > 0 && (
+        <section aria-labelledby="notices" className="mx-auto max-w-6xl px-5 pt-24">
+          <SectionHeading
+            id="notices"
+            title="공지사항"
+            action={{ href: "/notices", label: "전체 보기" }}
+          />
+          <ul className="mt-8 border-t border-ink">
+            {recentNotices.map((n) => (
+              <li key={n.id} className="flex items-baseline gap-4 border-b border-line py-4">
+                <span className="shrink-0 text-sm font-semibold text-stole">{n.category}</span>
+                <span className="min-w-0 flex-1 font-medium">{n.title}</span>
+                <span className="num shrink-0 text-sm text-ink-2">{n.date}</span>
+              </li>
+            ))}
+          </ul>
+        </section>
+      )}
+
+      <section aria-labelledby="invite" className="mx-auto max-w-6xl px-5 pt-24">
+        <div className="grid gap-10 rounded-2xl bg-stole px-7 py-12 text-canvas sm:px-12 sm:py-16 lg:grid-cols-[1.2fr_1fr] lg:items-end">
           <div>
-            <SectionHeading title="공지사항" action={{ href: "/notices", label: "전체 보기" }} />
-            <ul className="mt-6">
-              {recentNotices.map((n) => (
-                <li key={n.id} className="flex items-baseline gap-3 border-b border-rule py-3.5">
-                  <span className="shrink-0 text-sm font-semibold text-wine">{n.category}</span>
-                  <span className="font-medium">{n.title}</span>
-                  <span aria-hidden className="leader" />
-                  <span className="shrink-0 text-sm tabular-nums text-ink-2">{n.date}</span>
-                </li>
-              ))}
-            </ul>
-          </div>
-        ) : (
-          <div>
-            <SectionHeading title="함께 찬양해요" />
-            <p className="mt-6 max-w-md text-[15px] text-ink-2">
-              {site.churchName} 성도라면 누구나 {site.choirName}에 함께하실 수
-              있습니다. 주일 점심식사 후 {site.rehearsal.place}로 오시면 됩니다.
+            <h2 id="invite" className="t-section text-canvas">
+              함께 찬양해요
+            </h2>
+            <p className="t-lead mt-4 max-w-lg text-canvas/80">
+              {site.churchName} 성도라면 누구나 함께하실 수 있습니다. 주일 점심식사 후{" "}
+              {site.rehearsal.place}로 오세요.
             </p>
             <Link
               href="/join"
-              className="mt-6 inline-block bg-wine px-6 py-3 text-[15px] font-semibold text-paper transition-colors hover:bg-wine-2 active:bg-wine-2"
+              className="mt-8 inline-flex h-12 items-center rounded-md bg-canvas px-6 text-base font-semibold text-stole transition-colors hover:bg-celadon-soft"
             >
-              새가족 안내
+              새가족 안내 보기
             </Link>
           </div>
-        )}
-      </section>
-
-      {/* The stole: one full-bleed band in the robe's burgundy. */}
-      <section className="-mb-24 mt-24 bg-wine text-paper">
-        <div className="mx-auto max-w-6xl px-5 py-16 sm:py-20">
-          <p className="font-myeongjo max-w-3xl text-2xl font-semibold leading-snug sm:text-[2.1rem]">
-            새 노래로 여호와께 노래하라
-            <br />
-            온 땅이여 여호와께 노래할지어다
-          </p>
-          <p className="mt-4 text-sm text-paper/75">시편 96:1</p>
+          <ul aria-label="파트" className="grid grid-cols-2 gap-px overflow-hidden rounded-xl bg-canvas/15">
+            {parts.map((p) => (
+              <li key={p.name} className="bg-stole-deep/60 px-5 py-4 text-lg font-medium">
+                {p.name}
+              </li>
+            ))}
+          </ul>
         </div>
       </section>
     </>

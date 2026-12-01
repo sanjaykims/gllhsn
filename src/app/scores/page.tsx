@@ -101,7 +101,7 @@ export default function ScoresPage() {
   }
 
   const field =
-    "mt-1.5 w-full border border-rule bg-paper px-3 py-2.5 text-[15px] text-ink placeholder:text-ink-2/60 transition-colors hover:border-ink-2 focus:border-wine focus:outline-none focus-visible:outline-2 focus-visible:outline-offset-0 focus-visible:outline-wine";
+    "mt-1.5 w-full rounded-md border border-line bg-canvas px-3 py-2.5 text-base text-ink placeholder:text-ink-2/60 transition-colors hover:border-ink-2 focus:border-stole focus:outline-none focus-visible:outline-2 focus-visible:outline-offset-0 focus-visible:outline-stole";
   const label = "block text-sm font-medium text-ink";
 
   return (
@@ -119,10 +119,10 @@ export default function ScoresPage() {
             onClick={() => setShowAdd((v) => !v)}
             aria-expanded={showAdd}
             aria-controls="score-form"
-            className={`px-5 py-2.5 text-[15px] font-semibold transition-colors ${
+            className={`rounded-md px-5 py-2.5 text-base font-semibold transition-colors ${
               showAdd
-                ? "border border-ink text-ink hover:bg-paper-2"
-                : "bg-wine text-paper hover:bg-wine-2"
+                ? "border border-ink text-ink hover:bg-celadon-soft"
+                : "bg-stole text-canvas hover:bg-stole-deep"
             }`}
           >
             {showAdd ? "등록 취소" : "자료 올리기"}
@@ -133,11 +133,11 @@ export default function ScoresPage() {
           <form
             id="score-form"
             onSubmit={handleAdd}
-            className="mt-6 space-y-5 border-t-2 border-ink bg-paper-2 p-6"
+            className="mt-6 space-y-5 rounded-xl bg-celadon-soft p-6 sm:p-8"
           >
             <div>
               <label htmlFor="score-title" className={label}>
-                제목 <span className="text-wine">*</span>
+                제목 <span className="text-stole">*</span>
               </label>
               <input
                 id="score-title"
@@ -157,7 +157,7 @@ export default function ScoresPage() {
                 type="file"
                 accept="application/pdf,image/*"
                 onChange={(e) => setFile(e.target.files?.[0] ?? null)}
-                className="mt-1.5 w-full text-[15px] file:mr-3 file:border file:border-ink file:bg-paper file:px-3 file:py-1.5 file:text-sm file:font-medium file:text-ink hover:file:bg-paper-2"
+                className="mt-1.5 w-full text-base file:mr-3 file:rounded-md file:border file:border-ink file:bg-canvas file:px-3 file:py-1.5 file:text-sm file:font-medium file:text-ink hover:file:bg-celadon-soft"
               />
             </div>
             <div>
@@ -175,7 +175,7 @@ export default function ScoresPage() {
             </div>
             <div>
               <label htmlFor="score-password" className={label}>
-                비밀번호 <span className="text-wine">*</span>
+                비밀번호 <span className="text-stole">*</span>
               </label>
               <input
                 id="score-password"
@@ -188,14 +188,14 @@ export default function ScoresPage() {
               />
             </div>
             {error && (
-              <p role="alert" className="text-[15px] font-medium text-wine">
+              <p role="alert" className="text-base font-medium text-stole">
                 {error}
               </p>
             )}
             <button
               type="submit"
               disabled={busy}
-              className="bg-wine px-6 py-2.5 text-[15px] font-semibold text-paper transition-colors hover:bg-wine-2 disabled:cursor-wait disabled:opacity-60"
+              className="rounded-md bg-stole px-6 py-2.5 text-base font-semibold text-canvas transition-colors hover:bg-stole-deep disabled:cursor-wait disabled:opacity-60"
             >
               {busy ? "올리는 중…" : "올리기"}
             </button>
@@ -204,7 +204,7 @@ export default function ScoresPage() {
 
         <div className="mt-10">
           {rows === null ? (
-            <p className="text-[15px] text-ink-2" aria-live="polite">
+            <p className="text-base text-ink-2" aria-live="polite">
               자료를 불러오는 중…
             </p>
           ) : rows.length === 0 ? (
@@ -219,17 +219,17 @@ export default function ScoresPage() {
                 {rows.map((row, i) => {
                   const embed = row.youtube_url ? youtubeEmbedUrl(row.youtube_url) : null;
                   return (
-                    <li key={row.id} className="border-b border-rule py-5">
+                    <li key={row.id} className="border-b border-line py-5">
                       <div className="flex items-baseline gap-4">
-                        <span className="numeral w-8 shrink-0 text-lg">{rows.length - i}</span>
+                        <span className="num text-stole w-8 shrink-0 text-lg">{rows.length - i}</span>
                         <div className="min-w-0 flex-1">
-                          <p className="font-myeongjo text-[17px] font-semibold">{row.title}</p>
+                          <p className="text-lg font-semibold">{row.title}</p>
                           {row.file_url && (
                             <a
                               href={row.file_url}
                               target="_blank"
                               rel="noreferrer"
-                              className="mt-1 inline-block border-b border-wine/40 pb-0.5 text-sm font-medium text-wine transition-colors hover:border-wine"
+                              className="mt-1 inline-block border-b border-stole/40 pb-0.5 text-sm font-medium text-stole transition-colors hover:border-stole"
                             >
                               악보 내려받기 · {row.file_name ?? "파일"}
                             </a>
@@ -238,7 +238,7 @@ export default function ScoresPage() {
                         <button
                           type="button"
                           onClick={() => handleDelete(row.id)}
-                          className="shrink-0 text-sm text-ink-2 underline-offset-4 transition-colors hover:text-wine hover:underline"
+                          className="shrink-0 text-sm text-ink-2 underline-offset-4 transition-colors hover:text-stole hover:underline"
                         >
                           삭제
                         </button>
@@ -246,7 +246,7 @@ export default function ScoresPage() {
                       {embed && (
                         <iframe
                           title={row.title}
-                          className="mt-4 aspect-video w-full bg-paper-2 sm:ml-12 sm:w-[calc(100%-3rem)]"
+                          className="mt-4 aspect-video w-full overflow-hidden rounded-lg bg-celadon-soft sm:ml-12 sm:w-[calc(100%-3rem)]"
                           src={embed}
                           allowFullScreen
                           loading="lazy"

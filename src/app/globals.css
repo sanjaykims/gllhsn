@@ -1,37 +1,46 @@
 @import "tailwindcss";
 
 /*
-  Design direction: "찬송가 × 성가대 가운"
-  A printed hymnal / Sunday bulletin, coloured by the choir's own robes:
-  ivory gowns (paper), burgundy stoles (wine), black hymnal ink.
-  60 paper · 30 ink · 10 wine. Wine is reserved for numerals, links and the
-  one primary action on a page — never for large fills except the robe band.
+  Design direction: "성전의 오전" (the sanctuary at eleven).
+  Colours are sampled from the choir's own Sunday: the celadon wall of the
+  chancel behind them, the burgundy of their stoles, and clean sanctuary
+  white. Celadon is the only large field; burgundy is the accent and is
+  reserved for the one action, numerals and the current page.
+
+  Type: one family (Pretendard) for everything the site says, at medium
+  weights. Myeongjo appears only for Scripture, so the Word has its own voice.
 */
 :root {
-  --paper: #f6f1e9;
-  --paper-2: #ede5d9;
-  --ink: #1f1a1b;
-  --ink-2: #5a5054;
-  --wine: #6e2434;
-  --wine-2: #551a27;
-  --rule: #d6cbbd;
+  --canvas: #f7f9f8;
+  --celadon: #a9cbcf;
+  --celadon-soft: #e4eff0;
+  --celadon-deep: #2f5257;
+  --stole: #6b2233;
+  --stole-deep: #521827;
+  --ink: #17181c;
+  --ink-2: #555b61;
+  --line: #d9e2e2;
+  --night: #121316;
 
   --font-body-stack: "Pretendard Variable", Pretendard, "Apple SD Gothic Neo",
     "Malgun Gothic", system-ui, sans-serif;
-  --font-myeongjo-stack: "Noto Serif KR Variable", "Noto Serif KR",
+  --font-scripture-stack: "Noto Serif KR Variable", "Noto Serif KR",
     "AppleMyungjo", "Batang", serif;
 }
 
 @theme inline {
-  --color-paper: var(--paper);
-  --color-paper-2: var(--paper-2);
+  --color-canvas: var(--canvas);
+  --color-celadon: var(--celadon);
+  --color-celadon-soft: var(--celadon-soft);
+  --color-celadon-deep: var(--celadon-deep);
+  --color-stole: var(--stole);
+  --color-stole-deep: var(--stole-deep);
   --color-ink: var(--ink);
   --color-ink-2: var(--ink-2);
-  --color-wine: var(--wine);
-  --color-wine-2: var(--wine-2);
-  --color-rule: var(--rule);
+  --color-line: var(--line);
+  --color-night: var(--night);
   --font-sans: var(--font-body-stack);
-  --font-serif: var(--font-myeongjo-stack);
+  --font-serif: var(--font-scripture-stack);
 }
 
 html {
@@ -40,68 +49,99 @@ html {
 }
 
 body {
-  background: var(--paper);
+  background: var(--canvas);
   color: var(--ink);
   font-family: var(--font-sans);
+  font-size: 1rem;
   line-height: 1.7;
+  font-synthesis: none;
   /* Korean wraps between words, not mid-word. */
   word-break: keep-all;
   overflow-wrap: break-word;
+  text-wrap: pretty;
 }
 
-.font-myeongjo {
+h1,
+h2,
+h3 {
+  text-wrap: balance;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+}
+
+/*
+  Type ladder (five steps): 13 label · 16 body · 20 lead · 28 section ·
+  display (clamp up to 96). Display is medium weight; size does the work.
+*/
+.t-display {
+  font-size: clamp(3rem, 10vw, 6rem);
+  line-height: 1.04;
+  font-weight: 600;
+  letter-spacing: -0.04em;
+}
+.t-title {
+  font-size: clamp(2.25rem, 6vw, 3.5rem);
+  line-height: 1.12;
+  font-weight: 600;
+  letter-spacing: -0.03em;
+}
+.t-section {
+  font-size: clamp(1.5rem, 3vw, 1.75rem);
+  line-height: 1.3;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+}
+.t-lead {
+  font-size: 1.125rem;
+  line-height: 1.7;
+}
+@media (min-width: 640px) {
+  .t-lead {
+    font-size: 1.25rem;
+  }
+}
+.t-label {
+  font-size: 0.8125rem;
+  line-height: 1.4;
+  font-weight: 500;
+  letter-spacing: 0.02em;
+}
+
+/* Scripture: the only place the myeongjo voice is heard. */
+.scripture {
   font-family: var(--font-serif);
+  font-weight: 400;
   letter-spacing: -0.01em;
 }
 
-/* Hymnal numerals: lining, fixed-width, in the stole colour. */
-.numeral {
-  font-family: var(--font-serif);
-  font-variant-numeric: lining-nums tabular-nums;
-  color: var(--wine);
-}
-
-/* Signature: the hymnal's double rule — a heavy line over a hairline. */
-.rule-double {
-  background-image: linear-gradient(var(--ink), var(--ink)),
-    linear-gradient(var(--ink), var(--ink));
-  background-size: 100% 2px, 100% 1px;
-  background-position: 0 0, 0 5px;
-  background-repeat: no-repeat;
-}
-
-/* Table-of-contents dot leader between a label and its value. */
-.leader {
-  flex: 1 1 auto;
-  min-width: 1.5rem;
-  align-self: flex-end;
-  margin: 0 0.6rem 0.45em;
-  border-bottom: 1.5px dotted color-mix(in srgb, var(--ink-2) 55%, transparent);
+.num {
+  font-variant-numeric: tabular-nums lining-nums;
 }
 
 ::selection {
-  background: var(--wine);
-  color: var(--paper);
+  background: var(--celadon);
+  color: var(--ink);
 }
 
 :focus-visible {
-  outline: 2px solid var(--wine);
+  outline: 2px solid var(--stole);
   outline-offset: 3px;
+  border-radius: 2px;
 }
 
-/* One entrance, on the masthead only. Nothing else animates in. */
-@keyframes enter {
+/* One orchestrated entrance, in the hero only. */
+@keyframes rise {
   from {
     opacity: 0;
-    transform: translateY(10px);
+    transform: translateY(14px);
   }
   to {
     opacity: 1;
     transform: none;
   }
 }
-.enter {
-  animation: enter 0.8s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+.rise {
+  animation: rise 1s cubic-bezier(0.2, 0.7, 0.2, 1) both;
   animation-delay: var(--d, 0ms);
 }
 

@@ -10,10 +10,9 @@ export const metadata: Metadata = {
 
 function LeaderRow({ label, value }: { label: string; value: string }) {
   return (
-    <div className="flex items-baseline border-b border-rule py-4">
-      <dt className="shrink-0 text-[15px] text-ink-2">{label}</dt>
-      <span aria-hidden className="leader" />
-      <dd className="font-myeongjo text-right text-lg font-semibold text-ink">{value}</dd>
+    <div className="flex items-baseline justify-between gap-6 border-b border-line py-4">
+      <dt className="shrink-0 text-base text-ink-2">{label}</dt>
+      <dd className="text-right text-lg font-semibold text-ink">{value}</dd>
     </div>
   );
 }
@@ -32,7 +31,7 @@ export default function AboutPage() {
       <div className="mx-auto grid max-w-6xl gap-16 px-5 lg:grid-cols-2">
         <section aria-labelledby="leaders">
           <SectionHeading id="leaders" title="섬기는 사람들" />
-          <dl className="mt-4">
+          <dl className="mt-6 border-t border-ink">
             {leadership.map((l) => (
               <LeaderRow key={l.role} label={l.role} value={l.name} />
             ))}
@@ -41,7 +40,7 @@ export default function AboutPage() {
 
         <section aria-labelledby="rehearsal">
           <SectionHeading id="rehearsal" title="정기 연습" />
-          <dl className="mt-4">
+          <dl className="mt-6 border-t border-ink">
             <LeaderRow label="요일" value={site.rehearsal.day} />
             <LeaderRow label="시간" value={site.rehearsal.time} />
             <LeaderRow label="장소" value={site.rehearsal.place} />
@@ -49,17 +48,16 @@ export default function AboutPage() {
         </section>
       </div>
 
-      <section aria-labelledby="parts" className="mx-auto mt-20 max-w-6xl px-5">
+      <section aria-labelledby="parts" className="mx-auto mt-24 max-w-6xl px-5">
         <SectionHeading
           id="parts"
           title="파트 구성"
           description={hasCounts ? `전체 대원 ${totalMembers}명` : "네 파트가 함께 화음을 이룹니다."}
         />
-        <ol className="mt-8 grid grid-cols-2 gap-x-8 sm:grid-cols-4">
-          {parts.map((p, i) => (
-            <li key={p.name} className="border-t border-ink pb-2 pt-4">
-              <span className="numeral text-sm">{i + 1}</span>
-              <p className="font-myeongjo mt-1 text-2xl font-bold">{p.name}</p>
+        <ol className="mt-8 grid grid-cols-2 gap-3 sm:grid-cols-4">
+          {parts.map((p) => (
+            <li key={p.name} className="rounded-xl bg-celadon-soft px-6 py-7">
+              <p className="text-2xl font-semibold tracking-[-0.02em]">{p.name}</p>
               {hasCounts && <p className="mt-1 text-sm text-ink-2">{p.count}명</p>}
               {p.leader && <p className="mt-1 text-sm text-ink-2">파트장 {p.leader}</p>}
             </li>

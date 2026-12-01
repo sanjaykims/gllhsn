@@ -29,55 +29,59 @@ export default function AudioPlaylist({ tracks }: { tracks: AudioTrack[] }) {
   return (
     <div className="grid gap-12 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.1fr)] lg:gap-16">
       <div ref={playerRef} className="scroll-mt-24 lg:sticky lg:top-24 lg:self-start">
-        <p className="text-sm text-ink-2">지금 듣는 곡</p>
-        <div className="mt-2 flex items-baseline gap-4">
-          <span className="numeral text-4xl font-bold">{number(activeIndex)}</span>
-          <div>
-            <p className="font-myeongjo text-2xl font-bold leading-snug text-ink">
-              {active.title}
-            </p>
-            <p className="text-sm text-ink-2">{active.dateLabel}</p>
+        <div className="rounded-2xl bg-celadon-soft p-6 sm:p-8">
+          <p className="t-label text-celadon-deep">지금 듣는 곡</p>
+          <p className="mt-3 text-[1.75rem] font-semibold leading-snug tracking-[-0.02em] text-ink">
+            {active.title}
+          </p>
+          <p className="num mt-1 text-[15px] text-ink-2">
+            {number(activeIndex)}번째 찬양 · {active.dateLabel}
+          </p>
+          <div className="mt-6 overflow-hidden rounded-xl bg-canvas">
+            <SoundCloudPlayer
+              url={active.soundcloudUrl}
+              title={active.title}
+              autoPlay={userPicked}
+            />
           </div>
-        </div>
-        <div className="mt-5">
-          <SoundCloudPlayer
-            url={active.soundcloudUrl}
-            title={active.title}
-            autoPlay={userPicked}
-          />
         </div>
       </div>
 
       <div>
-        <div className="rule-double flex items-baseline justify-between pt-5">
-          <h2 className="font-myeongjo text-xl font-bold">찬양 목록</h2>
-          <p className="text-sm text-ink-2">{tracks.length}곡</p>
+        <div className="flex items-baseline justify-between">
+          <h2 className="t-section">찬양 목록</h2>
+          <p className="num text-[15px] text-ink-2">{tracks.length}곡</p>
         </div>
-        <ol className="mt-3">
+        <ol className="mt-6 border-t border-ink">
           {tracks.map((track, i) => {
             const isActive = track.id === active.id;
             return (
-              <li key={track.id} className="border-b border-rule">
+              <li key={track.id} className="border-b border-line">
                 <button
                   type="button"
                   onClick={() => pick(track.id)}
                   aria-pressed={isActive}
-                  className="group flex w-full items-baseline py-3.5 text-left"
+                  className={`group flex w-full items-center gap-4 px-2 py-4 text-left transition-colors ${
+                    isActive ? "bg-celadon-soft/70" : "hover:bg-celadon-soft/40"
+                  }`}
                 >
-                  <span className="numeral w-10 shrink-0 text-lg">{number(i)}</span>
                   <span
-                    className={`font-myeongjo text-[17px] transition-colors ${
-                      isActive
-                        ? "font-bold text-wine"
-                        : "text-ink group-hover:text-wine"
+                    className={`num w-8 shrink-0 text-right text-[15px] ${
+                      isActive ? "font-semibold text-stole" : "text-ink-2"
+                    }`}
+                  >
+                    {number(i)}
+                  </span>
+                  <span
+                    className={`min-w-0 flex-1 text-lg ${
+                      isActive ? "font-semibold text-stole" : "text-ink"
                     }`}
                   >
                     {track.title}
                   </span>
-                  <span aria-hidden className="leader" />
-                  <span className="shrink-0 text-sm tabular-nums text-ink-2">
+                  <span className="num shrink-0 text-sm text-ink-2">
                     {isActive && userPicked ? (
-                      <span className="text-wine">선택됨</span>
+                      <span className="font-medium text-stole">재생 중</span>
                     ) : (
                       track.dateLabel
                     )}
