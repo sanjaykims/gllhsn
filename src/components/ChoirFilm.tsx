@@ -1,6 +1,7 @@
 "use client";
 
 import { useRef, useState, useSyncExternalStore } from "react";
+import GoldenLight from "@/components/GoldenLight";
 
 const REDUCE = "(prefers-reduced-motion: reduce)";
 
@@ -19,10 +20,12 @@ function motionAllowed() {
 /**
  * Silent loop of the choir singing. Renders the still first; the video is
  * only attached when the visitor hasn't asked for reduced motion or data
- * saving. A visible pause control satisfies WCAG 2.2.2 for looping media.
+ * saving. A visible pause control satisfies WCAG 2.2.2 for looping media;
+ * it stops the golden light layer too.
  */
 export default function ChoirFilm({ alt }: { alt: string }) {
   const videoRef = useRef<HTMLVideoElement>(null);
+  const frameRef = useRef<HTMLDivElement>(null);
   const enabled = useSyncExternalStore(subscribe, motionAllowed, () => false);
   const [playing, setPlaying] = useState(true);
 
@@ -38,20 +41,21 @@ export default function ChoirFilm({ alt }: { alt: string }) {
     }
   }
 
-  // Shown at the clip's own 20:9 shape, never cropped, with nothing laid
-  // over the singers, so every member of the choir stays in view.
+  // Shown at the clip's own 16:9 shape, never cropped, so every member of
+  // the choir stays in view. Only light (no text) is laid over the singers.
   return (
     <div
+      ref={frameRef}
       // On wide screens, shrink to fit under the title so the whole choir is
       // visible on the first screen (lg: title band ≈ 19.5rem incl. header).
-      className="relative mx-auto aspect-[20/9] w-full max-w-[1600px] overflow-hidden bg-night lg:w-[min(100%,calc((100svh-19.5rem)*20/9))]"
+      className="relative mx-auto aspect-video w-full max-w-[1600px] overflow-hidden bg-night lg:w-[min(100%,calc((100svh-19.5rem)*16/9))]"
     >
       {/* eslint-disable-next-line @next/next/no-img-element */}
       <img
         src="/media/choir-poster.jpg"
         alt={alt}
         width={1280}
-        height={576}
+        height={720}
         fetchPriority="high"
         className="absolute inset-0 h-full w-full object-cover"
       />
@@ -72,6 +76,12 @@ export default function ChoirFilm({ alt }: { alt: string }) {
           <source src="/media/choir-loop.mp4" type="video/mp4" />
         </video>
       )}
+      {/* Warm light falling on the choir from above. */}
+      <div
+        aria-hidden
+        className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_75%_65%_at_50%_-10%,rgb(255_196_92/0.42),transparent_72%)] mix-blend-soft-light"
+      />
+      {enabled && <GoldenLight active={playing} surface={frameRef} />}
       {enabled && (
         <button
           type="button"

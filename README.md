@@ -116,12 +116,18 @@ of their stoles, and clean sanctuary white.
 - **Type ladder:** 13 label (`.t-label`) · 16 body · 20 lead (`.t-lead`) ·
   28 section (`.t-section`) · page title (`.t-title`) · home title
   (`.t-display`). Use these steps rather than adding new sizes.
-- **Signature:** the dark band at the top of the home page — the choir's name
-  set large, with the choir film below it at its own 20:9 shape, uncropped
-  and with nothing laid over the singers, so every member is visible.
+- **Signature:** the dark band at the top of the home page: the choir's name
+  set large, with the choir film below it at its own 16:9 shape, uncropped,
+  so every member is visible. The film is cut from the 2026-11-29 service
+  with the burned-in lyrics removed by AI inpainting (LaMa); no text is laid
+  over the singers.
 - **Motion:** one entrance animation in the home header band. The film is a
-  silent loop (`public/media/choir-loop.*`) with a pause button; visitors who
-  ask for reduced motion or data saving get the still photo instead.
+  silent loop (`public/media/choir-loop.*`) with golden light over it
+  (`GoldenLight`): a warm haze from above, golden motes rising and
+  twinkling, a halo that follows the mouse, and a burst of light where the
+  visitor taps or clicks. The pause button stops the film and the light;
+  visitors who ask for reduced motion or data saving get the still photo
+  and no animation.
 - **Mobile:** below 640px a bottom tab bar (`TabBar`) replaces the header
   menu, and the layout keeps clear of the iPhone home indicator and notch.
 - **Link previews:** `src/app/opengraph-image.jpg` (a photo of the choir).

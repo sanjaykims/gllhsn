@@ -12,7 +12,7 @@
 
 ### contains
 - scores/page.tsx `EXTRACTED`
-- [loadRows()](loadRows.md) `EXTRACTED`
+- loadRows() `EXTRACTED`
 - handleAdd() `EXTRACTED`
 - handleDelete() `EXTRACTED`
 

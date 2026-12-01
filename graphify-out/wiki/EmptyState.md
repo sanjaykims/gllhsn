@@ -2,7 +2,7 @@
 
 > God node · 6 connections · `src/components/EmptyState.tsx`
 
-**Community:** [Weekly hymns page (audio)](Weekly_hymns_page_audio.md)
+**Community:** [Notices](Notices.md)
 
 ## Connections by Relation
 

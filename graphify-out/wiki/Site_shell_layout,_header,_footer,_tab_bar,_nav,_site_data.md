@@ -23,12 +23,9 @@
 
 ## Relationships
 
+- [Notices](Notices.md) (6 shared connections)
 - [About & join pages](About_&_join_pages.md) (4 shared connections)
-- [Weekly hymns page (audio)](Weekly_hymns_page_audio.md) (2 shared connections)
-- [Gallery](Gallery.md) (2 shared connections)
-- [Notices](Notices.md) (2 shared connections)
-- [Home page & weekly hymns](Home_page_&_weekly_hymns.md) (2 shared connections)
-- [Videos](Videos.md) (2 shared connections)
+- [Home page & weekly hymns](Home_page_&_weekly_hymns.md) (4 shared connections)
 
 ## Source Files
 
