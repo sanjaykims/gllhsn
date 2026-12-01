@@ -59,6 +59,9 @@ body {
   word-break: keep-all;
   overflow-wrap: break-word;
   text-wrap: pretty;
+  /* No 300ms double-tap delay or grey flash on taps. */
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
 }
 
 h1,

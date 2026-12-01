@@ -52,6 +52,7 @@ export default function ChoirFilm({ alt }: { alt: string }) {
         alt={alt}
         width={1280}
         height={576}
+        fetchPriority="high"
         className="absolute inset-0 h-full w-full object-cover"
       />
       {enabled && (
@@ -76,7 +77,7 @@ export default function ChoirFilm({ alt }: { alt: string }) {
           type="button"
           onClick={toggle}
           aria-label={playing ? "배경 영상 멈춤" : "배경 영상 재생"}
-          className="absolute right-3 top-3 flex h-9 w-9 items-center justify-center rounded-full bg-night/50 text-canvas backdrop-blur-sm transition-colors hover:bg-night/80 sm:right-5 sm:top-5 sm:h-10 sm:w-10"
+          className="absolute right-3 top-3 flex h-10 w-10 items-center justify-center rounded-full bg-night/50 text-canvas backdrop-blur-sm transition-colors hover:bg-night/80 sm:right-5 sm:top-5"
         >
           <svg viewBox="0 0 16 16" width={14} height={14} aria-hidden fill="currentColor">
             {playing ? (

@@ -30,6 +30,9 @@ export const metadata: Metadata = {
 
 export const viewport: Viewport = {
   themeColor: "#f7f9f8",
+  // Lets env(safe-area-inset-*) report the iPhone home indicator, which the
+  // mobile tab bar pads for.
+  viewportFit: "cover",
 };
 
 export default function RootLayout({
@@ -47,7 +50,7 @@ export default function RootLayout({
           본문으로 건너뛰기
         </a>
         <Header />
-        <main id="main" className="flex-1 pb-28">
+        <main id="main" className="flex-1 pb-16 sm:pb-28">
           {children}
         </main>
         <Footer />

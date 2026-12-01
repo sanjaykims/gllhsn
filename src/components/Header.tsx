@@ -16,7 +16,7 @@ export default function Header() {
         <Link
           href="/"
           onClick={() => setOpen(false)}
-          className="group flex items-baseline gap-2.5"
+          className="group -my-2 flex items-baseline gap-2.5 py-2"
         >
           <span className="text-lg font-semibold tracking-[-0.02em] text-ink transition-colors group-hover:text-stole">
             {site.choirName}
