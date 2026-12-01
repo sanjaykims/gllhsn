@@ -1,0 +1,202 @@
+{
+  "communities": {
+    "0": [
+      "src_app_about_page",
+      "src_app_about_page_aboutpage",
+      "src_app_about_page_leaderrow",
+      "src_app_about_page_metadata",
+      "src_app_join_page",
+      "src_app_join_page_joinpage",
+      "src_app_join_page_metadata",
+      "src_app_join_page_steps",
+      "src_components_pageheader",
+      "src_components_pageheader_pageheader",
+      "src_components_sectionheading",
+      "src_components_sectionheading_sectionheading",
+      "src_data_members",
+      "src_data_members_leader",
+      "src_data_members_leadership",
+      "src_data_members_part",
+      "src_data_members_parts"
+    ],
+    "1": [
+      "src_app_layout",
+      "src_app_layout_metadata",
+      "src_app_layout_rootlayout",
+      "src_app_layout_viewport",
+      "src_components_footer",
+      "src_components_footer_footer",
+      "src_components_header",
+      "src_components_header_header",
+      "src_components_tabbar",
+      "src_components_tabbar_primarytabs",
+      "src_components_tabbar_tabbar",
+      "src_data_nav",
+      "src_data_nav_navitem",
+      "src_data_nav_navitems",
+      "src_data_site",
+      "src_data_site_site"
+    ],
+    "2": [
+      "src_app_audio_page",
+      "src_app_audio_page_audiopage",
+      "src_app_audio_page_metadata",
+      "src_app_page",
+      "src_app_page_delay",
+      "src_app_page_home",
+      "src_components_audioplaylist",
+      "src_components_audioplaylist_audioplaylist",
+      "src_components_audioplaylist_audioplaylist_pick",
+      "src_components_soundcloudplayer",
+      "src_components_soundcloudplayer_soundcloudembedsrc",
+      "src_components_soundcloudplayer_soundcloudplayer",
+      "src_data_audio",
+      "src_data_audio_audiotrack",
+      "src_data_audio_audiotracks"
+    ],
+    "3": [
+      "src_app_gallery_page",
+      "src_app_gallery_page_gallerypage",
+      "src_app_gallery_page_metadata",
+      "src_app_videos_page",
+      "src_app_videos_page_metadata",
+      "src_app_videos_page_videospage",
+      "src_components_emptystate",
+      "src_components_emptystate_emptystate",
+      "src_data_gallery",
+      "src_data_gallery_gallery",
+      "src_data_gallery_galleryitem",
+      "src_data_videos",
+      "src_data_videos_videoitem",
+      "src_data_videos_videos"
+    ],
+    "4": [
+      "src_app_scores_page",
+      "src_app_scores_page_fetchrows",
+      "src_app_scores_page_scorerow",
+      "src_app_scores_page_scorespage",
+      "src_app_scores_page_scorespage_handleadd",
+      "src_app_scores_page_scorespage_handledelete",
+      "src_app_scores_page_scorespage_loadrows",
+      "src_app_scores_page_youtubeembedurl",
+      "src_lib_supabase",
+      "src_lib_supabase_scores_bucket",
+      "src_lib_supabase_supabase",
+      "src_lib_supabase_supabaseconfigured"
+    ],
+    "5": [
+      "src_app_notices_page",
+      "src_app_notices_page_metadata",
+      "src_app_notices_page_noticespage",
+      "src_data_notices",
+      "src_data_notices_notice",
+      "src_data_notices_notices"
+    ],
+    "6": [
+      "src_components_choirfilm",
+      "src_components_choirfilm_choirfilm",
+      "src_components_choirfilm_choirfilm_toggle",
+      "src_components_choirfilm_motionallowed",
+      "src_components_choirfilm_subscribe"
+    ],
+    "7": [
+      "next_config",
+      "next_config_nextconfig"
+    ],
+    "8": [
+      "src_app_error",
+      "src_app_error_error"
+    ],
+    "9": [
+      "src_app_global_error",
+      "src_app_global_error_globalerror"
+    ],
+    "10": [
+      "src_app_not_found",
+      "src_app_not_found_notfound"
+    ]
+  },
+  "cohesion": {
+    "0": 0.18382352941176472,
+    "1": 0.21666666666666667,
+    "2": 0.22857142857142856,
+    "3": 0.18681318681318682,
+    "4": 0.2878787878787879,
+    "5": 0.4,
+    "6": 0.6,
+    "7": 1.0,
+    "8": 1.0,
+    "9": 1.0,
+    "10": 1.0
+  },
+  "gods": [
+    {
+      "id": "src_data_site_site",
+      "label": "site",
+      "degree": 11
+    },
+    {
+      "id": "src_components_pageheader_pageheader",
+      "label": "PageHeader()",
+      "degree": 8
+    },
+    {
+      "id": "src_components_emptystate_emptystate",
+      "label": "EmptyState()",
+      "degree": 6
+    },
+    {
+      "id": "src_app_scores_page_scorespage",
+      "label": "ScoresPage()",
+      "degree": 6
+    },
+    {
+      "id": "src_components_sectionheading_sectionheading",
+      "label": "SectionHeading()",
+      "degree": 5
+    },
+    {
+      "id": "src_components_choirfilm_choirfilm",
+      "label": "ChoirFilm()",
+      "degree": 5
+    },
+    {
+      "id": "src_components_soundcloudplayer_soundcloudplayer",
+      "label": "SoundCloudPlayer()",
+      "degree": 4
+    },
+    {
+      "id": "src_app_scores_page_scorespage_loadrows",
+      "label": "loadRows()",
+      "degree": 4
+    },
+    {
+      "id": "src_components_audioplaylist_audioplaylist",
+      "label": "AudioPlaylist()",
+      "degree": 3
+    },
+    {
+      "id": "src_app_scores_page_fetchrows",
+      "label": "fetchRows()",
+      "degree": 3
+    }
+  ],
+  "surprises": [],
+  "questions": [
+    {
+      "type": "bridge_node",
+      "question": "Why does `site` connect `Site shell (layout, header, footer, tab bar, nav, site data)` to `About & join pages`, `Home page & weekly hymns`, `Videos & gallery`, `Notices`?",
+      "why": "High betweenness centrality (0.176) - this node is a cross-community bridge."
+    },
+    {
+      "type": "bridge_node",
+      "question": "Why does `PageHeader()` connect `About & join pages` to `Home page & weekly hymns`, `Videos & gallery`, `Scores library (Supabase)`, `Notices`?",
+      "why": "High betweenness centrality (0.066) - this node is a cross-community bridge."
+    },
+    {
+      "type": "isolated_nodes",
+      "question": "What connects `Leader`, `Part`, `NavItem` to the rest of the system?",
+      "why": "18 weakly-connected nodes found - possible documentation gaps or missing edges."
+    }
+  ]
+}

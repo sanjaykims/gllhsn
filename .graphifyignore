@@ -1,0 +1,13 @@
+# Agent skills vendored for Claude sessions, not part of the site
+.claude/
+# Self-hosted font files and their generated @font-face CSS
+src/app/fonts/
+# Binary media and lockfiles
+public/
+package-lock.json
+next-env.d.ts
+# Tooling config: dominates the hubs without telling you about the site
+package.json
+tsconfig.json
+eslint.config.mjs
+postcss.config.mjs
