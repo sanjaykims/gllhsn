@@ -9,8 +9,6 @@
       "src_app_join_page_joinpage",
       "src_app_join_page_metadata",
       "src_app_join_page_steps",
-      "src_components_pageheader",
-      "src_components_pageheader_pageheader",
       "src_components_sectionheading",
       "src_components_sectionheading_sectionheading",
       "src_data_members",
@@ -41,11 +39,15 @@
       "src_app_audio_page",
       "src_app_audio_page_audiopage",
       "src_app_audio_page_metadata",
+      "src_app_page",
+      "src_app_page_delay",
+      "src_app_page_home",
       "src_components_audioplaylist",
       "src_components_audioplaylist_audioplaylist",
       "src_components_audioplaylist_audioplaylist_pick",
-      "src_components_emptystate",
-      "src_components_emptystate_emptystate",
+      "src_components_soundcloudplayer",
+      "src_components_soundcloudplayer_soundcloudembedsrc",
+      "src_components_soundcloudplayer_soundcloudplayer",
       "src_data_audio",
       "src_data_audio_audiotrack",
       "src_data_audio_audiotracks"
@@ -54,9 +56,25 @@
       "src_app_gallery_page",
       "src_app_gallery_page_gallerypage",
       "src_app_gallery_page_metadata",
+      "src_app_notices_page",
+      "src_app_notices_page_metadata",
+      "src_app_notices_page_noticespage",
+      "src_app_videos_page",
+      "src_app_videos_page_metadata",
+      "src_app_videos_page_videospage",
+      "src_components_emptystate",
+      "src_components_emptystate_emptystate",
+      "src_components_pageheader",
+      "src_components_pageheader_pageheader",
       "src_data_gallery",
       "src_data_gallery_gallery",
-      "src_data_gallery_galleryitem"
+      "src_data_gallery_galleryitem",
+      "src_data_notices",
+      "src_data_notices_notice",
+      "src_data_notices_notices",
+      "src_data_videos",
+      "src_data_videos_videoitem",
+      "src_data_videos_videos"
     ],
     "4": [
       "src_app_scores_page",
@@ -73,25 +91,32 @@
       "src_lib_supabase_supabaseconfigured"
     ],
     "5": [
-      "src_app_notices_page",
-      "src_app_notices_page_metadata",
-      "src_app_notices_page_noticespage",
-      "src_data_notices",
-      "src_data_notices_notice",
-      "src_data_notices_notices"
-    ],
-    "6": [
-      "src_app_page",
-      "src_app_page_delay",
-      "src_app_page_home",
       "src_components_choirfilm",
       "src_components_choirfilm_choirfilm",
       "src_components_choirfilm_choirfilm_toggle",
       "src_components_choirfilm_motionallowed",
-      "src_components_choirfilm_subscribe",
-      "src_components_soundcloudplayer",
-      "src_components_soundcloudplayer_soundcloudembedsrc",
-      "src_components_soundcloudplayer_soundcloudplayer"
+      "src_components_choirfilm_subscribe"
+    ],
+    "6": [
+      "src_components_goldenlight",
+      "src_components_goldenlight_glowsprite",
+      "src_components_goldenlight_goldenlight",
+      "src_components_goldenlight_goldenlight_facedim",
+      "src_components_goldenlight_goldenlight_frame",
+      "src_components_goldenlight_goldenlight_incense",
+      "src_components_goldenlight_goldenlight_local",
+      "src_components_goldenlight_goldenlight_oncancel",
+      "src_components_goldenlight_goldenlight_ondown",
+      "src_components_goldenlight_goldenlight_onleave",
+      "src_components_goldenlight_goldenlight_onmove",
+      "src_components_goldenlight_goldenlight_onup",
+      "src_components_goldenlight_goldenlight_resize",
+      "src_components_goldenlight_goldenlight_spark",
+      "src_components_goldenlight_goldenlight_start",
+      "src_components_goldenlight_goldenlight_stop",
+      "src_components_goldenlight_mote",
+      "src_components_goldenlight_raysprite",
+      "src_components_goldenlight_ripple"
     ],
     "7": [
       "next_config",
@@ -127,32 +152,28 @@
       "readme_hosanna_choir_호산나찬양대_galilee_church",
       "readme_project_layout",
       "readme_stack"
-    ],
-    "12": [
-      "src_app_videos_page",
-      "src_app_videos_page_metadata",
-      "src_app_videos_page_videospage",
-      "src_data_videos",
-      "src_data_videos_videoitem",
-      "src_data_videos_videos"
     ]
   },
   "cohesion": {
-    "0": 0.18382352941176472,
+    "0": 0.19047619047619047,
     "1": 0.21666666666666667,
-    "2": 0.2727272727272727,
-    "3": 0.4,
+    "2": 0.22857142857142856,
+    "3": 0.13852813852813853,
     "4": 0.2878787878787879,
-    "5": 0.4,
-    "6": 0.2909090909090909,
+    "5": 0.6,
+    "6": 0.15789473684210525,
     "7": 1.0,
     "8": 1.0,
     "9": 1.0,
     "10": 1.0,
-    "11": 0.11764705882352941,
-    "12": 0.4
+    "11": 0.11764705882352941
   },
   "gods": [
+    {
+      "id": "src_components_goldenlight_goldenlight",
+      "label": "GoldenLight()",
+      "degree": 17
+    },
     {
       "id": "src_data_site_site",
       "label": "site",
@@ -189,37 +210,47 @@
       "degree": 5
     },
     {
-      "id": "docs_weekly_audio_upload_adding_the_weekly_hymn_recording",
-      "label": "Adding the weekly hymn recording",
+      "id": "src_components_goldenlight_goldenlight_frame",
+      "label": "frame()",
       "degree": 5
     },
     {
-      "id": "src_app_scores_page_scorespage_loadrows",
-      "label": "loadRows()",
-      "degree": 4
-    },
-    {
-      "id": "src_components_soundcloudplayer_soundcloudplayer",
-      "label": "SoundCloudPlayer()",
-      "degree": 4
+      "id": "docs_weekly_audio_upload_adding_the_weekly_hymn_recording",
+      "label": "Adding the weekly hymn recording",
+      "degree": 5
     }
   ],
   "surprises": [],
   "questions": [
     {
       "type": "bridge_node",
-      "question": "Why does `site` connect `Site shell (layout, header, footer, tab bar, nav, site data)` to `About & join pages`, `Weekly hymns page (audio)`, `Gallery`, `Notices`, `Home page & weekly hymns`, `Videos`?",
-      "why": "High betweenness centrality (0.125) - this node is a cross-community bridge."
+      "question": "Why does `GoldenLight()` connect `Grace light effect (home film)` to `Choir film (home hero)`?",
+      "why": "High betweenness centrality (0.163) - this node is a cross-community bridge."
     },
     {
       "type": "bridge_node",
-      "question": "Why does `PageHeader()` connect `About & join pages` to `Weekly hymns page (audio)`, `Gallery`, `Scores library (Supabase)`, `Notices`, `Videos`?",
-      "why": "High betweenness centrality (0.047) - this node is a cross-community bridge."
+      "question": "Why does `site` connect `Site shell (layout, header, footer, tab bar, nav, site data)` to `About & join pages`, `Home page & weekly hymns`, `Notices`?",
+      "why": "High betweenness centrality (0.131) - this node is a cross-community bridge."
+    },
+    {
+      "type": "bridge_node",
+      "question": "Why does `SectionHeading()` connect `About & join pages` to `Home page & weekly hymns`, `Scores library (Supabase)`?",
+      "why": "High betweenness centrality (0.039) - this node is a cross-community bridge."
+    },
+    {
+      "type": "verify_inferred",
+      "question": "Are the 6 inferred relationships involving `GoldenLight()` (e.g. with `onCancel()` and `onDown()`) actually correct?",
+      "why": "`GoldenLight()` has 6 INFERRED edges - model-reasoned connections that need verification."
     },
     {
       "type": "isolated_nodes",
       "question": "What connects `Leader`, `Part`, `NavItem` to the rest of the system?",
-      "why": "30 weakly-connected nodes found - possible documentation gaps or missing edges."
+      "why": "32 weakly-connected nodes found - possible documentation gaps or missing edges."
+    },
+    {
+      "type": "low_cohesion",
+      "question": "Should `Notices` be split into smaller, more focused modules?",
+      "why": "Cohesion score 0.13852813852813853 - nodes in this community are weakly interconnected."
     },
     {
       "type": "low_cohesion",

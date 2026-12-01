@@ -116,12 +116,23 @@ of their stoles, and clean sanctuary white.
 - **Type ladder:** 13 label (`.t-label`) · 16 body · 20 lead (`.t-lead`) ·
   28 section (`.t-section`) · page title (`.t-title`) · home title
   (`.t-display`). Use these steps rather than adding new sizes.
-- **Signature:** the dark band at the top of the home page — the choir's name
-  set large, with the choir film below it at its own 20:9 shape, uncropped
-  and with nothing laid over the singers, so every member is visible.
+- **Signature:** the dark band at the top of the home page: the choir's name
+  set large, with the choir film below it at its own 16:9 shape, uncropped,
+  so every member is visible. The film is cut from the 2026-11-29 service
+  with the burned-in lyrics removed by AI inpainting (LaMa); no text is laid
+  over the singers. The film is graded bright and warm with a soft glow, so
+  the choir looks bathed in light, and a slow diagonal 3D camera move is
+  rendered from an AI depth map (MiDaS), keeping every singer in frame.
 - **Motion:** one entrance animation in the home header band. The film is a
-  silent loop (`public/media/choir-loop.*`) with a pause button; visitors who
-  ask for reduced motion or data saving get the still photo instead.
+  silent loop (`public/media/choir-loop.*`) with "grace overflowing from the
+  choir's praise" drawn over it (`GoldenLight`): light rays from above that
+  breathe slowly, gold rising from the choir like incense and overflowing
+  the frame into the dark band, a ripple of light where the visitor taps or
+  clicks, and a press-and-hold that gathers light and releases a large
+  wave. One big moment plays at a time and
+  the band where the faces are is kept dimmer. The pause button stops the
+  film and the light; reduced motion and data saving get the still photo
+  and no animation.
 - **Mobile:** below 640px a bottom tab bar (`TabBar`) replaces the header
   menu, and the layout keeps clear of the iPhone home indicator and notch.
 - **Link previews:** `src/app/opengraph-image.jpg` (a photo of the choir).
