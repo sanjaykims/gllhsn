@@ -25,12 +25,30 @@ site is Korean.
 > Agents find the rest of the workflow in `AGENTS.md`. Details are under
 > [Code graph and AI agents](#code-graph-and-ai-agents).
 
+## Status (2026-12-15)
+
+- **Live** at <https://gllhsn.vercel.app>, deployed from `main` on Vercel.
+- **Home page:** six full-screen slides — choir film, this week's hymn,
+  gathering info, notices, the 2026-12-13 fellowship photo
+  ("찬양 후, 함께 나누는 시간", also the first gallery photo), and the
+  invitation. (PR #14 redesign, PR #15 photo.)
+- **Weekly recordings:** self-hosted in Vercel Blob since 2026-12-15
+  (PR #16). All 19 tracks migrated from SoundCloud; SoundCloud is no
+  longer used. Upload new tracks at `/admin` (password required), then
+  add the entry to `src/data/audio.ts` — see
+  [`docs/weekly-audio-upload.md`](docs/weekly-audio-upload.md).
+  Free-tier headroom: ~83 MB of 1 GB storage used.
+- **Sheet music:** Supabase-backed library at `/scores`.
+- **Code graph:** `graphify-out/` is current as of the PR #16 refresh
+  (143 nodes · 250 edges · 11 communities). Check it before changing
+  code (see `AGENTS.md`), refresh with `npm run graph` after.
+
 ## Stack
 
 - [Next.js](https://nextjs.org) 16 (App Router) with React 19 and TypeScript
 - [Tailwind CSS](https://tailwindcss.com) 4 (tokens in `src/app/globals.css`)
 - [Supabase](https://supabase.com) for the sheet-music library (`/scores`)
-- SoundCloud embeds for weekly recordings, YouTube embeds for videos
+- [Vercel Blob](https://vercel.com/docs/vercel-blob) for weekly recordings (store `gllhsn-audio`, Seoul region; native HTML5 player), YouTube embeds for videos
 - Hosted on [Vercel](https://vercel.com); every push to `main` deploys
 
 This Next.js version differs from older ones. Before changing framework code,
@@ -62,6 +80,8 @@ them and shows a notice when they are missing.
 | --- | --- |
 | `NEXT_PUBLIC_SUPABASE_URL` | `/scores` (sheet-music library) |
 | `NEXT_PUBLIC_SUPABASE_ANON_KEY` | `/scores` (sheet-music library) |
+| `BLOB_READ_WRITE_TOKEN` | Weekly recordings (added automatically when the Blob store is connected) |
+| `ADMIN_PASSWORD` | `/admin` weekly upload page |
 
 Set both in Vercel for **Production and Preview** (Project Settings →
 Environment Variables). The Supabase project must have the `gllhsn_scores`
@@ -79,7 +99,7 @@ Most content lives in plain data files; no other code needs to change.
 | Notices | `src/data/notices.ts` |
 | Worship videos (YouTube) | `src/data/videos.ts` |
 | Photo gallery | `src/data/gallery.ts` (images in `public/gallery/`) |
-| Weekly hymn recordings (SoundCloud) | `src/data/audio.ts` — see [`docs/weekly-audio-upload.md`](docs/weekly-audio-upload.md) |
+| Weekly hymn recordings (Vercel Blob) | `src/data/audio.ts` — see [`docs/weekly-audio-upload.md`](docs/weekly-audio-upload.md) |
 | Sheet music and part-practice videos | On the site at `/scores` → “자료 올리기” (password required; stored in Supabase) |
 | Main menu | `src/data/nav.ts` |
 
@@ -89,7 +109,7 @@ Each data file starts with a comment showing the format.
 
 ```
 src/
-  app/            routes (home, about, videos, gallery, audio, scores, notices, join)
+  app/            routes (home, about, videos, gallery, audio, scores, notices, join, admin)
     globals.css   colour and type tokens
     fonts/        self-hosted Pretendard
   components/     Header, Footer, TabBar (mobile), ChoirFilm, AudioPlaylist, …
