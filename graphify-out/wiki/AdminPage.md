@@ -5,7 +5,7 @@
 ## Key Concepts
 
 - **AdminPage()** (2 connections) — `src/app/admin/page.tsx`
-- **admin/page.tsx** (1 connections) — `src/app/admin/page.tsx`
+- **app/admin/page.tsx** (1 connections) — `src/app/admin/page.tsx`
 - **upload()** (1 connections) — `src/app/admin/page.tsx`
 
 ## Relationships

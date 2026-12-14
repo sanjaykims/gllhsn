@@ -8,11 +8,12 @@ import { site } from "@/data/site";
 import { notices } from "@/data/notices";
 import { audioTracks } from "@/data/audio";
 import { parts } from "@/data/members";
+import { currentPracticeSong, PARTS } from "@/data/practice";
 
 const delay = (ms: number) => ({ "--d": `${ms}ms` }) as React.CSSProperties;
 
 /*
-  Six slides, one screen each, alternating like a concert programme: the
+  Seven slides, one screen each, alternating like a concert programme: the
   choir film on ink, this week's hymn on burgundy, the gathering on ink
   beside a photo, notices on paper (when there are any), a fellowship
   photo, and the invitation over a burgundy-washed photo of the choir.
@@ -20,6 +21,7 @@ const delay = (ms: number) => ({ "--d": `${ms}ms` }) as React.CSSProperties;
 export default function Home() {
   const recentNotices = notices.slice(0, 3);
   const latestTrack = audioTracks[0];
+  const practiceSong = currentPracticeSong();
 
   const schedule = [
     { label: "예배", value: site.service },
@@ -108,6 +110,45 @@ export default function Home() {
               title={latestTrack.title}
               artist={site.choirName}
             />
+          </div>
+        </Slide>
+      )}
+
+      {practiceSong && (
+        <Slide split aria-labelledby="practice">
+          <div>
+            <p id="practice" className="t-label text-stole">
+              찬양연습
+            </p>
+            <p className="t-display mt-2 max-w-4xl lg:text-[clamp(3rem,5vw,5rem)]">
+              {practiceSong.title}
+            </p>
+            <p className="num mt-3 text-lg text-ink-2">
+              {practiceSong.serviceDate.replace(/(\d+)-(\d+)-(\d+)/, (_, y, m, d) => `${y}년 ${Number(m)}월 ${Number(d)}일 주일`)}
+              {practiceSong.composer ? ` · ${practiceSong.composer}` : ""}
+            </p>
+          </div>
+          <div className="mt-8 lg:mt-0">
+            <p className="text-lg">
+              내 파트를 선택하면 그 파트의 연습 영상이 나옵니다.
+            </p>
+            <div className="mt-4 grid grid-cols-2 gap-3">
+              {PARTS.map((part) => (
+                <Link
+                  key={part.key}
+                  href={`/practice?part=${part.key}`}
+                  className="flex min-h-16 items-center justify-center rounded-md border-2 border-ink-2/40 px-4 py-3 text-[22px] font-bold transition-colors hover:border-stole hover:text-stole"
+                >
+                  {part.label}
+                </Link>
+              ))}
+            </div>
+            <Link
+              href="/practice"
+              className="mt-5 inline-flex min-h-12 items-center rounded-full bg-stole px-6 text-base font-semibold text-canvas"
+            >
+              찬양연습으로 가기
+            </Link>
           </div>
         </Slide>
       )}

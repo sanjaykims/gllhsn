@@ -1,8 +1,8 @@
 # PageHeader()
 
-> God node · 8 connections · `src/components/PageHeader.tsx`
+> God node · 10 connections · `src/components/PageHeader.tsx`
 
-**Community:** [Scores library (Supabase)](Scores_library_Supabase.md)
+**Community:** [About & join pages](About_&_join_pages.md)
 
 ## Connections by Relation
 
@@ -10,13 +10,15 @@
 - PageHeader.tsx `EXTRACTED`
 
 ### imports
-- [scores/page.tsx](scores-page.tsx.md) `EXTRACTED`
+- scores/page.tsx `EXTRACTED`
 - gallery/page.tsx `EXTRACTED`
 - notices/page.tsx `EXTRACTED`
+- [practice/page.tsx](practice-page.tsx.md) `EXTRACTED`
 - about/page.tsx `EXTRACTED`
 - audio/page.tsx `EXTRACTED`
 - join/page.tsx `EXTRACTED`
 - videos/page.tsx `EXTRACTED`
+- practice/admin/page.tsx `EXTRACTED`
 
 ---
 

@@ -1,10 +1,10 @@
 # Docs: weekly upload guide
 
-> 18 nodes · cohesion 0.11
+> 19 nodes · cohesion 0.11
 
 ## Key Concepts
 
-- **Hosanna Choir (호산나찬양대) — Galilee Church** (9 connections) — `README.md`
+- **Hosanna Choir (호산나찬양대) — Galilee Church** (10 connections) — `README.md`
 - **Adding the weekly hymn recording** (6 connections) — `docs/weekly-audio-upload.md`
 - **weekly-audio-upload.md** (2 connections) — `docs/weekly-audio-upload.md`
 - **3. If the new track does not appear** (2 connections) — `docs/weekly-audio-upload.md`
@@ -22,6 +22,7 @@
 - **Getting started** (1 connections) — `README.md`
 - **Project layout** (1 connections) — `README.md`
 - **Stack** (1 connections) — `README.md`
+- **Status (2026-12-15)** (1 connections) — `README.md`
 
 ## Relationships
 
@@ -34,7 +35,7 @@
 
 ## Audit Trail
 
-- EXTRACTED: 17 (100%)
+- EXTRACTED: 18 (100%)
 - INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 
