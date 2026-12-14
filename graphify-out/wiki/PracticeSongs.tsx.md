@@ -1,11 +1,11 @@
 # PracticeSongs.tsx
 
-> 25 nodes · cohesion 0.15
+> 25 nodes · cohesion 0.14
 
 ## Key Concepts
 
 - **PracticeSongs.tsx** (17 connections) — `src/components/PracticeSongs.tsx`
-- **practice/admin/page.tsx** (13 connections) — `src/app/practice/admin/page.tsx`
+- **practice/admin/page.tsx** (12 connections) — `src/app/practice/admin/page.tsx`
 - **PartPractice.tsx** (10 connections) — `src/components/PartPractice.tsx`
 - **practice.ts** (10 connections) — `src/data/practice.ts`
 - **practiceMessage.ts** (7 connections) — `src/lib/practiceMessage.ts`
@@ -14,10 +14,9 @@
 - **PartPractice()** (4 connections) — `src/components/PartPractice.tsx`
 - **PracticeSongs()** (4 connections) — `src/components/PracticeSongs.tsx`
 - **PracticeSong** (4 connections) — `src/data/practice.ts`
-- **PracticeAdminPage()** (3 connections) — `src/app/practice/admin/page.tsx`
 - **PartKey** (3 connections) — `src/data/practice.ts`
 - **parsePracticeMessage()** (3 connections) — `src/lib/practiceMessage.ts`
-- **practiceEntryCode()** (3 connections) — `src/lib/practiceMessage.ts`
+- **PracticeAdminPage()** (2 connections) — `src/app/practice/admin/page.tsx`
 - **loadYouTubeApi()** (2 connections) — `src/components/PartPractice.tsx`
 - **pickCurrent()** (2 connections) — `src/components/PracticeSongs.tsx`
 - **toSong()** (2 connections) — `src/components/PracticeSongs.tsx`
@@ -29,6 +28,7 @@
 - **Window** (1 connections) — `src/components/PartPractice.tsx`
 - **YTPlayer** (1 connections) — `src/components/PartPractice.tsx`
 - **Row** (1 connections) — `src/components/PracticeSongs.tsx`
+- **practiceEntryCode()** (1 connections) — `src/lib/practiceMessage.ts`
 
 ## Relationships
 
@@ -48,7 +48,7 @@
 
 ## Audit Trail
 
-- EXTRACTED: 62 (98%)
+- EXTRACTED: 60 (98%)
 - INFERRED: 1 (2%)
 - AMBIGUOUS: 0 (0%)
 

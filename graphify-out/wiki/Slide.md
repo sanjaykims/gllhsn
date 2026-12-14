@@ -15,9 +15,9 @@
 - [PracticeSongs.tsx](PracticeSongs.tsx.md) `EXTRACTED`
 - gallery/page.tsx `EXTRACTED`
 - notices/page.tsx `EXTRACTED`
-- practice/admin/page.tsx `EXTRACTED`
 - about/page.tsx `EXTRACTED`
 - join/page.tsx `EXTRACTED`
+- practice/admin/page.tsx `EXTRACTED`
 - videos/page.tsx `EXTRACTED`
 - PageHeader.tsx `EXTRACTED`
 - AudioPlaylist.tsx `EXTRACTED`

@@ -5,10 +5,7 @@ import PageHeader from "@/components/PageHeader";
 import Slide from "@/components/Slide";
 import { PARTS } from "@/data/practice";
 import { supabase, supabaseConfigured } from "@/lib/supabase";
-import {
-  parsePracticeMessage,
-  practiceEntryCode,
-} from "@/lib/practiceMessage";
+import { parsePracticeMessage } from "@/lib/practiceMessage";
 
 /**
  * Paste the conductor's KakaoTalk message; get a ready-to-commit entry for
@@ -17,14 +14,12 @@ import {
  */
 export default function PracticeAdminPage() {
   const [text, setText] = useState("");
-  const [copied, setCopied] = useState(false);
   const [password, setPassword] = useState("");
   const [saveState, setSaveState] = useState<"idle" | "saving" | "saved" | "error">("idle");
   const song = useMemo(
     () => (text.trim() ? parsePracticeMessage(text) : null),
     [text],
   );
-  const code = song ? practiceEntryCode(song) : "";
 
   return (
     <>
@@ -77,18 +72,9 @@ export default function PracticeAdminPage() {
                 </li>
               ))}
             </ul>
-            <h2 className="t-section mt-8">등록 코드</h2>
-            <p className="mt-2 text-base text-ink-2">
-              아래 내용을 복사해 산뮤제이에게 보내거나,{" "}
-              <code>src/data/practice.ts</code> 목록 맨 위에 넣고 배포하면
-              됩니다.
-            </p>
-            <pre className="mt-3 overflow-x-auto rounded-md bg-mist p-4 text-sm">
-              {code}
-            </pre>
             {supabaseConfigured && (
               <div className="mt-8">
-                <h2 className="t-section">바로 등록하기</h2>
+                <h2 className="t-section">등록하기</h2>
                 <label className="mt-3 block text-base font-medium" htmlFor="pw">
                   관리자 비밀번호
                 </label>
@@ -129,22 +115,11 @@ export default function PracticeAdminPage() {
                 </button>
                 {saveState === "error" && (
                   <p className="mt-3 text-base">
-                    등록하지 못했어요. 비밀번호를 확인하거나, 아래 코드를
-                    복사해 보내 주세요.
+                    등록하지 못했어요. 비밀번호를 다시 확인해 주세요.
                   </p>
                 )}
               </div>
             )}
-            <button
-              type="button"
-              onClick={async () => {
-                await navigator.clipboard.writeText(code);
-                setCopied(true);
-              }}
-              className="mt-4 min-h-12 rounded-md bg-stole px-5 py-2 text-base font-bold text-canvas"
-            >
-              {copied ? "복사했어요 ✓" : "코드 복사하기"}
-            </button>
           </div>
         )}
       </Slide>
