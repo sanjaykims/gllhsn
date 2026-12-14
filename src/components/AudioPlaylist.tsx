@@ -2,7 +2,7 @@
 
 import { useRef, useState } from "react";
 import type { AudioTrack } from "@/data/audio";
-import SoundCloudPlayer from "@/components/SoundCloudPlayer";
+import AudioPlayer from "@/components/AudioPlayer";
 import Slide from "@/components/Slide";
 import { chunk } from "@/lib/chunk";
 
@@ -39,11 +39,11 @@ export default function AudioPlaylist({ tracks }: { tracks: AudioTrack[] }) {
           </p>
         </div>
         <div className="mt-8 max-w-2xl overflow-hidden rounded-[4px] bg-canvas lg:mt-0">
-          <SoundCloudPlayer
-            url={active.soundcloudUrl}
+          <AudioPlayer
+            src={active.src}
             title={active.title}
+            artist="호산나찬양대"
             autoPlay={userPicked}
-            height={166}
           />
         </div>
       </Slide>

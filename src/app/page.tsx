@@ -1,7 +1,7 @@
 import Link from "next/link";
 import SectionHeading from "@/components/SectionHeading";
 import ChoirFilm from "@/components/ChoirFilm";
-import SoundCloudPlayer from "@/components/SoundCloudPlayer";
+import AudioPlayer from "@/components/AudioPlayer";
 import NextGathering from "@/components/NextGathering";
 import Slide from "@/components/Slide";
 import { site } from "@/data/site";
@@ -103,10 +103,10 @@ export default function Home() {
             </Link>
           </div>
           <div className="mt-8 overflow-hidden rounded-[4px] bg-canvas lg:mt-0">
-            <SoundCloudPlayer
-              url={latestTrack.soundcloudUrl}
+            <AudioPlayer
+              src={latestTrack.src}
               title={latestTrack.title}
-              height={166}
+              artist={site.choirName}
             />
           </div>
         </Slide>

@@ -1,39 +1,33 @@
 # Adding the weekly hymn recording
 
-How to add each Sunday's recording to the site (`/audio`). Follow these steps
-in order, whether you are a person or a Claude session picking up the task.
+How to add each Sunday's recording to the site (`/audio`). Recordings are
+self-hosted in Vercel Blob (store `gllhsn-audio`) and played with a native
+HTML5 player. SoundCloud is no longer used.
 
-## 1. Add the track
+## 1. Upload the MP3
+
+1. Export the recording as MP3 (192 kbps is plenty), named by date:
+   `YYYY-MM-DD.mp3` (add `-2` for a second track the same day).
+2. Open <https://gllhsn.vercel.app/admin>, enter the admin password, choose
+   the file, and upload. Note the returned Blob URL.
+
+## 2. Add the track entry
 
 Add a new entry at the **top** of the `audioTracks` array in
-`src/data/audio.ts`. The list is newest first, and the top entry is also what
-the home page shows as “이번 주 찬양” (this week's hymn).
+`src/data/audio.ts` (newest first; the top entry is the home page's
+"this week's hymn"):
 
 ```ts
-{ id: "YYYY-MM-DD", dateLabel: "YYYY-MM-DD", title: "Song title in Korean", soundcloudUrl: "https://soundcloud.com/..." },
+{ id: "YYYY-MM-DD", src: "<blob URL from step 1>", dateLabel: "YYYY-MM-DD", title: "Song title in Korean" },
 ```
 
-- Use the date (`YYYY-MM-DD`) as the `id`. If there are two tracks on the
-  same day, add `-2` and so on (for example `2026-07-19-2`).
-- `soundcloudUrl` must be the **full track URL**
-  (`https://soundcloud.com/<user>/<track-slug>`). **Do not use
-  `on.soundcloud.com/...` short links.** The embedded player
-  (`w.soundcloud.com/player`) cannot resolve them and shows only a grey
-  “Play on SoundCloud” box, so the track will not play on the site. (This
-  happened with the 2026-09-20 track: two short links in a row, neither
-  played.)
-  - If you only have an `on.soundcloud.com/...` link (for example from
-    KakaoTalk), open it in a browser (not the app), let it redirect, and copy
-    the `soundcloud.com/...` address from the address bar.
-  - After adding a track, check on `/audio` that the waveform and uploader
-    name appear, not just the grey box.
+## 3. Commit and deploy
 
-## 2. Commit and deploy
+Commit the `src/data/audio.ts` change; once merged into `main`, Vercel
+redeploys automatically. Check the new track plays on `/audio` and the
+home page, including seeking.
 
-1. Commit only the change to `src/data/audio.ts`.
-2. Once it is merged into `main`, Vercel redeploys automatically.
-3. When the deployment finishes, check that the new track is at the top of
-   <https://gllhsn.vercel.app/audio> and on the home page.
+---
 
 ## 3. If the new track does not appear
 

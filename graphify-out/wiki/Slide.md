@@ -2,7 +2,7 @@
 
 > God node · 12 connections · `src/components/Slide.tsx`
 
-**Community:** [Notices](Notices.md)
+**Community:** [About & join pages](About_&_join_pages.md)
 
 ## Connections by Relation
 
@@ -11,7 +11,7 @@
 
 ### imports
 - app/page.tsx `EXTRACTED`
-- scores/page.tsx `EXTRACTED`
+- [scores/page.tsx](scores-page.tsx.md) `EXTRACTED`
 - gallery/page.tsx `EXTRACTED`
 - notices/page.tsx `EXTRACTED`
 - about/page.tsx `EXTRACTED`
