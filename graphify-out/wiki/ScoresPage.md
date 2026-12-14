@@ -2,7 +2,7 @@
 
 > God node · 7 connections · `src/app/scores/page.tsx`
 
-**Community:** [scores/page.tsx](scores-page.tsx.md)
+**Community:** [Scores library (Supabase)](Scores_library_Supabase.md)
 
 ## Connections by Relation
 
@@ -12,7 +12,7 @@
 - youtubeEmbedUrl() `EXTRACTED`
 
 ### contains
-- [scores/page.tsx](scores-page.tsx.md) `EXTRACTED`
+- scores/page.tsx `EXTRACTED`
 - loadRows() `EXTRACTED`
 - handleAdd() `EXTRACTED`
 - handleDelete() `EXTRACTED`

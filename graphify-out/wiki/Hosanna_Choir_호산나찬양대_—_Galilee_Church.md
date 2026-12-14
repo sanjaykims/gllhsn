@@ -1,6 +1,6 @@
 # Hosanna Choir (호산나찬양대) — Galilee Church
 
-> God node · 9 connections · `README.md`
+> God node · 10 connections · `README.md`
 
 **Community:** [Docs: weekly upload guide](Docs-_weekly_upload_guide.md)
 
@@ -16,6 +16,7 @@
 - Getting started `EXTRACTED`
 - Project layout `EXTRACTED`
 - Stack `EXTRACTED`
+- Status (2026-12-15) `EXTRACTED`
 
 ---
 

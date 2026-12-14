@@ -2,7 +2,7 @@
 
 > God node · 9 connections · `src/lib/chunk.ts`
 
-**Community:** [Scores library (Supabase)](Scores_library_Supabase.md)
+**Community:** [Notices](Notices.md)
 
 ## Connections by Relation
 
@@ -16,7 +16,7 @@
 - chunk.ts `EXTRACTED`
 
 ### imports
-- [scores/page.tsx](scores-page.tsx.md) `EXTRACTED`
+- scores/page.tsx `EXTRACTED`
 - gallery/page.tsx `EXTRACTED`
 - notices/page.tsx `EXTRACTED`
 - AudioPlaylist.tsx `EXTRACTED`

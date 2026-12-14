@@ -60,9 +60,9 @@
     "semantic_hash": ""
   },
   "src/app/page.tsx": {
-    "mtime": 1797286919.4614897,
-    "seen": 1797287554.3556807,
-    "ast_hash": "bea3bc743621c7edb0ae4ac7c312ad6f",
+    "mtime": 1797290370.4896839,
+    "seen": 1797290428.1103332,
+    "ast_hash": "8b31db99f22faf58ddef5468c1253c5e",
     "semantic_hash": ""
   },
   "src/app/scores/page.tsx": {
@@ -144,10 +144,10 @@
     "semantic_hash": "a891c7aa290366c9689e47ec5d553b5d"
   },
   "src/data/nav.ts": {
-    "mtime": 1797257604.251652,
-    "seen": 1797284950.3335254,
-    "ast_hash": "d475a6b91893e76a9c798b9c8739b8e5",
-    "semantic_hash": "d475a6b91893e76a9c798b9c8739b8e5"
+    "mtime": 1797290370.4902394,
+    "seen": 1797290428.1103644,
+    "ast_hash": "1330dc8ac603a0352cb783d67d04f755",
+    "semantic_hash": ""
   },
   "src/data/notices.ts": {
     "mtime": 1797257604.251652,
@@ -174,9 +174,9 @@
     "semantic_hash": "79c903d0890e6bf6503992b62541cb03"
   },
   "README.md": {
-    "mtime": 1797257604.2284224,
-    "seen": 1797284950.3335361,
-    "ast_hash": "7aa1f4935887d4aa3453ec6db5819059",
+    "mtime": 1797288425.8096821,
+    "seen": 1797290428.110376,
+    "ast_hash": "af4b4f0cc03b06a9be49ffb9ba9b6ad8",
     "semantic_hash": ""
   },
   "docs/weekly-audio-upload.md": {
@@ -240,9 +240,9 @@
     "semantic_hash": ""
   },
   "src/app/admin/page.tsx": {
-    "mtime": 1797287128.225832,
-    "seen": 1797287554.3556569,
-    "ast_hash": "5df594452dbb06127ac5795c4871e56d",
+    "mtime": 1797287557.8716655,
+    "seen": 1797290428.1103163,
+    "ast_hash": "dd45e233bc8296c3882742a0a26ec6de",
     "semantic_hash": ""
   },
   "src/app/api/admin/upload/route.ts": {
@@ -255,6 +255,42 @@
     "mtime": 1797286912.324653,
     "seen": 1797287554.3556867,
     "ast_hash": "5429014f6b6a2ed3936c56c4729b3de8",
+    "semantic_hash": ""
+  },
+  "src/app/practice/admin/page.tsx": {
+    "mtime": 1797290363.5098932,
+    "seen": 1797290428.1103358,
+    "ast_hash": "3ad2fe13e5a010bf401deea828bce0ab",
+    "semantic_hash": ""
+  },
+  "src/app/practice/page.tsx": {
+    "mtime": 1797290355.9888933,
+    "seen": 1797290428.1103375,
+    "ast_hash": "20953046737afb72bdd46c9c9597f30f",
+    "semantic_hash": ""
+  },
+  "src/components/PartPractice.tsx": {
+    "mtime": 1797290390.0305874,
+    "seen": 1797290428.1103554,
+    "ast_hash": "c2ec572661fafc57c24c947e1edcfc92",
+    "semantic_hash": ""
+  },
+  "src/data/practice.ts": {
+    "mtime": 1797290337.3468933,
+    "seen": 1797290428.1103668,
+    "ast_hash": "e4069f6d9386210485fdbe807c254aae",
+    "semantic_hash": ""
+  },
+  "src/lib/practiceMessage.ts": {
+    "mtime": 1797290359.5418932,
+    "seen": 1797290428.110373,
+    "ast_hash": "19cb6319054efe244404a90df0b55581",
+    "semantic_hash": ""
+  },
+  "docs/practice.md": {
+    "mtime": 1797290370.497345,
+    "seen": 1797290428.1103773,
+    "ast_hash": "07730c5308df10009dc330f211cf3060",
     "semantic_hash": ""
   }
 }

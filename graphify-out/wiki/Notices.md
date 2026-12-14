@@ -1,61 +1,54 @@
 # Notices
 
-> 28 nodes · cohesion 0.13
+> 22 nodes · cohesion 0.16
 
 ## Key Concepts
 
 - **gallery/page.tsx** (14 connections) — `src/app/gallery/page.tsx`
 - **notices/page.tsx** (14 connections) — `src/app/notices/page.tsx`
-- **Slide.tsx** (13 connections) — `src/components/Slide.tsx`
-- **videos/page.tsx** (12 connections) — `src/app/videos/page.tsx`
-- **Slide()** (12 connections) — `src/components/Slide.tsx`
-- **PageHeader.tsx** (10 connections) — `src/components/PageHeader.tsx`
+- **audio/page.tsx** (12 connections) — `src/app/audio/page.tsx`
+- **AudioPlaylist.tsx** (10 connections) — `src/components/AudioPlaylist.tsx`
 - **chunk()** (9 connections) — `src/lib/chunk.ts`
-- **PageHeader()** (8 connections) — `src/components/PageHeader.tsx`
-- **EmptyState.tsx** (6 connections) — `src/components/EmptyState.tsx`
-- **EmptyState()** (6 connections) — `src/components/EmptyState.tsx`
+- **EmptyState.tsx** (7 connections) — `src/components/EmptyState.tsx`
+- **EmptyState()** (7 connections) — `src/components/EmptyState.tsx`
+- **audio.ts** (5 connections) — `src/data/audio.ts`
 - **chunk.ts** (5 connections) — `src/lib/chunk.ts`
-- **error.tsx** (3 connections) — `src/app/error.tsx`
-- **not-found.tsx** (3 connections) — `src/app/not-found.tsx`
+- **AudioPlaylist()** (4 connections) — `src/components/AudioPlaylist.tsx`
+- **audioTracks** (3 connections) — `src/data/audio.ts`
 - **gallery.ts** (3 connections) — `src/data/gallery.ts`
-- **videos.ts** (3 connections) — `src/data/videos.ts`
 - **GalleryPage()** (2 connections) — `src/app/gallery/page.tsx`
 - **NoticesPage()** (2 connections) — `src/app/notices/page.tsx`
+- **AudioTrack** (2 connections) — `src/data/audio.ts`
 - **gallery** (2 connections) — `src/data/gallery.ts`
-- **videos** (2 connections) — `src/data/videos.ts`
-- **Error()** (1 connections) — `src/app/error.tsx`
+- **AudioPage()** (1 connections) — `src/app/audio/page.tsx`
+- **metadata** (1 connections) — `src/app/audio/page.tsx`
 - **metadata** (1 connections) — `src/app/gallery/page.tsx`
-- **NotFound()** (1 connections) — `src/app/not-found.tsx`
 - **metadata** (1 connections) — `src/app/notices/page.tsx`
-- **metadata** (1 connections) — `src/app/videos/page.tsx`
-- **VideosPage()** (1 connections) — `src/app/videos/page.tsx`
-- *... and 3 more nodes in this community*
+- **pick()** (1 connections) — `src/components/AudioPlaylist.tsx`
+- **GalleryItem** (1 connections) — `src/data/gallery.ts`
 
 ## Relationships
 
-- [Weekly hymns page (audio)](Weekly_hymns_page_audio.md) (9 shared connections)
-- [Scores library (Supabase)](Scores_library_Supabase.md) (9 shared connections)
-- [About & join pages](About_&_join_pages.md) (8 shared connections)
+- [About & join pages](About_&_join_pages.md) (14 shared connections)
 - [Site shell (layout, header, footer, tab bar, nav, site data)](Site_shell_layout,_header,_footer,_tab_bar,_nav,_site_data.md) (6 shared connections)
-- [Home page & weekly hymns](Home_page_&_weekly_hymns.md) (4 shared connections)
+- [Home page & weekly hymns](Home_page_&_weekly_hymns.md) (6 shared connections)
+- [Scores library (Supabase)](Scores_library_Supabase.md) (5 shared connections)
+- [practice/page.tsx](practice-page.tsx.md) (2 shared connections)
 
 ## Source Files
 
-- `src/app/error.tsx`
+- `src/app/audio/page.tsx`
 - `src/app/gallery/page.tsx`
-- `src/app/not-found.tsx`
 - `src/app/notices/page.tsx`
-- `src/app/videos/page.tsx`
+- `src/components/AudioPlaylist.tsx`
 - `src/components/EmptyState.tsx`
-- `src/components/PageHeader.tsx`
-- `src/components/Slide.tsx`
+- `src/data/audio.ts`
 - `src/data/gallery.ts`
-- `src/data/videos.ts`
 - `src/lib/chunk.ts`
 
 ## Audit Trail
 
-- EXTRACTED: 87 (100%)
+- EXTRACTED: 70 (100%)
 - INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 
