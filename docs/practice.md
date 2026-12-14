@@ -53,7 +53,8 @@ begin
     tenor_video_id = excluded.tenor_video_id,
     bass_video_id = excluded.bass_video_id,
     is_published = true, updated_at = now();
-end $$;
+end;
+$$;
 ```
 
 ## Notes
