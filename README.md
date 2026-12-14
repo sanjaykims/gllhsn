@@ -83,8 +83,11 @@ them and shows a notice when they are missing.
 | `BLOB_READ_WRITE_TOKEN` | Weekly recordings (added automatically when the Blob store is connected) |
 | `ADMIN_PASSWORD` | `/admin` weekly upload page |
 
-Set both in Vercel for **Production and Preview** (Project Settings →
-Environment Variables). The Supabase project must have the `gllhsn_scores`
+Set the Supabase variables and `ADMIN_PASSWORD` in Vercel for
+**Production and Preview** (Project Settings → Environment Variables);
+without `ADMIN_PASSWORD` the `/admin` upload page rejects every upload.
+`BLOB_READ_WRITE_TOKEN` is added automatically when the Blob store is
+connected to the project. The Supabase project must have the `gllhsn_scores`
 table, the `gllhsn_scores_insert` / `gllhsn_scores_delete` functions (which
 check the upload password) and the public `gllhsn-scores` storage bucket.
 
