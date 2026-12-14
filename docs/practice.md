@@ -1,4 +1,4 @@
-# 찬양연습 (part practice)
+# Part practice (찬양연습)
 
 `/practice` is part-first: a member selects 소프라노/알토/테너/베이스, then
 watches that part's YouTube practice video. The part is remembered in
@@ -11,7 +11,7 @@ the playback position. Controls under the player: 10초 뒤로, 처음부터,
 
 1. Open `/practice/admin` and paste the conductor's KakaoTalk message.
 2. Check the parsed date/title/composer and the four part videos.
-3. Enter the admin password and press 등록하기. The song is saved to the
+3. Enter the admin password and press the register button. The song is saved to the
    Supabase `choir_practice` table and appears on `/practice` immediately.
    (Fallback: copy the generated entry into `src/data/practice.ts`.)
 
