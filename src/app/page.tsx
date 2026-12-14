@@ -191,8 +191,8 @@ export default function Home() {
         <img
           src="/media/fellowship-20261213.jpg"
           alt="커피와 선물이 놓인 긴 탁자 양쪽에 모여 웃고 있는 호산나찬양대 대원들"
-          width={1600}
-          height={1200}
+          width={880}
+          height={660}
           loading="lazy"
           className="min-h-0 w-full flex-1 object-cover object-[50%_35%]"
         />
