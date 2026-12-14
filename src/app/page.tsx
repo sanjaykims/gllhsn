@@ -33,6 +33,12 @@ export default function Home() {
   const actions = (
     <div className="grid grid-cols-2 gap-3 sm:flex sm:flex-wrap">
       <Link
+        href="/practice"
+        className="inline-flex h-12 items-center justify-center rounded-full bg-stole px-6 text-base font-semibold text-canvas transition-colors hover:bg-stole-deep active:bg-stole-deep"
+      >
+        이번 주 찬양연습
+      </Link>
+      <Link
         href="/audio"
         className="inline-flex h-12 items-center justify-center rounded-full bg-canvas px-6 text-base font-semibold text-ink transition-colors hover:bg-mist active:bg-mist"
       >
@@ -85,35 +91,6 @@ export default function Home() {
         <div className="px-5 pb-6 pt-7 xl:hidden">{actions}</div>
       </Slide>
 
-      {latestTrack && (
-        <Slide split tone="stole" aria-labelledby="this-week">
-          <div>
-            <p id="this-week" className="t-label text-canvas/75">
-              이번 주 찬양
-            </p>
-            <p className="t-display mt-2 max-w-4xl lg:text-[clamp(3rem,5vw,5rem)]">
-              {latestTrack.title}
-            </p>
-            <p className="num mt-3 text-lg text-canvas/80">
-              {latestTrack.dateLabel} 주일
-            </p>
-            <Link
-              href="/audio"
-              className="mt-3 inline-flex min-h-11 items-center text-base font-medium text-canvas underline decoration-canvas/60 decoration-[1.5px] underline-offset-4 transition-colors hover:decoration-canvas"
-            >
-              지난 찬양 {audioTracks.length - 1}곡 더 듣기
-            </Link>
-          </div>
-          <div className="mt-8 overflow-hidden rounded-[4px] bg-canvas lg:mt-0">
-            <AudioPlayer
-              src={latestTrack.src}
-              title={latestTrack.title}
-              artist={site.choirName}
-            />
-          </div>
-        </Slide>
-      )}
-
       {practiceSong && (
         <Slide split aria-labelledby="practice">
           <div>
@@ -152,6 +129,36 @@ export default function Home() {
           </div>
         </Slide>
       )}
+
+      {latestTrack && (
+        <Slide split tone="stole" aria-labelledby="this-week">
+          <div>
+            <p id="this-week" className="t-label text-canvas/75">
+              이번 주 찬양
+            </p>
+            <p className="t-display mt-2 max-w-4xl lg:text-[clamp(3rem,5vw,5rem)]">
+              {latestTrack.title}
+            </p>
+            <p className="num mt-3 text-lg text-canvas/80">
+              {latestTrack.dateLabel} 주일
+            </p>
+            <Link
+              href="/audio"
+              className="mt-3 inline-flex min-h-11 items-center text-base font-medium text-canvas underline decoration-canvas/60 decoration-[1.5px] underline-offset-4 transition-colors hover:decoration-canvas"
+            >
+              지난 찬양 {audioTracks.length - 1}곡 더 듣기
+            </Link>
+          </div>
+          <div className="mt-8 overflow-hidden rounded-[4px] bg-canvas lg:mt-0">
+            <AudioPlayer
+              src={latestTrack.src}
+              title={latestTrack.title}
+              artist={site.choirName}
+            />
+          </div>
+        </Slide>
+      )}
+
 
       {/* When and where, beside the singers. */}
       <Slide

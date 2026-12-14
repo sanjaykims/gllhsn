@@ -29,11 +29,10 @@
 ## Relationships
 
 - [Notices](Notices.md) (12 shared connections)
+- [Home page & weekly hymns](Home_page_&_weekly_hymns.md) (6 shared connections)
 - [Site shell (layout, header, footer, tab bar, nav, site data)](Site_shell_layout,_header,_footer,_tab_bar,_nav,_site_data.md) (4 shared connections)
-- [Home page & weekly hymns](Home_page_&_weekly_hymns.md) (4 shared connections)
 - [PracticeSongs.tsx](PracticeSongs.tsx.md) (4 shared connections)
 - [Scores library (Supabase)](Scores_library_Supabase.md) (2 shared connections)
-- [Videos](Videos.md) (2 shared connections)
 
 ## Source Files
 
