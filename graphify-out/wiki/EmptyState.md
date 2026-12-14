@@ -2,7 +2,7 @@
 
 > God node · 6 connections · `src/components/EmptyState.tsx`
 
-**Community:** [Notices](Notices.md)
+**Community:** [Scores library (Supabase)](Scores_library_Supabase.md)
 
 ## Connections by Relation
 
@@ -10,7 +10,7 @@
 - EmptyState.tsx `EXTRACTED`
 
 ### imports
-- scores/page.tsx `EXTRACTED`
+- [scores/page.tsx](scores-page.tsx.md) `EXTRACTED`
 - gallery/page.tsx `EXTRACTED`
 - notices/page.tsx `EXTRACTED`
 - audio/page.tsx `EXTRACTED`

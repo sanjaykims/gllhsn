@@ -2,7 +2,7 @@
 
 > God node · 8 connections · `src/components/PageHeader.tsx`
 
-**Community:** [Notices](Notices.md)
+**Community:** [Scores library (Supabase)](Scores_library_Supabase.md)
 
 ## Connections by Relation
 
@@ -10,7 +10,7 @@
 - PageHeader.tsx `EXTRACTED`
 
 ### imports
-- scores/page.tsx `EXTRACTED`
+- [scores/page.tsx](scores-page.tsx.md) `EXTRACTED`
 - gallery/page.tsx `EXTRACTED`
 - notices/page.tsx `EXTRACTED`
 - about/page.tsx `EXTRACTED`
