@@ -4,6 +4,7 @@ import { useMemo, useState } from "react";
 import PageHeader from "@/components/PageHeader";
 import Slide from "@/components/Slide";
 import { PARTS } from "@/data/practice";
+import { supabase, supabaseConfigured } from "@/lib/supabase";
 import {
   parsePracticeMessage,
   practiceEntryCode,
@@ -17,6 +18,8 @@ import {
 export default function PracticeAdminPage() {
   const [text, setText] = useState("");
   const [copied, setCopied] = useState(false);
+  const [password, setPassword] = useState("");
+  const [saveState, setSaveState] = useState<"idle" | "saving" | "saved" | "error">("idle");
   const song = useMemo(
     () => (text.trim() ? parsePracticeMessage(text) : null),
     [text],
@@ -83,6 +86,55 @@ export default function PracticeAdminPage() {
             <pre className="mt-3 overflow-x-auto rounded-md bg-mist p-4 text-sm">
               {code}
             </pre>
+            {supabaseConfigured && (
+              <div className="mt-8">
+                <h2 className="t-section">바로 등록하기</h2>
+                <label className="mt-3 block text-base font-medium" htmlFor="pw">
+                  관리자 비밀번호
+                </label>
+                <input
+                  id="pw"
+                  type="password"
+                  value={password}
+                  onChange={(e) => setPassword(e.target.value)}
+                  className="mt-2 w-full max-w-sm rounded-md border border-ink-2/50 bg-canvas px-3 py-2.5 text-base focus:border-stole focus:outline-none"
+                />
+                <button
+                  type="button"
+                  disabled={!password || saveState === "saving"}
+                  onClick={async () => {
+                    setSaveState("saving");
+                    const { error } = await supabase.rpc(
+                      "choir_practice_upsert",
+                      {
+                        p_service_date: song.serviceDate,
+                        p_title: song.title,
+                        p_composer: song.composer ?? null,
+                        p_soprano: song.videos.soprano ?? null,
+                        p_alto: song.videos.alto ?? null,
+                        p_tenor: song.videos.tenor ?? null,
+                        p_bass: song.videos.bass ?? null,
+                        p_password: password,
+                      },
+                    );
+                    setSaveState(error ? "error" : "saved");
+                  }}
+                  className="mt-4 block min-h-12 rounded-md bg-stole px-5 py-2 text-base font-bold text-canvas disabled:opacity-45"
+                >
+                  {saveState === "saving"
+                    ? "등록 중…"
+                    : saveState === "saved"
+                      ? "등록했어요 ✓"
+                      : "찬양연습에 등록하기"}
+                </button>
+                {saveState === "error" && (
+                  <p className="mt-3 text-base">
+                    등록하지 못했어요. 비밀번호를 확인하거나, 아래 코드를
+                    복사해 보내 주세요.
+                  </p>
+                )}
+              </div>
+            )}
             <button
               type="button"
               onClick={async () => {

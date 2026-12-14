@@ -11,9 +11,9 @@
 
 ### imports
 - scores/page.tsx `EXTRACTED`
+- [PracticeSongs.tsx](PracticeSongs.tsx.md) `EXTRACTED`
 - gallery/page.tsx `EXTRACTED`
 - notices/page.tsx `EXTRACTED`
-- [practice/page.tsx](practice-page.tsx.md) `EXTRACTED`
 - audio/page.tsx `EXTRACTED`
 - videos/page.tsx `EXTRACTED`
 

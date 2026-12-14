@@ -12,14 +12,14 @@
 ### imports
 - app/page.tsx `EXTRACTED`
 - scores/page.tsx `EXTRACTED`
+- [PracticeSongs.tsx](PracticeSongs.tsx.md) `EXTRACTED`
 - gallery/page.tsx `EXTRACTED`
 - notices/page.tsx `EXTRACTED`
-- [practice/page.tsx](practice-page.tsx.md) `EXTRACTED`
+- practice/admin/page.tsx `EXTRACTED`
 - about/page.tsx `EXTRACTED`
 - join/page.tsx `EXTRACTED`
 - videos/page.tsx `EXTRACTED`
 - PageHeader.tsx `EXTRACTED`
-- practice/admin/page.tsx `EXTRACTED`
 - AudioPlaylist.tsx `EXTRACTED`
 - error.tsx `EXTRACTED`
 - not-found.tsx `EXTRACTED`

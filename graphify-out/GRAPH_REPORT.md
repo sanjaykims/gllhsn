@@ -1,15 +1,15 @@
-# Graph Report - gllhsn  (2026-12-15)
+# Graph Report - gllhsn  (2026-12-14)
 
 ## Corpus Check
 - cluster-only mode — file stats not available
 
 ## Summary
-- 170 nodes · 307 edges · 13 communities (11 shown, 2 thin omitted)
-- Extraction: 97% EXTRACTED · 3% INFERRED · 0% AMBIGUOUS · INFERRED: 9 edges (avg confidence: 0.85)
+- 175 nodes · 320 edges · 14 communities (12 shown, 2 thin omitted)
+- Extraction: 97% EXTRACTED · 3% INFERRED · 0% AMBIGUOUS · INFERRED: 10 edges (avg confidence: 0.85)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `b40b2f6c`
+- Built from commit: `665baaaf`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -22,9 +22,10 @@
 - Home page & weekly hymns
 - Choir film (home hero)
 - Next.js config
-- practice/page.tsx
+- PracticeSongs.tsx
 - Docs: weekly upload guide
 - 찬양연습 (part practice)
+- Videos
 
 ## God Nodes (most connected - your core abstractions)
 1. `GoldenLight()` - 15 edges
@@ -36,52 +37,52 @@
 7. `EmptyState()` - 7 edges
 8. `ScoresPage()` - 7 edges
 9. `Adding the weekly hymn recording` - 6 edges
-10. `currentPracticeSong()` - 5 edges
+10. `ChoirFilm()` - 5 edges
 
 ## Surprising Connections (you probably didn't know these)
-- `PracticePage()` --calls--> `currentPracticeSong()`  [EXTRACTED]
-  src/app/practice/page.tsx → src/data/practice.ts
-- `Home()` --calls--> `currentPracticeSong()`  [EXTRACTED]
-  src/app/page.tsx → src/data/practice.ts
 - `GalleryPage()` --calls--> `chunk()`  [EXTRACTED]
   src/app/gallery/page.tsx → src/lib/chunk.ts
 - `NoticesPage()` --calls--> `chunk()`  [EXTRACTED]
   src/app/notices/page.tsx → src/lib/chunk.ts
 - `slidesOf()` --calls--> `chunk()`  [EXTRACTED]
   src/app/scores/page.tsx → src/lib/chunk.ts
+- `PracticeAdminPage()` --calls--> `parsePracticeMessage()`  [EXTRACTED]
+  src/app/practice/admin/page.tsx → src/lib/practiceMessage.ts
+- `PracticeAdminPage()` --calls--> `practiceEntryCode()`  [EXTRACTED]
+  src/app/practice/admin/page.tsx → src/lib/practiceMessage.ts
 
 ## Import Cycles
 - None detected.
 
-## Communities (13 total, 2 thin omitted)
+## Communities (14 total, 2 thin omitted)
 
 ### Community 0 - "About & join pages"
-Cohesion: 0.11
-Nodes (12): metadata, metadata, steps, metadata, PageHeader(), Slide(), tones, Leader (+4 more)
+Cohesion: 0.13
+Nodes (9): metadata, metadata, steps, Slide(), tones, Leader, leadership, Part (+1 more)
 
 ### Community 1 - "Site shell (layout, header, footer, tab bar, nav, site data)"
 Cohesion: 0.19
 Nodes (10): metadata, viewport, Deck(), Footer(), Header(), primaryTabs, TabBar(), NavItem (+2 more)
 
 ### Community 3 - "Notices"
-Cohesion: 0.16
-Nodes (12): metadata, GalleryPage(), metadata, metadata, NoticesPage(), AudioPlaylist(), EmptyState(), AudioTrack (+4 more)
+Cohesion: 0.14
+Nodes (14): metadata, GalleryPage(), metadata, metadata, NoticesPage(), AudioPlayer(), AudioPlaylist(), EmptyState() (+6 more)
 
 ### Community 4 - "Scores library (Supabase)"
 Cohesion: 0.27
 Nodes (11): fetchRows(), ScoreRow, ScoresPage(), handleAdd(), handleDelete(), loadRows(), slidesOf(), youtubeEmbedUrl() (+3 more)
 
 ### Community 5 - "Home page & weekly hymns"
-Cohesion: 0.21
-Nodes (9): delay(), Home(), AudioPlayer(), NextGathering(), status(), SectionHeading(), parts, Notice (+1 more)
+Cohesion: 0.26
+Nodes (8): delay(), Home(), NextGathering(), status(), SectionHeading(), Notice, notices, currentPracticeSong()
 
 ### Community 6 - "Choir film (home hero)"
 Cohesion: 0.14
 Nodes (13): ChoirFilm(), motionAllowed(), subscribe(), glowSprite(), GoldenLight(), faceDim(), frame(), local() (+5 more)
 
-### Community 10 - "practice/page.tsx"
-Cohesion: 0.18
-Nodes (14): PracticeAdminPage(), metadata, PracticePage(), loadYouTubeApi(), PartPractice(), Window, YTPlayer, currentPracticeSong() (+6 more)
+### Community 10 - "PracticeSongs.tsx"
+Cohesion: 0.15
+Nodes (16): PracticeAdminPage(), metadata, loadYouTubeApi(), PartPractice(), Window, YTPlayer, pickCurrent(), PracticeSongs() (+8 more)
 
 ### Community 11 - "Docs: weekly upload guide"
 Cohesion: 0.11
@@ -89,27 +90,31 @@ Nodes (17): 1. Upload the MP3, 2. Add the track entry, 3. Commit and deploy, 3. 
 
 ### Community 12 - "찬양연습 (part practice)"
 Cohesion: 0.40
-Nodes (4): Notes, Planned: Supabase table (removes the commit step), Weekly workflow (current), 찬양연습 (part practice)
+Nodes (4): Notes, Supabase setup, Weekly workflow, 찬양연습 (part practice)
+
+### Community 13 - "Videos"
+Cohesion: 0.40
+Nodes (3): metadata, VideoItem, videos
 
 ## Knowledge Gaps
-- **40 isolated node(s):** `Leader`, `Part`, `VideoItem`, `NavItem`, `Window` (+35 more)
+- **41 isolated node(s):** `Leader`, `Part`, `NavItem`, `Window`, `YTPlayer` (+36 more)
   These have ≤1 connection - possible missing edges or undocumented components.
 - **2 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
-- **Why does `site` connect `Site shell (layout, header, footer, tab bar, nav, site data)` to `About & join pages`, `Notices`, `Home page & weekly hymns`?**
-  _High betweenness centrality (0.089) - this node is a cross-community bridge._
-- **Why does `Slide()` connect `About & join pages` to `practice/page.tsx`, `Notices`, `Scores library (Supabase)`, `Home page & weekly hymns`?**
-  _High betweenness centrality (0.085) - this node is a cross-community bridge._
+- **Why does `Slide()` connect `About & join pages` to `Notices`, `Scores library (Supabase)`, `Home page & weekly hymns`, `PracticeSongs.tsx`, `Videos`?**
+  _High betweenness centrality (0.091) - this node is a cross-community bridge._
+- **Why does `site` connect `Site shell (layout, header, footer, tab bar, nav, site data)` to `About & join pages`, `Videos`, `Notices`, `Home page & weekly hymns`?**
+  _High betweenness centrality (0.087) - this node is a cross-community bridge._
 - **Are the 6 inferred relationships involving `GoldenLight()` (e.g. with `onCancel()` and `onDown()`) actually correct?**
   _`GoldenLight()` has 6 INFERRED edges - model-reasoned connections that need verification._
-- **What connects `Leader`, `Part`, `VideoItem` to the rest of the system?**
-  _40 weakly-connected nodes found - possible documentation gaps or missing edges._
+- **What connects `Leader`, `Part`, `NavItem` to the rest of the system?**
+  _41 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `About & join pages` be split into smaller, more focused modules?**
-  _Cohesion score 0.11375661375661375 - nodes in this community are weakly interconnected._
+  _Cohesion score 0.13333333333333333 - nodes in this community are weakly interconnected._
+- **Should `Notices` be split into smaller, more focused modules?**
+  _Cohesion score 0.14461538461538462 - nodes in this community are weakly interconnected._
 - **Should `Choir film (home hero)` be split into smaller, more focused modules?**
   _Cohesion score 0.1380952380952381 - nodes in this community are weakly interconnected._
-- **Should `Docs: weekly upload guide` be split into smaller, more focused modules?**
-  _Cohesion score 0.10526315789473684 - nodes in this community are weakly interconnected._
