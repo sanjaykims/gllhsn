@@ -7,8 +7,8 @@
 - **찬양연습 (part practice)** (4 connections) — `docs/practice.md`
 - **practice.md** (1 connections) — `docs/practice.md`
 - **Notes** (1 connections) — `docs/practice.md`
-- **Planned: Supabase table (removes the commit step)** (1 connections) — `docs/practice.md`
-- **Weekly workflow (current)** (1 connections) — `docs/practice.md`
+- **Supabase setup** (1 connections) — `docs/practice.md`
+- **Weekly workflow** (1 connections) — `docs/practice.md`
 
 ## Relationships
 

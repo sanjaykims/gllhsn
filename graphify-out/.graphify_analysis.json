@@ -14,11 +14,6 @@
       "src_app_join_page_steps",
       "src_app_not_found",
       "src_app_not_found_notfound",
-      "src_app_videos_page",
-      "src_app_videos_page_metadata",
-      "src_app_videos_page_videospage",
-      "src_components_pageheader",
-      "src_components_pageheader_pageheader",
       "src_components_slide",
       "src_components_slide_slide",
       "src_components_slide_tones",
@@ -26,9 +21,7 @@
       "src_data_members_leader",
       "src_data_members_leadership",
       "src_data_members_part",
-      "src_data_videos",
-      "src_data_videos_videoitem",
-      "src_data_videos_videos"
+      "src_data_members_parts"
     ],
     "1": [
       "src_app_layout",
@@ -65,11 +58,15 @@
       "src_app_notices_page",
       "src_app_notices_page_metadata",
       "src_app_notices_page_noticespage",
+      "src_components_audioplayer",
+      "src_components_audioplayer_audioplayer",
       "src_components_audioplaylist",
       "src_components_audioplaylist_audioplaylist",
       "src_components_audioplaylist_audioplaylist_pick",
       "src_components_emptystate",
       "src_components_emptystate_emptystate",
+      "src_components_pageheader",
+      "src_components_pageheader_pageheader",
       "src_data_audio",
       "src_data_audio_audiotrack",
       "src_data_audio_audiotracks",
@@ -98,17 +95,15 @@
       "src_app_page",
       "src_app_page_delay",
       "src_app_page_home",
-      "src_components_audioplayer",
-      "src_components_audioplayer_audioplayer",
       "src_components_nextgathering",
       "src_components_nextgathering_nextgathering",
       "src_components_nextgathering_status",
       "src_components_sectionheading",
       "src_components_sectionheading_sectionheading",
-      "src_data_members_parts",
       "src_data_notices",
       "src_data_notices_notice",
-      "src_data_notices_notices"
+      "src_data_notices_notices",
+      "src_data_practice_currentpracticesong"
     ],
     "6": [
       "src_components_choirfilm",
@@ -158,8 +153,12 @@
       "src_components_partpractice_partpractice_choosepart",
       "src_components_partpractice_window",
       "src_components_partpractice_ytplayer",
+      "src_components_practicesongs",
+      "src_components_practicesongs_pickcurrent",
+      "src_components_practicesongs_practicesongs",
+      "src_components_practicesongs_row",
+      "src_components_practicesongs_tosong",
       "src_data_practice",
-      "src_data_practice_currentpracticesong",
       "src_data_practice_partkey",
       "src_data_practice_parts",
       "src_data_practice_practicesong",
@@ -192,25 +191,34 @@
     "12": [
       "docs_practice",
       "docs_practice_notes",
-      "docs_practice_planned_supabase_table_removes_the_commit_step",
-      "docs_practice_weekly_workflow_current",
+      "docs_practice_supabase_setup",
+      "docs_practice_weekly_workflow",
       "docs_practice_찬양연습_part_practice"
+    ],
+    "13": [
+      "src_app_videos_page",
+      "src_app_videos_page_metadata",
+      "src_app_videos_page_videospage",
+      "src_data_videos",
+      "src_data_videos_videoitem",
+      "src_data_videos_videos"
     ]
   },
   "cohesion": {
-    "0": 0.11375661375661375,
+    "0": 0.13333333333333333,
     "1": 0.1895424836601307,
     "2": 0.6666666666666666,
-    "3": 0.16017316017316016,
+    "3": 0.14461538461538462,
     "4": 0.2692307692307692,
-    "5": 0.2087912087912088,
+    "5": 0.25757575757575757,
     "6": 0.1380952380952381,
     "7": 1.0,
     "8": 1.0,
     "9": 1.0,
-    "10": 0.18095238095238095,
+    "10": 0.14666666666666667,
     "11": 0.10526315789473684,
-    "12": 0.4
+    "12": 0.4,
+    "13": 0.4
   },
   "gods": [
     {
@@ -259,34 +267,12 @@
       "degree": 6
     },
     {
-      "id": "src_data_practice_currentpracticesong",
-      "label": "currentPracticeSong()",
+      "id": "src_components_choirfilm_choirfilm",
+      "label": "ChoirFilm()",
       "degree": 5
     }
   ],
   "surprises": [
-    {
-      "source": "PracticePage()",
-      "target": "currentPracticeSong()",
-      "source_files": [
-        "src/app/practice/page.tsx",
-        "src/data/practice.ts"
-      ],
-      "confidence": "EXTRACTED",
-      "relation": "calls",
-      "why": "peripheral node `PracticePage()` unexpectedly reaches hub `currentPracticeSong()`"
-    },
-    {
-      "source": "Home()",
-      "target": "currentPracticeSong()",
-      "source_files": [
-        "src/app/page.tsx",
-        "src/data/practice.ts"
-      ],
-      "confidence": "EXTRACTED",
-      "relation": "calls",
-      "why": "bridges separate communities"
-    },
     {
       "source": "GalleryPage()",
       "target": "chunk()",
@@ -319,18 +305,40 @@
       "confidence": "EXTRACTED",
       "relation": "calls",
       "why": "bridges separate communities"
+    },
+    {
+      "source": "PracticeAdminPage()",
+      "target": "parsePracticeMessage()",
+      "source_files": [
+        "src/app/practice/admin/page.tsx",
+        "src/lib/practiceMessage.ts"
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "calls",
+      "why": "cross-file semantic connection"
+    },
+    {
+      "source": "PracticeAdminPage()",
+      "target": "practiceEntryCode()",
+      "source_files": [
+        "src/app/practice/admin/page.tsx",
+        "src/lib/practiceMessage.ts"
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "calls",
+      "why": "cross-file semantic connection"
     }
   ],
   "questions": [
     {
       "type": "bridge_node",
-      "question": "Why does `site` connect `Site shell (layout, header, footer, tab bar, nav, site data)` to `About & join pages`, `Notices`, `Home page & weekly hymns`?",
-      "why": "High betweenness centrality (0.089) - this node is a cross-community bridge."
+      "question": "Why does `Slide()` connect `About & join pages` to `Notices`, `Scores library (Supabase)`, `Home page & weekly hymns`, `PracticeSongs.tsx`, `Videos`?",
+      "why": "High betweenness centrality (0.091) - this node is a cross-community bridge."
     },
     {
       "type": "bridge_node",
-      "question": "Why does `Slide()` connect `About & join pages` to `practice/page.tsx`, `Notices`, `Scores library (Supabase)`, `Home page & weekly hymns`?",
-      "why": "High betweenness centrality (0.085) - this node is a cross-community bridge."
+      "question": "Why does `site` connect `Site shell (layout, header, footer, tab bar, nav, site data)` to `About & join pages`, `Videos`, `Notices`, `Home page & weekly hymns`?",
+      "why": "High betweenness centrality (0.087) - this node is a cross-community bridge."
     },
     {
       "type": "verify_inferred",
@@ -339,23 +347,23 @@
     },
     {
       "type": "isolated_nodes",
-      "question": "What connects `Leader`, `Part`, `VideoItem` to the rest of the system?",
-      "why": "40 weakly-connected nodes found - possible documentation gaps or missing edges."
+      "question": "What connects `Leader`, `Part`, `NavItem` to the rest of the system?",
+      "why": "41 weakly-connected nodes found - possible documentation gaps or missing edges."
     },
     {
       "type": "low_cohesion",
       "question": "Should `About & join pages` be split into smaller, more focused modules?",
-      "why": "Cohesion score 0.11375661375661375 - nodes in this community are weakly interconnected."
+      "why": "Cohesion score 0.13333333333333333 - nodes in this community are weakly interconnected."
+    },
+    {
+      "type": "low_cohesion",
+      "question": "Should `Notices` be split into smaller, more focused modules?",
+      "why": "Cohesion score 0.14461538461538462 - nodes in this community are weakly interconnected."
     },
     {
       "type": "low_cohesion",
       "question": "Should `Choir film (home hero)` be split into smaller, more focused modules?",
       "why": "Cohesion score 0.1380952380952381 - nodes in this community are weakly interconnected."
-    },
-    {
-      "type": "low_cohesion",
-      "question": "Should `Docs: weekly upload guide` be split into smaller, more focused modules?",
-      "why": "Cohesion score 0.10526315789473684 - nodes in this community are weakly interconnected."
     }
   ]
 }

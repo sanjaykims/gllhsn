@@ -258,15 +258,15 @@
     "semantic_hash": ""
   },
   "src/app/practice/admin/page.tsx": {
-    "mtime": 1797290363.5098932,
-    "seen": 1797290428.1103358,
-    "ast_hash": "3ad2fe13e5a010bf401deea828bce0ab",
+    "mtime": 1797290564.5811546,
+    "seen": 1797290772.9138563,
+    "ast_hash": "8a680b616247ea71ca8d7100bec06ab2",
     "semantic_hash": ""
   },
   "src/app/practice/page.tsx": {
-    "mtime": 1797290355.9888933,
-    "seen": 1797290428.1103375,
-    "ast_hash": "20953046737afb72bdd46c9c9597f30f",
+    "mtime": 1797290561.3208916,
+    "seen": 1797290772.9138596,
+    "ast_hash": "198d5f8a19573336f5d3abd4adf7e73f",
     "semantic_hash": ""
   },
   "src/components/PartPractice.tsx": {
@@ -288,9 +288,15 @@
     "semantic_hash": ""
   },
   "docs/practice.md": {
-    "mtime": 1797290370.497345,
-    "seen": 1797290428.1103773,
-    "ast_hash": "07730c5308df10009dc330f211cf3060",
+    "mtime": 1797290691.226447,
+    "seen": 1797290772.9139128,
+    "ast_hash": "18e8ce6e640d8dd0f57619fc63287aee",
+    "semantic_hash": ""
+  },
+  "src/components/PracticeSongs.tsx": {
+    "mtime": 1797290560.1458917,
+    "seen": 1797290772.9138887,
+    "ast_hash": "916bccb138458bcd208c3df09438c2b5",
     "semantic_hash": ""
   }
 }

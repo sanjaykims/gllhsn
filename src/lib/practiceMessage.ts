@@ -49,13 +49,13 @@ export function parsePracticeMessage(text: string): PracticeSong | null {
 /** Render a song as a src/data/practice.ts entry. */
 export function practiceEntryCode(song: PracticeSong): string {
   const lines = PARTS.filter((p) => song.videos[p.key]).map(
-    (p) => `      ${p.key}: "${song.videos[p.key]}",`,
+    (p) => `      ${p.key}: ${JSON.stringify(song.videos[p.key])},`,
   );
   return [
     "  {",
-    `    serviceDate: "${song.serviceDate}",`,
-    `    title: "${song.title}",`,
-    ...(song.composer ? [`    composer: "${song.composer}",`] : []),
+    `    serviceDate: ${JSON.stringify(song.serviceDate)},`,
+    `    title: ${JSON.stringify(song.title)},`,
+    ...(song.composer ? [`    composer: ${JSON.stringify(song.composer)},`] : []),
     "    videos: {",
     ...lines,
     "    },",

@@ -2,7 +2,7 @@
 
 > God node · 10 connections · `src/components/PageHeader.tsx`
 
-**Community:** [About & join pages](About_&_join_pages.md)
+**Community:** [Notices](Notices.md)
 
 ## Connections by Relation
 
@@ -13,12 +13,12 @@
 - scores/page.tsx `EXTRACTED`
 - gallery/page.tsx `EXTRACTED`
 - notices/page.tsx `EXTRACTED`
-- [practice/page.tsx](practice-page.tsx.md) `EXTRACTED`
+- practice/admin/page.tsx `EXTRACTED`
 - about/page.tsx `EXTRACTED`
 - audio/page.tsx `EXTRACTED`
 - join/page.tsx `EXTRACTED`
 - videos/page.tsx `EXTRACTED`
-- practice/admin/page.tsx `EXTRACTED`
+- practice/page.tsx `EXTRACTED`
 
 ---
 
