@@ -12,10 +12,10 @@ import { parts } from "@/data/members";
 const delay = (ms: number) => ({ "--d": `${ms}ms` }) as React.CSSProperties;
 
 /*
-  Five slides, one screen each, alternating like a concert programme: the
+  Six slides, one screen each, alternating like a concert programme: the
   choir film on ink, this week's hymn on burgundy, the gathering on ink
-  beside a photo, notices on paper (when there are any), and the invitation
-  over a burgundy-washed photo of the choir.
+  beside a photo, notices on paper (when there are any), a fellowship
+  photo, and the invitation over a burgundy-washed photo of the choir.
 */
 export default function Home() {
   const recentNotices = notices.slice(0, 3);
@@ -178,6 +178,25 @@ export default function Home() {
           </ul>
         </Slide>
       )}
+
+      {/* Fellowship after the service, before the invitation. */}
+      <Slide tone="ink" bare aria-labelledby="fellowship" className="overflow-hidden">
+        <div className="px-5 pb-6 pt-6 sm:px-10 lg:px-16">
+          <p className="t-label text-canvas/70">2026년 12월 13일 주일</p>
+          <h2 id="fellowship" className="t-title mt-2">
+            찬양 후, 함께 나누는 시간
+          </h2>
+        </div>
+        {/* eslint-disable-next-line @next/next/no-img-element */}
+        <img
+          src="/media/fellowship-20261213.jpg"
+          alt="커피와 선물이 놓인 긴 탁자 양쪽에 모여 웃고 있는 호산나찬양대 대원들"
+          width={1600}
+          height={1200}
+          loading="lazy"
+          className="min-h-0 w-full flex-1 object-cover object-[50%_35%]"
+        />
+      </Slide>
 
       {/* The invitation, over the choir washed in the stole's burgundy. */}
       <Slide
