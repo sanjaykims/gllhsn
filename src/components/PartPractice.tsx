@@ -150,7 +150,7 @@ export default function PartPractice({ song }: { song: PracticeSong }) {
       )}
       {song.note && <p className="mt-2 text-base">{song.note}</p>}
 
-      <p className="mt-6 text-lg font-medium" aria-live="polite">
+      <p className="mt-4 text-lg font-medium" aria-live="polite">
         {part
           ? `${PARTS.find((p) => p.key === part)?.label} 파트로 연습 중이에요`
           : "내 파트를 먼저 선택해 주세요"}
@@ -167,13 +167,13 @@ export default function PartPractice({ song }: { song: PracticeSong }) {
               disabled={!ready}
               aria-pressed={selected}
               onClick={() => choosePart(p.key)}
-              className={`min-h-16 rounded-md border-2 px-4 py-3 text-left transition-colors ${
+              className={`min-h-14 rounded-md border-2 px-4 py-2 text-left transition-colors ${
                 selected
                   ? "border-stole bg-stole font-bold text-canvas"
                   : "border-ink-2/50 bg-canvas hover:border-stole"
               } disabled:opacity-45`}
             >
-              <span className="block text-[22px] leading-tight">
+              <span className="block text-[20px] leading-tight">
                 {selected ? "✓ " : ""}
                 {p.label}
               </span>
@@ -195,7 +195,7 @@ export default function PartPractice({ song }: { song: PracticeSong }) {
         </button>
       )}
       {part && started && (
-        <div className="mt-5">
+        <div className="mt-4">
           <div className="aspect-video w-full overflow-hidden rounded-md bg-ink [&_iframe]:h-full [&_iframe]:w-full">
             <div ref={hostRef} className="h-full w-full" />
           </div>
