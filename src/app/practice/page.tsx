@@ -1,5 +1,4 @@
 import type { Metadata } from "next";
-import PageHeader from "@/components/PageHeader";
 import PracticeSongs from "@/components/PracticeSongs";
 
 export const metadata: Metadata = {
@@ -10,10 +9,7 @@ export const metadata: Metadata = {
 export default function PracticePage() {
   return (
     <>
-      <PageHeader
-        title="찬양연습"
-        description="내 파트를 먼저 선택하면 그 파트의 연습 영상이 나옵니다. 파트는 이 기기에 기억됩니다."
-      />
+      <h1 className="sr-only">찬양연습</h1>
       <PracticeSongs />
     </>
   );
