@@ -9,8 +9,8 @@
 - **PartPractice.tsx** (10 connections) — `src/components/PartPractice.tsx`
 - **practice.ts** (10 connections) — `src/data/practice.ts`
 - **practiceMessage.ts** (7 connections) — `src/lib/practiceMessage.ts`
-- **practice/page.tsx** (6 connections) — `src/app/practice/page.tsx`
 - **PARTS** (5 connections) — `src/data/practice.ts`
+- **practice/page.tsx** (4 connections) — `src/app/practice/page.tsx`
 - **PartPractice()** (4 connections) — `src/components/PartPractice.tsx`
 - **PracticeSongs()** (4 connections) — `src/components/PracticeSongs.tsx`
 - **PracticeSong** (4 connections) — `src/data/practice.ts`
@@ -32,8 +32,8 @@
 
 ## Relationships
 
-- [Notices](Notices.md) (6 shared connections)
 - [Scores library (Supabase)](Scores_library_Supabase.md) (6 shared connections)
+- [Notices](Notices.md) (4 shared connections)
 - [About & join pages](About_&_join_pages.md) (4 shared connections)
 - [Home page & weekly hymns](Home_page_&_weekly_hymns.md) (3 shared connections)
 
@@ -48,7 +48,7 @@
 
 ## Audit Trail
 
-- EXTRACTED: 60 (98%)
+- EXTRACTED: 58 (98%)
 - INFERRED: 1 (2%)
 - AMBIGUOUS: 0 (0%)
 

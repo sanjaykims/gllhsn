@@ -1,15 +1,15 @@
-# Graph Report - gllhsn  (2026-12-15)
+# Graph Report - gllhsn  (2026-12-16)
 
 ## Corpus Check
 - cluster-only mode — file stats not available
 
 ## Summary
-- 175 nodes · 318 edges · 13 communities (11 shown, 2 thin omitted)
+- 175 nodes · 316 edges · 13 communities (11 shown, 2 thin omitted)
 - Extraction: 97% EXTRACTED · 3% INFERRED · 0% AMBIGUOUS · INFERRED: 10 edges (avg confidence: 0.85)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `ce339428`
+- Built from commit: `8eab66fb`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -30,8 +30,8 @@
 1. `GoldenLight()` - 15 edges
 2. `Slide()` - 14 edges
 3. `site` - 11 edges
-4. `PageHeader()` - 10 edges
-5. `Hosanna Choir (호산나찬양대) — Galilee Church` - 10 edges
+4. `Hosanna Choir (호산나찬양대) — Galilee Church` - 10 edges
+5. `PageHeader()` - 9 edges
 6. `chunk()` - 9 edges
 7. `EmptyState()` - 7 edges
 8. `ScoresPage()` - 7 edges
@@ -100,7 +100,7 @@ Nodes (4): Notes, Part practice (찬양연습), Supabase setup, Weekly workflow
 _Questions this graph is uniquely positioned to answer:_
 
 - **Why does `Slide()` connect `About & join pages` to `PracticeSongs.tsx`, `Notices`, `Scores library (Supabase)`, `Home page & weekly hymns`?**
-  _High betweenness centrality (0.090) - this node is a cross-community bridge._
+  _High betweenness centrality (0.095) - this node is a cross-community bridge._
 - **Why does `site` connect `Site shell (layout, header, footer, tab bar, nav, site data)` to `About & join pages`, `Notices`, `Home page & weekly hymns`?**
   _High betweenness centrality (0.087) - this node is a cross-community bridge._
 - **Are the 6 inferred relationships involving `GoldenLight()` (e.g. with `onCancel()` and `onDown()`) actually correct?**
