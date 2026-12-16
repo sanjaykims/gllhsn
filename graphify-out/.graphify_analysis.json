@@ -5,11 +5,18 @@
       "src_app_about_page_aboutpage",
       "src_app_about_page_metadata",
       "src_app_about_page_row",
+      "src_app_error",
+      "src_app_error_error",
       "src_app_join_page",
       "src_app_join_page_contactrow",
       "src_app_join_page_joinpage",
       "src_app_join_page_metadata",
       "src_app_join_page_steps",
+      "src_app_not_found",
+      "src_app_not_found_notfound",
+      "src_components_slide",
+      "src_components_slide_slide",
+      "src_components_slide_tones",
       "src_data_members",
       "src_data_members_leader",
       "src_data_members_leadership",
@@ -37,40 +44,29 @@
       "src_data_site_site"
     ],
     "2": [
+      "src_app_admin_page",
+      "src_app_admin_page_adminpage",
+      "src_app_admin_page_adminpage_upload"
+    ],
+    "3": [
       "src_app_audio_page",
       "src_app_audio_page_audiopage",
       "src_app_audio_page_metadata",
-      "src_components_audioplaylist",
-      "src_components_audioplaylist_audioplaylist",
-      "src_components_audioplaylist_audioplaylist_pick",
-      "src_components_soundcloudplayer",
-      "src_components_soundcloudplayer_soundcloudembedsrc",
-      "src_components_soundcloudplayer_soundcloudplayer",
-      "src_data_audio",
-      "src_data_audio_audiotrack",
-      "src_data_audio_audiotracks"
-    ],
-    "3": [
-      "src_app_error",
-      "src_app_error_error",
       "src_app_gallery_page",
       "src_app_gallery_page_gallerypage",
       "src_app_gallery_page_metadata",
-      "src_app_not_found",
-      "src_app_not_found_notfound",
       "src_app_notices_page",
       "src_app_notices_page_metadata",
       "src_app_notices_page_noticespage",
       "src_app_videos_page",
       "src_app_videos_page_metadata",
       "src_app_videos_page_videospage",
+      "src_components_audioplaylist_audioplaylist",
+      "src_components_audioplaylist_audioplaylist_pick",
       "src_components_emptystate",
       "src_components_emptystate_emptystate",
       "src_components_pageheader",
       "src_components_pageheader_pageheader",
-      "src_components_slide",
-      "src_components_slide_slide",
-      "src_components_slide_tones",
       "src_data_gallery",
       "src_data_gallery_gallery",
       "src_data_gallery_galleryitem",
@@ -99,21 +95,28 @@
       "src_app_page",
       "src_app_page_delay",
       "src_app_page_home",
-      "src_components_choirfilm",
-      "src_components_choirfilm_choirfilm",
-      "src_components_choirfilm_choirfilm_toggle",
-      "src_components_choirfilm_motionallowed",
-      "src_components_choirfilm_subscribe",
+      "src_components_audioplayer",
+      "src_components_audioplayer_audioplayer",
+      "src_components_audioplaylist",
       "src_components_nextgathering",
       "src_components_nextgathering_nextgathering",
       "src_components_nextgathering_status",
       "src_components_sectionheading",
       "src_components_sectionheading_sectionheading",
+      "src_data_audio",
+      "src_data_audio_audiotrack",
+      "src_data_audio_audiotracks",
       "src_data_notices",
       "src_data_notices_notice",
-      "src_data_notices_notices"
+      "src_data_notices_notices",
+      "src_data_practice_currentpracticesong"
     ],
     "6": [
+      "src_components_choirfilm",
+      "src_components_choirfilm_choirfilm",
+      "src_components_choirfilm_choirfilm_toggle",
+      "src_components_choirfilm_motionallowed",
+      "src_components_choirfilm_subscribe",
       "src_components_goldenlight",
       "src_components_goldenlight_glowsprite",
       "src_components_goldenlight_goldenlight",
@@ -135,14 +138,46 @@
       "next_config",
       "next_config_nextconfig"
     ],
+    "8": [
+      "src_app_api_admin_upload_route",
+      "src_app_api_admin_upload_route_post"
+    ],
     "9": [
       "src_app_global_error",
       "src_app_global_error_globalerror"
     ],
+    "10": [
+      "src_app_practice_admin_page",
+      "src_app_practice_admin_page_practiceadminpage",
+      "src_app_practice_page",
+      "src_app_practice_page_metadata",
+      "src_app_practice_page_practicepage",
+      "src_components_partpractice",
+      "src_components_partpractice_controlbutton",
+      "src_components_partpractice_loadyoutubeapi",
+      "src_components_partpractice_partpractice",
+      "src_components_partpractice_partpractice_choosepart",
+      "src_components_partpractice_window",
+      "src_components_partpractice_ytplayer",
+      "src_components_practicesongs",
+      "src_components_practicesongs_pickcurrent",
+      "src_components_practicesongs_practicesongs",
+      "src_components_practicesongs_row",
+      "src_components_practicesongs_tosong",
+      "src_data_practice",
+      "src_data_practice_partkey",
+      "src_data_practice_parts",
+      "src_data_practice_practicesong",
+      "src_data_practice_practicesongs",
+      "src_lib_practicemessage",
+      "src_lib_practicemessage_parsepracticemessage",
+      "src_lib_practicemessage_practiceentrycode"
+    ],
     "11": [
       "docs_weekly_audio_upload",
-      "docs_weekly_audio_upload_1_add_the_track",
-      "docs_weekly_audio_upload_2_commit_and_deploy",
+      "docs_weekly_audio_upload_1_upload_the_mp3",
+      "docs_weekly_audio_upload_2_add_the_track_entry",
+      "docs_weekly_audio_upload_3_commit_and_deploy",
       "docs_weekly_audio_upload_3_if_the_new_track_does_not_appear",
       "docs_weekly_audio_upload_4_other_notes",
       "docs_weekly_audio_upload_adding_the_weekly_hymn_recording",
@@ -156,20 +191,31 @@
       "readme_getting_started",
       "readme_hosanna_choir_호산나찬양대_galilee_church",
       "readme_project_layout",
-      "readme_stack"
+      "readme_stack",
+      "readme_status_2026_12_15"
+    ],
+    "12": [
+      "docs_practice",
+      "docs_practice_notes",
+      "docs_practice_part_practice_찬양연습",
+      "docs_practice_supabase_setup",
+      "docs_practice_weekly_workflow"
     ]
   },
   "cohesion": {
-    "0": 0.17582417582417584,
+    "0": 0.13333333333333333,
     "1": 0.1895424836601307,
-    "2": 0.25757575757575757,
-    "3": 0.1349206349206349,
+    "2": 0.6666666666666666,
+    "3": 0.13538461538461538,
     "4": 0.2692307692307692,
-    "5": 0.19166666666666668,
-    "6": 0.175,
+    "5": 0.1830065359477124,
+    "6": 0.1380952380952381,
     "7": 1.0,
+    "8": 1.0,
     "9": 1.0,
-    "11": 0.11764705882352941
+    "10": 0.14,
+    "11": 0.10526315789473684,
+    "12": 0.4
   },
   "gods": [
     {
@@ -180,7 +226,7 @@
     {
       "id": "src_components_slide_slide",
       "label": "Slide()",
-      "degree": 12
+      "degree": 14
     },
     {
       "id": "src_data_site_site",
@@ -188,19 +234,24 @@
       "degree": 11
     },
     {
+      "id": "src_components_pageheader_pageheader",
+      "label": "PageHeader()",
+      "degree": 10
+    },
+    {
+      "id": "readme_hosanna_choir_호산나찬양대_galilee_church",
+      "label": "Hosanna Choir (호산나찬양대) — Galilee Church",
+      "degree": 10
+    },
+    {
       "id": "src_lib_chunk_chunk",
       "label": "chunk()",
       "degree": 9
     },
     {
-      "id": "readme_hosanna_choir_호산나찬양대_galilee_church",
-      "label": "Hosanna Choir (호산나찬양대) — Galilee Church",
-      "degree": 9
-    },
-    {
-      "id": "src_components_pageheader_pageheader",
-      "label": "PageHeader()",
-      "degree": 8
+      "id": "src_components_emptystate_emptystate",
+      "label": "EmptyState()",
+      "degree": 7
     },
     {
       "id": "src_app_scores_page_scorespage",
@@ -208,33 +259,17 @@
       "degree": 7
     },
     {
-      "id": "src_components_emptystate_emptystate",
-      "label": "EmptyState()",
+      "id": "docs_weekly_audio_upload_adding_the_weekly_hymn_recording",
+      "label": "Adding the weekly hymn recording",
       "degree": 6
     },
     {
       "id": "src_components_choirfilm_choirfilm",
       "label": "ChoirFilm()",
       "degree": 5
-    },
-    {
-      "id": "docs_weekly_audio_upload_adding_the_weekly_hymn_recording",
-      "label": "Adding the weekly hymn recording",
-      "degree": 5
     }
   ],
   "surprises": [
-    {
-      "source": "AudioPlaylist()",
-      "target": "chunk()",
-      "source_files": [
-        "src/components/AudioPlaylist.tsx",
-        "src/lib/chunk.ts"
-      ],
-      "confidence": "EXTRACTED",
-      "relation": "calls",
-      "why": "bridges separate communities"
-    },
     {
       "source": "GalleryPage()",
       "target": "chunk()",
@@ -267,23 +302,40 @@
       "confidence": "EXTRACTED",
       "relation": "calls",
       "why": "bridges separate communities"
+    },
+    {
+      "source": "PracticeAdminPage()",
+      "target": "parsePracticeMessage()",
+      "source_files": [
+        "src/app/practice/admin/page.tsx",
+        "src/lib/practiceMessage.ts"
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "calls",
+      "why": "cross-file semantic connection"
+    },
+    {
+      "source": "AudioPlaylist()",
+      "target": "chunk()",
+      "source_files": [
+        "src/components/AudioPlaylist.tsx",
+        "src/lib/chunk.ts"
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "calls",
+      "why": "cross-file semantic connection"
     }
   ],
   "questions": [
     {
       "type": "bridge_node",
-      "question": "Why does `GoldenLight()` connect `Grace light effect (home film)` to `Home page & weekly hymns`?",
-      "why": "High betweenness centrality (0.140) - this node is a cross-community bridge."
+      "question": "Why does `Slide()` connect `About & join pages` to `PracticeSongs.tsx`, `Notices`, `Scores library (Supabase)`, `Home page & weekly hymns`?",
+      "why": "High betweenness centrality (0.090) - this node is a cross-community bridge."
     },
     {
       "type": "bridge_node",
-      "question": "Why does `site` connect `Site shell (layout, header, footer, tab bar, nav, site data)` to `About & join pages`, `Weekly hymns page (audio)`, `Notices`, `Home page & weekly hymns`?",
-      "why": "High betweenness centrality (0.118) - this node is a cross-community bridge."
-    },
-    {
-      "type": "bridge_node",
-      "question": "Why does `Slide()` connect `Notices` to `About & join pages`, `Weekly hymns page (audio)`, `Scores library (Supabase)`, `Home page & weekly hymns`?",
-      "why": "High betweenness centrality (0.094) - this node is a cross-community bridge."
+      "question": "Why does `site` connect `Site shell (layout, header, footer, tab bar, nav, site data)` to `About & join pages`, `Notices`, `Home page & weekly hymns`?",
+      "why": "High betweenness centrality (0.087) - this node is a cross-community bridge."
     },
     {
       "type": "verify_inferred",
@@ -293,17 +345,22 @@
     {
       "type": "isolated_nodes",
       "question": "What connects `Leader`, `Part`, `NavItem` to the rest of the system?",
-      "why": "32 weakly-connected nodes found - possible documentation gaps or missing edges."
+      "why": "41 weakly-connected nodes found - possible documentation gaps or missing edges."
+    },
+    {
+      "type": "low_cohesion",
+      "question": "Should `About & join pages` be split into smaller, more focused modules?",
+      "why": "Cohesion score 0.13333333333333333 - nodes in this community are weakly interconnected."
     },
     {
       "type": "low_cohesion",
       "question": "Should `Notices` be split into smaller, more focused modules?",
-      "why": "Cohesion score 0.1349206349206349 - nodes in this community are weakly interconnected."
+      "why": "Cohesion score 0.13538461538461538 - nodes in this community are weakly interconnected."
     },
     {
       "type": "low_cohesion",
-      "question": "Should `Docs: weekly upload guide` be split into smaller, more focused modules?",
-      "why": "Cohesion score 0.11764705882352941 - nodes in this community are weakly interconnected."
+      "question": "Should `Choir film (home hero)` be split into smaller, more focused modules?",
+      "why": "Cohesion score 0.1380952380952381 - nodes in this community are weakly interconnected."
     }
   ]
 }

@@ -43,17 +43,69 @@
       "source_location": "L1"
     },
     {
-      "id": "src_data_audio_audiotrack",
-      "label": "AudioTrack",
+      "id": "src_components_partpractice_window",
+      "label": "Window",
       "_callable": true,
       "_callable_class": true,
       "_origin": "ast",
-      "community": 2,
-      "community_name": "Weekly hymns page (audio)",
+      "community": 10,
+      "community_name": "PracticeSongs.tsx",
       "file_type": "code",
-      "norm_label": "audiotrack",
-      "source_file": "src/data/audio.ts",
-      "source_location": "L3"
+      "norm_label": "window",
+      "source_file": "src/components/PartPractice.tsx",
+      "source_location": "L7"
+    },
+    {
+      "id": "src_components_partpractice_ytplayer",
+      "label": "YTPlayer",
+      "_callable": true,
+      "_callable_class": true,
+      "_origin": "ast",
+      "community": 10,
+      "community_name": "PracticeSongs.tsx",
+      "file_type": "code",
+      "norm_label": "ytplayer",
+      "source_file": "src/components/PartPractice.tsx",
+      "source_location": "L18"
+    },
+    {
+      "id": "src_components_practicesongs_row",
+      "label": "Row",
+      "_callable": true,
+      "_callable_class": true,
+      "_origin": "ast",
+      "community": 10,
+      "community_name": "PracticeSongs.tsx",
+      "file_type": "code",
+      "norm_label": "row",
+      "source_file": "src/components/PracticeSongs.tsx",
+      "source_location": "L13"
+    },
+    {
+      "id": "src_data_practice_partkey",
+      "label": "PartKey",
+      "_callable": true,
+      "_callable_class": true,
+      "_origin": "ast",
+      "community": 10,
+      "community_name": "PracticeSongs.tsx",
+      "file_type": "code",
+      "norm_label": "partkey",
+      "source_file": "src/data/practice.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "src_data_practice_practicesong",
+      "label": "PracticeSong",
+      "_callable": true,
+      "_callable_class": true,
+      "_origin": "ast",
+      "community": 10,
+      "community_name": "PracticeSongs.tsx",
+      "file_type": "code",
+      "norm_label": "practicesong",
+      "source_file": "src/data/practice.ts",
+      "source_location": "L10"
     },
     {
       "id": "src_data_gallery_galleryitem",
@@ -95,6 +147,19 @@
       "source_location": "L10"
     },
     {
+      "id": "src_data_audio_audiotrack",
+      "label": "AudioTrack",
+      "_callable": true,
+      "_callable_class": true,
+      "_origin": "ast",
+      "community": 5,
+      "community_name": "Home page & weekly hymns",
+      "file_type": "code",
+      "norm_label": "audiotrack",
+      "source_file": "src/data/audio.ts",
+      "source_location": "L4"
+    },
+    {
       "id": "src_data_notices_notice",
       "label": "Notice",
       "_callable": true,
@@ -114,7 +179,7 @@
       "_callable_class": true,
       "_origin": "ast",
       "community": 6,
-      "community_name": "Grace light effect (home film)",
+      "community_name": "Choir film (home hero)",
       "file_type": "code",
       "norm_label": "ripple",
       "source_file": "src/components/GoldenLight.tsx",
@@ -145,6 +210,18 @@
       "source_location": "L11"
     },
     {
+      "id": "src_app_error_error",
+      "label": "Error()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 0,
+      "community_name": "About & join pages",
+      "file_type": "code",
+      "norm_label": "error()",
+      "source_file": "src/app/error.tsx",
+      "source_location": "L5"
+    },
+    {
       "id": "src_app_join_page_contactrow",
       "label": "ContactRow()",
       "_callable": true,
@@ -167,6 +244,30 @@
       "norm_label": "joinpage()",
       "source_file": "src/app/join/page.tsx",
       "source_location": "L30"
+    },
+    {
+      "id": "src_app_not_found_notfound",
+      "label": "NotFound()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 0,
+      "community_name": "About & join pages",
+      "file_type": "code",
+      "norm_label": "notfound()",
+      "source_file": "src/app/not-found.tsx",
+      "source_location": "L4"
+    },
+    {
+      "id": "src_components_slide_slide",
+      "label": "Slide()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 0,
+      "community_name": "About & join pages",
+      "file_type": "code",
+      "norm_label": "slide()",
+      "source_file": "src/components/Slide.tsx",
+      "source_location": "L15"
     },
     {
       "id": "src_app_layout_rootlayout",
@@ -229,76 +330,172 @@
       "source_location": "L53"
     },
     {
+      "id": "src_app_practice_admin_page_practiceadminpage",
+      "label": "PracticeAdminPage()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 10,
+      "community_name": "PracticeSongs.tsx",
+      "file_type": "code",
+      "norm_label": "practiceadminpage()",
+      "source_file": "src/app/practice/admin/page.tsx",
+      "source_location": "L15"
+    },
+    {
+      "id": "src_app_practice_page_practicepage",
+      "label": "PracticePage()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 10,
+      "community_name": "PracticeSongs.tsx",
+      "file_type": "code",
+      "norm_label": "practicepage()",
+      "source_file": "src/app/practice/page.tsx",
+      "source_location": "L10"
+    },
+    {
+      "id": "src_components_partpractice_controlbutton",
+      "label": "ControlButton()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 10,
+      "community_name": "PracticeSongs.tsx",
+      "file_type": "code",
+      "norm_label": "controlbutton()",
+      "source_file": "src/components/PartPractice.tsx",
+      "source_location": "L295"
+    },
+    {
+      "id": "src_components_partpractice_loadyoutubeapi",
+      "label": "loadYouTubeApi()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 10,
+      "community_name": "PracticeSongs.tsx",
+      "file_type": "code",
+      "norm_label": "loadyoutubeapi()",
+      "source_file": "src/components/PartPractice.tsx",
+      "source_location": "L32"
+    },
+    {
+      "id": "src_components_partpractice_partpractice",
+      "label": "PartPractice()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 10,
+      "community_name": "PracticeSongs.tsx",
+      "file_type": "code",
+      "norm_label": "partpractice()",
+      "source_file": "src/components/PartPractice.tsx",
+      "source_location": "L49"
+    },
+    {
+      "id": "src_components_partpractice_partpractice_choosepart",
+      "label": "choosePart()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 10,
+      "community_name": "PracticeSongs.tsx",
+      "file_type": "code",
+      "norm_label": "choosepart()",
+      "source_file": "src/components/PartPractice.tsx",
+      "source_location": "L107"
+    },
+    {
+      "id": "src_components_practicesongs_pickcurrent",
+      "label": "pickCurrent()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 10,
+      "community_name": "PracticeSongs.tsx",
+      "file_type": "code",
+      "norm_label": "pickcurrent()",
+      "source_file": "src/components/PracticeSongs.tsx",
+      "source_location": "L41"
+    },
+    {
+      "id": "src_components_practicesongs_practicesongs",
+      "label": "PracticeSongs()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 10,
+      "community_name": "PracticeSongs.tsx",
+      "file_type": "code",
+      "norm_label": "practicesongs()",
+      "source_file": "src/components/PracticeSongs.tsx",
+      "source_location": "L56"
+    },
+    {
+      "id": "src_components_practicesongs_tosong",
+      "label": "toSong()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 10,
+      "community_name": "PracticeSongs.tsx",
+      "file_type": "code",
+      "norm_label": "tosong()",
+      "source_file": "src/components/PracticeSongs.tsx",
+      "source_location": "L25"
+    },
+    {
+      "id": "src_lib_practicemessage_parsepracticemessage",
+      "label": "parsePracticeMessage()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 10,
+      "community_name": "PracticeSongs.tsx",
+      "file_type": "code",
+      "norm_label": "parsepracticemessage()",
+      "source_file": "src/lib/practiceMessage.ts",
+      "source_location": "L13"
+    },
+    {
+      "id": "src_lib_practicemessage_practiceentrycode",
+      "label": "practiceEntryCode()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 10,
+      "community_name": "PracticeSongs.tsx",
+      "file_type": "code",
+      "norm_label": "practiceentrycode()",
+      "source_file": "src/lib/practiceMessage.ts",
+      "source_location": "L50"
+    },
+    {
+      "id": "src_app_admin_page_adminpage",
+      "label": "AdminPage()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 2,
+      "community_name": "AdminPage",
+      "file_type": "code",
+      "norm_label": "adminpage()",
+      "source_file": "src/app/admin/page.tsx",
+      "source_location": "L11"
+    },
+    {
+      "id": "src_app_admin_page_adminpage_upload",
+      "label": "upload()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 2,
+      "community_name": "AdminPage",
+      "file_type": "code",
+      "norm_label": "upload()",
+      "source_file": "src/app/admin/page.tsx",
+      "source_location": "L16"
+    },
+    {
       "id": "src_app_audio_page_audiopage",
       "label": "AudioPage()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 2,
-      "community_name": "Weekly hymns page (audio)",
-      "file_type": "code",
-      "norm_label": "audiopage()",
-      "source_file": "src/app/audio/page.tsx",
-      "source_location": "L12"
-    },
-    {
-      "id": "src_components_audioplaylist_audioplaylist",
-      "label": "AudioPlaylist()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 2,
-      "community_name": "Weekly hymns page (audio)",
-      "file_type": "code",
-      "norm_label": "audioplaylist()",
-      "source_file": "src/components/AudioPlaylist.tsx",
-      "source_location": "L14"
-    },
-    {
-      "id": "src_components_audioplaylist_audioplaylist_pick",
-      "label": "pick()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 2,
-      "community_name": "Weekly hymns page (audio)",
-      "file_type": "code",
-      "norm_label": "pick()",
-      "source_file": "src/components/AudioPlaylist.tsx",
-      "source_location": "L23"
-    },
-    {
-      "id": "src_components_soundcloudplayer_soundcloudembedsrc",
-      "label": "soundcloudEmbedSrc()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 2,
-      "community_name": "Weekly hymns page (audio)",
-      "file_type": "code",
-      "norm_label": "soundcloudembedsrc()",
-      "source_file": "src/components/SoundCloudPlayer.tsx",
-      "source_location": "L1"
-    },
-    {
-      "id": "src_components_soundcloudplayer_soundcloudplayer",
-      "label": "SoundCloudPlayer()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 2,
-      "community_name": "Weekly hymns page (audio)",
-      "file_type": "code",
-      "norm_label": "soundcloudplayer()",
-      "source_file": "src/components/SoundCloudPlayer.tsx",
-      "source_location": "L14"
-    },
-    {
-      "id": "src_app_error_error",
-      "label": "Error()",
       "_callable": true,
       "_origin": "ast",
       "community": 3,
       "community_name": "Notices",
       "file_type": "code",
-      "norm_label": "error()",
-      "source_file": "src/app/error.tsx",
-      "source_location": "L5"
+      "norm_label": "audiopage()",
+      "source_file": "src/app/audio/page.tsx",
+      "source_location": "L12"
     },
     {
       "id": "src_app_gallery_page_gallerypage",
@@ -311,18 +508,6 @@
       "norm_label": "gallerypage()",
       "source_file": "src/app/gallery/page.tsx",
       "source_location": "L15"
-    },
-    {
-      "id": "src_app_not_found_notfound",
-      "label": "NotFound()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 3,
-      "community_name": "Notices",
-      "file_type": "code",
-      "norm_label": "notfound()",
-      "source_file": "src/app/not-found.tsx",
-      "source_location": "L4"
     },
     {
       "id": "src_app_notices_page_noticespage",
@@ -349,6 +534,30 @@
       "source_location": "L13"
     },
     {
+      "id": "src_components_audioplaylist_audioplaylist",
+      "label": "AudioPlaylist()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 3,
+      "community_name": "Notices",
+      "file_type": "code",
+      "norm_label": "audioplaylist()",
+      "source_file": "src/components/AudioPlaylist.tsx",
+      "source_location": "L14"
+    },
+    {
+      "id": "src_components_audioplaylist_audioplaylist_pick",
+      "label": "pick()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 3,
+      "community_name": "Notices",
+      "file_type": "code",
+      "norm_label": "pick()",
+      "source_file": "src/components/AudioPlaylist.tsx",
+      "source_location": "L23"
+    },
+    {
       "id": "src_components_emptystate_emptystate",
       "label": "EmptyState()",
       "_callable": true,
@@ -371,18 +580,6 @@
       "norm_label": "pageheader()",
       "source_file": "src/components/PageHeader.tsx",
       "source_location": "L4"
-    },
-    {
-      "id": "src_components_slide_slide",
-      "label": "Slide()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 3,
-      "community_name": "Notices",
-      "file_type": "code",
-      "norm_label": "slide()",
-      "source_file": "src/components/Slide.tsx",
-      "source_location": "L15"
     },
     {
       "id": "src_lib_chunk_chunk",
@@ -490,7 +687,7 @@
       "file_type": "code",
       "norm_label": "delay()",
       "source_file": "src/app/page.tsx",
-      "source_location": "L12"
+      "source_location": "L13"
     },
     {
       "id": "src_app_page_home",
@@ -502,55 +699,19 @@
       "file_type": "code",
       "norm_label": "home()",
       "source_file": "src/app/page.tsx",
-      "source_location": "L20"
+      "source_location": "L21"
     },
     {
-      "id": "src_components_choirfilm_choirfilm",
-      "label": "ChoirFilm()",
+      "id": "src_components_audioplayer_audioplayer",
+      "label": "AudioPlayer()",
       "_callable": true,
       "_origin": "ast",
       "community": 5,
       "community_name": "Home page & weekly hymns",
       "file_type": "code",
-      "norm_label": "choirfilm()",
-      "source_file": "src/components/ChoirFilm.tsx",
-      "source_location": "L26"
-    },
-    {
-      "id": "src_components_choirfilm_choirfilm_toggle",
-      "label": "toggle()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 5,
-      "community_name": "Home page & weekly hymns",
-      "file_type": "code",
-      "norm_label": "toggle()",
-      "source_file": "src/components/ChoirFilm.tsx",
-      "source_location": "L32"
-    },
-    {
-      "id": "src_components_choirfilm_motionallowed",
-      "label": "motionAllowed()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 5,
-      "community_name": "Home page & weekly hymns",
-      "file_type": "code",
-      "norm_label": "motionallowed()",
-      "source_file": "src/components/ChoirFilm.tsx",
-      "source_location": "L14"
-    },
-    {
-      "id": "src_components_choirfilm_subscribe",
-      "label": "subscribe()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 5,
-      "community_name": "Home page & weekly hymns",
-      "file_type": "code",
-      "norm_label": "subscribe()",
-      "source_file": "src/components/ChoirFilm.tsx",
-      "source_location": "L8"
+      "norm_label": "audioplayer()",
+      "source_file": "src/components/AudioPlayer.tsx",
+      "source_location": "L10"
     },
     {
       "id": "src_components_nextgathering_nextgathering",
@@ -589,12 +750,72 @@
       "source_location": "L4"
     },
     {
+      "id": "src_data_practice_currentpracticesong",
+      "label": "currentPracticeSong()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 5,
+      "community_name": "Home page & weekly hymns",
+      "file_type": "code",
+      "norm_label": "currentpracticesong()",
+      "source_file": "src/data/practice.ts",
+      "source_location": "L42"
+    },
+    {
+      "id": "src_components_choirfilm_choirfilm",
+      "label": "ChoirFilm()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 6,
+      "community_name": "Choir film (home hero)",
+      "file_type": "code",
+      "norm_label": "choirfilm()",
+      "source_file": "src/components/ChoirFilm.tsx",
+      "source_location": "L26"
+    },
+    {
+      "id": "src_components_choirfilm_choirfilm_toggle",
+      "label": "toggle()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 6,
+      "community_name": "Choir film (home hero)",
+      "file_type": "code",
+      "norm_label": "toggle()",
+      "source_file": "src/components/ChoirFilm.tsx",
+      "source_location": "L32"
+    },
+    {
+      "id": "src_components_choirfilm_motionallowed",
+      "label": "motionAllowed()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 6,
+      "community_name": "Choir film (home hero)",
+      "file_type": "code",
+      "norm_label": "motionallowed()",
+      "source_file": "src/components/ChoirFilm.tsx",
+      "source_location": "L14"
+    },
+    {
+      "id": "src_components_choirfilm_subscribe",
+      "label": "subscribe()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 6,
+      "community_name": "Choir film (home hero)",
+      "file_type": "code",
+      "norm_label": "subscribe()",
+      "source_file": "src/components/ChoirFilm.tsx",
+      "source_location": "L8"
+    },
+    {
       "id": "src_components_goldenlight_glowsprite",
       "label": "glowSprite()",
       "_callable": true,
       "_origin": "ast",
       "community": 6,
-      "community_name": "Grace light effect (home film)",
+      "community_name": "Choir film (home hero)",
       "file_type": "code",
       "norm_label": "glowsprite()",
       "source_file": "src/components/GoldenLight.tsx",
@@ -606,7 +827,7 @@
       "_callable": true,
       "_origin": "ast",
       "community": 6,
-      "community_name": "Grace light effect (home film)",
+      "community_name": "Choir film (home hero)",
       "file_type": "code",
       "norm_label": "goldenlight()",
       "source_file": "src/components/GoldenLight.tsx",
@@ -618,7 +839,7 @@
       "_callable": true,
       "_origin": "ast",
       "community": 6,
-      "community_name": "Grace light effect (home film)",
+      "community_name": "Choir film (home hero)",
       "file_type": "code",
       "norm_label": "facedim()",
       "source_file": "src/components/GoldenLight.tsx",
@@ -630,7 +851,7 @@
       "_callable": true,
       "_origin": "ast",
       "community": 6,
-      "community_name": "Grace light effect (home film)",
+      "community_name": "Choir film (home hero)",
       "file_type": "code",
       "norm_label": "frame()",
       "source_file": "src/components/GoldenLight.tsx",
@@ -642,7 +863,7 @@
       "_callable": true,
       "_origin": "ast",
       "community": 6,
-      "community_name": "Grace light effect (home film)",
+      "community_name": "Choir film (home hero)",
       "file_type": "code",
       "norm_label": "local()",
       "source_file": "src/components/GoldenLight.tsx",
@@ -654,7 +875,7 @@
       "_callable": true,
       "_origin": "ast",
       "community": 6,
-      "community_name": "Grace light effect (home film)",
+      "community_name": "Choir film (home hero)",
       "file_type": "code",
       "norm_label": "oncancel()",
       "source_file": "src/components/GoldenLight.tsx",
@@ -666,7 +887,7 @@
       "_callable": true,
       "_origin": "ast",
       "community": 6,
-      "community_name": "Grace light effect (home film)",
+      "community_name": "Choir film (home hero)",
       "file_type": "code",
       "norm_label": "ondown()",
       "source_file": "src/components/GoldenLight.tsx",
@@ -678,7 +899,7 @@
       "_callable": true,
       "_origin": "ast",
       "community": 6,
-      "community_name": "Grace light effect (home film)",
+      "community_name": "Choir film (home hero)",
       "file_type": "code",
       "norm_label": "onleave()",
       "source_file": "src/components/GoldenLight.tsx",
@@ -690,7 +911,7 @@
       "_callable": true,
       "_origin": "ast",
       "community": 6,
-      "community_name": "Grace light effect (home film)",
+      "community_name": "Choir film (home hero)",
       "file_type": "code",
       "norm_label": "onmove()",
       "source_file": "src/components/GoldenLight.tsx",
@@ -702,7 +923,7 @@
       "_callable": true,
       "_origin": "ast",
       "community": 6,
-      "community_name": "Grace light effect (home film)",
+      "community_name": "Choir film (home hero)",
       "file_type": "code",
       "norm_label": "onup()",
       "source_file": "src/components/GoldenLight.tsx",
@@ -714,7 +935,7 @@
       "_callable": true,
       "_origin": "ast",
       "community": 6,
-      "community_name": "Grace light effect (home film)",
+      "community_name": "Choir film (home hero)",
       "file_type": "code",
       "norm_label": "resize()",
       "source_file": "src/components/GoldenLight.tsx",
@@ -726,7 +947,7 @@
       "_callable": true,
       "_origin": "ast",
       "community": 6,
-      "community_name": "Grace light effect (home film)",
+      "community_name": "Choir film (home hero)",
       "file_type": "code",
       "norm_label": "start()",
       "source_file": "src/components/GoldenLight.tsx",
@@ -738,7 +959,7 @@
       "_callable": true,
       "_origin": "ast",
       "community": 6,
-      "community_name": "Grace light effect (home film)",
+      "community_name": "Choir film (home hero)",
       "file_type": "code",
       "norm_label": "stop()",
       "source_file": "src/components/GoldenLight.tsx",
@@ -750,11 +971,23 @@
       "_callable": true,
       "_origin": "ast",
       "community": 6,
-      "community_name": "Grace light effect (home film)",
+      "community_name": "Choir film (home hero)",
       "file_type": "code",
       "norm_label": "raysprite()",
       "source_file": "src/components/GoldenLight.tsx",
       "source_location": "L44"
+    },
+    {
+      "id": "src_app_api_admin_upload_route_post",
+      "label": "POST()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 8,
+      "community_name": "route.ts",
+      "file_type": "code",
+      "norm_label": "post()",
+      "source_file": "src/app/api/admin/upload/route.ts",
+      "source_location": "L10"
     },
     {
       "id": "src_app_global_error_globalerror",
@@ -791,6 +1024,17 @@
       "source_location": "L7"
     },
     {
+      "id": "src_app_error",
+      "label": "error.tsx",
+      "_origin": "ast",
+      "community": 0,
+      "community_name": "About & join pages",
+      "file_type": "code",
+      "norm_label": "error.tsx",
+      "source_file": "src/app/error.tsx",
+      "source_location": "L1"
+    },
+    {
       "id": "src_app_join_page",
       "label": "join/page.tsx",
       "_origin": "ast",
@@ -822,6 +1066,39 @@
       "norm_label": "steps",
       "source_file": "src/app/join/page.tsx",
       "source_location": "L11"
+    },
+    {
+      "id": "src_app_not_found",
+      "label": "not-found.tsx",
+      "_origin": "ast",
+      "community": 0,
+      "community_name": "About & join pages",
+      "file_type": "code",
+      "norm_label": "not-found.tsx",
+      "source_file": "src/app/not-found.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "src_components_slide",
+      "label": "Slide.tsx",
+      "_origin": "ast",
+      "community": 0,
+      "community_name": "About & join pages",
+      "file_type": "code",
+      "norm_label": "slide.tsx",
+      "source_file": "src/components/Slide.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "src_components_slide_tones",
+      "label": "tones",
+      "_origin": "ast",
+      "community": 0,
+      "community_name": "About & join pages",
+      "file_type": "code",
+      "norm_label": "tones",
+      "source_file": "src/components/Slide.tsx",
+      "source_location": "L8"
     },
     {
       "id": "src_data_members",
@@ -989,6 +1266,105 @@
       "source_location": "L2"
     },
     {
+      "id": "src_app_practice_admin_page",
+      "label": "practice/admin/page.tsx",
+      "_origin": "ast",
+      "community": 10,
+      "community_name": "PracticeSongs.tsx",
+      "file_type": "code",
+      "norm_label": "practice/admin/page.tsx",
+      "source_file": "src/app/practice/admin/page.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "src_app_practice_page",
+      "label": "practice/page.tsx",
+      "_origin": "ast",
+      "community": 10,
+      "community_name": "PracticeSongs.tsx",
+      "file_type": "code",
+      "norm_label": "practice/page.tsx",
+      "source_file": "src/app/practice/page.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "src_app_practice_page_metadata",
+      "label": "metadata",
+      "_origin": "ast",
+      "community": 10,
+      "community_name": "PracticeSongs.tsx",
+      "file_type": "code",
+      "norm_label": "metadata",
+      "source_file": "src/app/practice/page.tsx",
+      "source_location": "L5"
+    },
+    {
+      "id": "src_components_partpractice",
+      "label": "PartPractice.tsx",
+      "_origin": "ast",
+      "community": 10,
+      "community_name": "PracticeSongs.tsx",
+      "file_type": "code",
+      "norm_label": "partpractice.tsx",
+      "source_file": "src/components/PartPractice.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "src_components_practicesongs",
+      "label": "PracticeSongs.tsx",
+      "_origin": "ast",
+      "community": 10,
+      "community_name": "PracticeSongs.tsx",
+      "file_type": "code",
+      "norm_label": "practicesongs.tsx",
+      "source_file": "src/components/PracticeSongs.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "src_data_practice",
+      "label": "practice.ts",
+      "_origin": "ast",
+      "community": 10,
+      "community_name": "PracticeSongs.tsx",
+      "file_type": "code",
+      "norm_label": "practice.ts",
+      "source_file": "src/data/practice.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "src_data_practice_parts",
+      "label": "PARTS",
+      "_origin": "ast",
+      "community": 10,
+      "community_name": "PracticeSongs.tsx",
+      "file_type": "code",
+      "norm_label": "parts",
+      "source_file": "src/data/practice.ts",
+      "source_location": "L3"
+    },
+    {
+      "id": "src_data_practice_practicesongs",
+      "label": "practiceSongs",
+      "_origin": "ast",
+      "community": 10,
+      "community_name": "PracticeSongs.tsx",
+      "file_type": "code",
+      "norm_label": "practicesongs",
+      "source_file": "src/data/practice.ts",
+      "source_location": "L27"
+    },
+    {
+      "id": "src_lib_practicemessage",
+      "label": "practiceMessage.ts",
+      "_origin": "ast",
+      "community": 10,
+      "community_name": "PracticeSongs.tsx",
+      "file_type": "code",
+      "norm_label": "practicemessage.ts",
+      "source_file": "src/lib/practiceMessage.ts",
+      "source_location": "L1"
+    },
+    {
       "id": "docs_weekly_audio_upload",
       "label": "weekly-audio-upload.md",
       "_origin": "ast",
@@ -1001,28 +1377,40 @@
       "source_location": "L1"
     },
     {
-      "id": "docs_weekly_audio_upload_1_add_the_track",
-      "label": "1. Add the track",
+      "id": "docs_weekly_audio_upload_1_upload_the_mp3",
+      "label": "1. Upload the MP3",
       "_origin": "ast",
       "community": 11,
       "community_name": "Docs: weekly upload guide",
       "file_type": "document",
       "node_kind": "heading",
-      "norm_label": "1. add the track",
+      "norm_label": "1. upload the mp3",
       "source_file": "docs/weekly-audio-upload.md",
-      "source_location": "L6"
+      "source_location": "L7"
     },
     {
-      "id": "docs_weekly_audio_upload_2_commit_and_deploy",
-      "label": "2. Commit and deploy",
+      "id": "docs_weekly_audio_upload_2_add_the_track_entry",
+      "label": "2. Add the track entry",
       "_origin": "ast",
       "community": 11,
       "community_name": "Docs: weekly upload guide",
       "file_type": "document",
       "node_kind": "heading",
-      "norm_label": "2. commit and deploy",
+      "norm_label": "2. add the track entry",
       "source_file": "docs/weekly-audio-upload.md",
-      "source_location": "L31"
+      "source_location": "L14"
+    },
+    {
+      "id": "docs_weekly_audio_upload_3_commit_and_deploy",
+      "label": "3. Commit and deploy",
+      "_origin": "ast",
+      "community": 11,
+      "community_name": "Docs: weekly upload guide",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "3. commit and deploy",
+      "source_file": "docs/weekly-audio-upload.md",
+      "source_location": "L24"
     },
     {
       "id": "docs_weekly_audio_upload_3_if_the_new_track_does_not_appear",
@@ -1034,7 +1422,7 @@
       "node_kind": "heading",
       "norm_label": "3. if the new track does not appear",
       "source_file": "docs/weekly-audio-upload.md",
-      "source_location": "L38"
+      "source_location": "L32"
     },
     {
       "id": "docs_weekly_audio_upload_4_other_notes",
@@ -1046,7 +1434,7 @@
       "node_kind": "heading",
       "norm_label": "4. other notes",
       "source_file": "docs/weekly-audio-upload.md",
-      "source_location": "L66"
+      "source_location": "L60"
     },
     {
       "id": "docs_weekly_audio_upload_adding_the_weekly_hymn_recording",
@@ -1070,7 +1458,7 @@
       "node_kind": "heading",
       "norm_label": "missing supabase variables (history)",
       "source_file": "docs/weekly-audio-upload.md",
-      "source_location": "L48"
+      "source_location": "L42"
     },
     {
       "id": "readme",
@@ -1094,7 +1482,7 @@
       "node_kind": "heading",
       "norm_label": "code graph and ai agents",
       "source_file": "README.md",
-      "source_location": "L174"
+      "source_location": "L197"
     },
     {
       "id": "readme_deploying",
@@ -1106,7 +1494,7 @@
       "node_kind": "heading",
       "norm_label": "deploying",
       "source_file": "README.md",
-      "source_location": "L168"
+      "source_location": "L191"
     },
     {
       "id": "readme_design",
@@ -1118,7 +1506,7 @@
       "node_kind": "heading",
       "norm_label": "design",
       "source_file": "README.md",
-      "source_location": "L102"
+      "source_location": "L125"
     },
     {
       "id": "readme_editing_content",
@@ -1130,7 +1518,7 @@
       "node_kind": "heading",
       "norm_label": "editing content",
       "source_file": "README.md",
-      "source_location": "L71"
+      "source_location": "L94"
     },
     {
       "id": "readme_environment_variables",
@@ -1142,7 +1530,7 @@
       "node_kind": "heading",
       "norm_label": "environment variables",
       "source_file": "README.md",
-      "source_location": "L59"
+      "source_location": "L77"
     },
     {
       "id": "readme_getting_started",
@@ -1154,7 +1542,7 @@
       "node_kind": "heading",
       "norm_label": "getting started",
       "source_file": "README.md",
-      "source_location": "L39"
+      "source_location": "L57"
     },
     {
       "id": "readme_hosanna_choir_\ud638\uc0b0\ub098\ucc2c\uc591\ub300_galilee_church",
@@ -1178,7 +1566,7 @@
       "node_kind": "heading",
       "norm_label": "project layout",
       "source_file": "README.md",
-      "source_location": "L88"
+      "source_location": "L111"
     },
     {
       "id": "readme_stack",
@@ -1190,14 +1578,97 @@
       "node_kind": "heading",
       "norm_label": "stack",
       "source_file": "README.md",
+      "source_location": "L46"
+    },
+    {
+      "id": "readme_status_2026_12_15",
+      "label": "Status (2026-12-15)",
+      "_origin": "ast",
+      "community": 11,
+      "community_name": "Docs: weekly upload guide",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "status (2026-12-15)",
+      "source_file": "README.md",
       "source_location": "L28"
+    },
+    {
+      "id": "docs_practice",
+      "label": "practice.md",
+      "_origin": "ast",
+      "community": 12,
+      "community_name": "Part practice (\ucc2c\uc591\uc5f0\uc2b5)",
+      "file_type": "document",
+      "node_kind": "page",
+      "norm_label": "practice.md",
+      "source_file": "docs/practice.md",
+      "source_location": "L1"
+    },
+    {
+      "id": "docs_practice_notes",
+      "label": "Notes",
+      "_origin": "ast",
+      "community": 12,
+      "community_name": "Part practice (\ucc2c\uc591\uc5f0\uc2b5)",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "notes",
+      "source_file": "docs/practice.md",
+      "source_location": "L60"
+    },
+    {
+      "id": "docs_practice_part_practice_\ucc2c\uc591\uc5f0\uc2b5",
+      "label": "Part practice (\ucc2c\uc591\uc5f0\uc2b5)",
+      "_origin": "ast",
+      "community": 12,
+      "community_name": "Part practice (\ucc2c\uc591\uc5f0\uc2b5)",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "part practice (\u110e\u1161\u11ab\u110b\u1163\u11bc\u110b\u1167\u11ab\u1109\u1173\u11b8)",
+      "source_file": "docs/practice.md",
+      "source_location": "L1"
+    },
+    {
+      "id": "docs_practice_supabase_setup",
+      "label": "Supabase setup",
+      "_origin": "ast",
+      "community": 12,
+      "community_name": "Part practice (\ucc2c\uc591\uc5f0\uc2b5)",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "supabase setup",
+      "source_file": "docs/practice.md",
+      "source_location": "L23"
+    },
+    {
+      "id": "docs_practice_weekly_workflow",
+      "label": "Weekly workflow",
+      "_origin": "ast",
+      "community": 12,
+      "community_name": "Part practice (\ucc2c\uc591\uc5f0\uc2b5)",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "weekly workflow",
+      "source_file": "docs/practice.md",
+      "source_location": "L10"
+    },
+    {
+      "id": "src_app_admin_page",
+      "label": "app/admin/page.tsx",
+      "_origin": "ast",
+      "community": 2,
+      "community_name": "AdminPage",
+      "file_type": "code",
+      "norm_label": "app/admin/page.tsx",
+      "source_file": "src/app/admin/page.tsx",
+      "source_location": "L1"
     },
     {
       "id": "src_app_audio_page",
       "label": "audio/page.tsx",
       "_origin": "ast",
-      "community": 2,
-      "community_name": "Weekly hymns page (audio)",
+      "community": 3,
+      "community_name": "Notices",
       "file_type": "code",
       "norm_label": "audio/page.tsx",
       "source_file": "src/app/audio/page.tsx",
@@ -1207,67 +1678,12 @@
       "id": "src_app_audio_page_metadata",
       "label": "metadata",
       "_origin": "ast",
-      "community": 2,
-      "community_name": "Weekly hymns page (audio)",
+      "community": 3,
+      "community_name": "Notices",
       "file_type": "code",
       "norm_label": "metadata",
       "source_file": "src/app/audio/page.tsx",
       "source_location": "L8"
-    },
-    {
-      "id": "src_components_audioplaylist",
-      "label": "AudioPlaylist.tsx",
-      "_origin": "ast",
-      "community": 2,
-      "community_name": "Weekly hymns page (audio)",
-      "file_type": "code",
-      "norm_label": "audioplaylist.tsx",
-      "source_file": "src/components/AudioPlaylist.tsx",
-      "source_location": "L1"
-    },
-    {
-      "id": "src_components_soundcloudplayer",
-      "label": "SoundCloudPlayer.tsx",
-      "_origin": "ast",
-      "community": 2,
-      "community_name": "Weekly hymns page (audio)",
-      "file_type": "code",
-      "norm_label": "soundcloudplayer.tsx",
-      "source_file": "src/components/SoundCloudPlayer.tsx",
-      "source_location": "L1"
-    },
-    {
-      "id": "src_data_audio",
-      "label": "audio.ts",
-      "_origin": "ast",
-      "community": 2,
-      "community_name": "Weekly hymns page (audio)",
-      "file_type": "code",
-      "norm_label": "audio.ts",
-      "source_file": "src/data/audio.ts",
-      "source_location": "L1"
-    },
-    {
-      "id": "src_data_audio_audiotracks",
-      "label": "audioTracks",
-      "_origin": "ast",
-      "community": 2,
-      "community_name": "Weekly hymns page (audio)",
-      "file_type": "code",
-      "norm_label": "audiotracks",
-      "source_file": "src/data/audio.ts",
-      "source_location": "L10"
-    },
-    {
-      "id": "src_app_error",
-      "label": "error.tsx",
-      "_origin": "ast",
-      "community": 3,
-      "community_name": "Notices",
-      "file_type": "code",
-      "norm_label": "error.tsx",
-      "source_file": "src/app/error.tsx",
-      "source_location": "L1"
     },
     {
       "id": "src_app_gallery_page",
@@ -1290,17 +1706,6 @@
       "norm_label": "metadata",
       "source_file": "src/app/gallery/page.tsx",
       "source_location": "L10"
-    },
-    {
-      "id": "src_app_not_found",
-      "label": "not-found.tsx",
-      "_origin": "ast",
-      "community": 3,
-      "community_name": "Notices",
-      "file_type": "code",
-      "norm_label": "not-found.tsx",
-      "source_file": "src/app/not-found.tsx",
-      "source_location": "L1"
     },
     {
       "id": "src_app_notices_page",
@@ -1367,28 +1772,6 @@
       "norm_label": "pageheader.tsx",
       "source_file": "src/components/PageHeader.tsx",
       "source_location": "L1"
-    },
-    {
-      "id": "src_components_slide",
-      "label": "Slide.tsx",
-      "_origin": "ast",
-      "community": 3,
-      "community_name": "Notices",
-      "file_type": "code",
-      "norm_label": "slide.tsx",
-      "source_file": "src/components/Slide.tsx",
-      "source_location": "L1"
-    },
-    {
-      "id": "src_components_slide_tones",
-      "label": "tones",
-      "_origin": "ast",
-      "community": 3,
-      "community_name": "Notices",
-      "file_type": "code",
-      "norm_label": "tones",
-      "source_file": "src/components/Slide.tsx",
-      "source_location": "L8"
     },
     {
       "id": "src_data_gallery",
@@ -1512,14 +1895,25 @@
       "source_location": "L1"
     },
     {
-      "id": "src_components_choirfilm",
-      "label": "ChoirFilm.tsx",
+      "id": "src_components_audioplayer",
+      "label": "AudioPlayer.tsx",
       "_origin": "ast",
       "community": 5,
       "community_name": "Home page & weekly hymns",
       "file_type": "code",
-      "norm_label": "choirfilm.tsx",
-      "source_file": "src/components/ChoirFilm.tsx",
+      "norm_label": "audioplayer.tsx",
+      "source_file": "src/components/AudioPlayer.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "src_components_audioplaylist",
+      "label": "AudioPlaylist.tsx",
+      "_origin": "ast",
+      "community": 5,
+      "community_name": "Home page & weekly hymns",
+      "file_type": "code",
+      "norm_label": "audioplaylist.tsx",
+      "source_file": "src/components/AudioPlaylist.tsx",
       "source_location": "L1"
     },
     {
@@ -1545,6 +1939,28 @@
       "source_location": "L1"
     },
     {
+      "id": "src_data_audio",
+      "label": "audio.ts",
+      "_origin": "ast",
+      "community": 5,
+      "community_name": "Home page & weekly hymns",
+      "file_type": "code",
+      "norm_label": "audio.ts",
+      "source_file": "src/data/audio.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "src_data_audio_audiotracks",
+      "label": "audioTracks",
+      "_origin": "ast",
+      "community": 5,
+      "community_name": "Home page & weekly hymns",
+      "file_type": "code",
+      "norm_label": "audiotracks",
+      "source_file": "src/data/audio.ts",
+      "source_location": "L12"
+    },
+    {
       "id": "src_data_notices",
       "label": "notices.ts",
       "_origin": "ast",
@@ -1567,11 +1983,22 @@
       "source_location": "L10"
     },
     {
+      "id": "src_components_choirfilm",
+      "label": "ChoirFilm.tsx",
+      "_origin": "ast",
+      "community": 6,
+      "community_name": "Choir film (home hero)",
+      "file_type": "code",
+      "norm_label": "choirfilm.tsx",
+      "source_file": "src/components/ChoirFilm.tsx",
+      "source_location": "L1"
+    },
+    {
       "id": "src_components_goldenlight",
       "label": "GoldenLight.tsx",
       "_origin": "ast",
       "community": 6,
-      "community_name": "Grace light effect (home film)",
+      "community_name": "Choir film (home hero)",
       "file_type": "code",
       "norm_label": "goldenlight.tsx",
       "source_file": "src/components/GoldenLight.tsx",
@@ -1598,6 +2025,17 @@
       "norm_label": "nextconfig",
       "source_file": "next.config.ts",
       "source_location": "L3"
+    },
+    {
+      "id": "src_app_api_admin_upload_route",
+      "label": "route.ts",
+      "_origin": "ast",
+      "community": 8,
+      "community_name": "route.ts",
+      "file_type": "code",
+      "norm_label": "route.ts",
+      "source_file": "src/app/api/admin/upload/route.ts",
+      "source_location": "L1"
     },
     {
       "id": "src_app_global_error",
@@ -1638,6 +2076,18 @@
     },
     {
       "source": "src_app_page_home",
+      "target": "src_data_practice_currentpracticesong",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "src/app/page.tsx",
+      "source_location": "L24",
+      "weight": 1.0
+    },
+    {
+      "source": "src_app_page_home",
       "target": "src_app_page_delay",
       "relation": "calls",
       "_origin": "ast",
@@ -1645,7 +2095,19 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "src/app/page.tsx",
-      "source_location": "L60",
+      "source_location": "L68",
+      "weight": 1.0
+    },
+    {
+      "source": "src_app_practice_admin_page_practiceadminpage",
+      "target": "src_lib_practicemessage_parsepracticemessage",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "src/app/practice/admin/page.tsx",
+      "source_location": "L20",
       "weight": 1.0
     },
     {
@@ -1817,15 +2279,27 @@
       "weight": 1.0
     },
     {
-      "source": "src_components_soundcloudplayer_soundcloudplayer",
-      "target": "src_components_soundcloudplayer_soundcloudembedsrc",
+      "source": "src_components_partpractice_partpractice",
+      "target": "src_components_partpractice_loadyoutubeapi",
       "relation": "calls",
       "_origin": "ast",
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "context": "call",
-      "source_file": "src/components/SoundCloudPlayer.tsx",
-      "source_location": "L39",
+      "source_file": "src/components/PartPractice.tsx",
+      "source_location": "L79",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_practicesongs_practicesongs",
+      "target": "src_components_practicesongs_pickcurrent",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "src/components/PracticeSongs.tsx",
+      "source_location": "L75",
       "weight": 1.0
     },
     {
@@ -1874,6 +2348,18 @@
       "context": "call",
       "source_file": "src/components/GoldenLight.tsx",
       "source_location": "L231",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_partpractice_partpractice",
+      "target": "src_components_partpractice_partpractice_choosepart",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "src/components/PartPractice.tsx",
+      "source_location": "L107",
       "weight": 1.0
     },
     {
@@ -2286,6 +2772,30 @@
     },
     {
       "source": "src_app_page",
+      "target": "src_data_practice_currentpracticesong",
+      "relation": "imports",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "src/app/page.tsx",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "src_app_page",
+      "target": "src_data_practice_parts",
+      "relation": "imports",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "src/app/page.tsx",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "src_app_page",
       "target": "src_components_sectionheading_sectionheading",
       "relation": "imports",
       "_origin": "ast",
@@ -2310,7 +2820,7 @@
     },
     {
       "source": "src_app_page",
-      "target": "src_components_soundcloudplayer_soundcloudplayer",
+      "target": "src_components_audioplayer_audioplayer",
       "relation": "imports",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -2378,6 +2888,102 @@
       "context": "import",
       "source_file": "src/app/page.tsx",
       "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "src_app_practice_admin_page",
+      "target": "src_components_pageheader_pageheader",
+      "relation": "imports",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "src/app/practice/admin/page.tsx",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "src_app_practice_admin_page",
+      "target": "src_components_slide_slide",
+      "relation": "imports",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "src/app/practice/admin/page.tsx",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "src_app_practice_admin_page",
+      "target": "src_data_practice_parts",
+      "relation": "imports",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "src/app/practice/admin/page.tsx",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "src_app_practice_admin_page",
+      "target": "src_lib_supabase_supabase",
+      "relation": "imports",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "src/app/practice/admin/page.tsx",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "src_app_practice_admin_page",
+      "target": "src_lib_supabase_supabaseconfigured",
+      "relation": "imports",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "src/app/practice/admin/page.tsx",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "src_app_practice_admin_page",
+      "target": "src_lib_practicemessage_parsepracticemessage",
+      "relation": "imports",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "src/app/practice/admin/page.tsx",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "src_app_practice_page",
+      "target": "src_components_pageheader_pageheader",
+      "relation": "imports",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "src/app/practice/page.tsx",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "src_app_practice_page",
+      "target": "src_components_practicesongs_practicesongs",
+      "relation": "imports",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "src/app/practice/page.tsx",
+      "source_location": "L3",
       "weight": 1.0
     },
     {
@@ -2538,7 +3144,7 @@
     },
     {
       "source": "src_components_audioplaylist",
-      "target": "src_components_soundcloudplayer_soundcloudplayer",
+      "target": "src_components_audioplayer_audioplayer",
       "relation": "imports",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -2633,6 +3239,126 @@
       "weight": 1.0
     },
     {
+      "source": "src_components_partpractice",
+      "target": "src_data_practice_partkey",
+      "relation": "imports",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "src/components/PartPractice.tsx",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_partpractice",
+      "target": "src_data_practice_parts",
+      "relation": "imports",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "src/components/PartPractice.tsx",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_partpractice",
+      "target": "src_data_practice_practicesong",
+      "relation": "imports",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "src/components/PartPractice.tsx",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_practicesongs",
+      "target": "src_components_slide_slide",
+      "relation": "imports",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "src/components/PracticeSongs.tsx",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_practicesongs",
+      "target": "src_components_partpractice_partpractice",
+      "relation": "imports",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "src/components/PracticeSongs.tsx",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_practicesongs",
+      "target": "src_components_emptystate_emptystate",
+      "relation": "imports",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "src/components/PracticeSongs.tsx",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_practicesongs",
+      "target": "src_lib_supabase_supabase",
+      "relation": "imports",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "src/components/PracticeSongs.tsx",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_practicesongs",
+      "target": "src_lib_supabase_supabaseconfigured",
+      "relation": "imports",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "src/components/PracticeSongs.tsx",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_practicesongs",
+      "target": "src_data_practice_practicesong",
+      "relation": "imports",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "src/components/PracticeSongs.tsx",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_practicesongs",
+      "target": "src_data_practice_practicesongs",
+      "relation": "imports",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "src/components/PracticeSongs.tsx",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
       "source": "src_components_tabbar",
       "target": "src_data_nav_navitems",
       "relation": "imports",
@@ -2642,6 +3368,42 @@
       "context": "import",
       "source_file": "src/components/TabBar.tsx",
       "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "src_lib_practicemessage",
+      "target": "src_data_practice_partkey",
+      "relation": "imports",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "src/lib/practiceMessage.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "src_lib_practicemessage",
+      "target": "src_data_practice_parts",
+      "relation": "imports",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "src/lib/practiceMessage.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "src_lib_practicemessage",
+      "target": "src_data_practice_practicesong",
+      "relation": "imports",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "src/lib/practiceMessage.ts",
+      "source_location": "L1",
       "weight": 1.0
     },
     {
@@ -3042,6 +3804,18 @@
     },
     {
       "source": "src_app_page",
+      "target": "src_data_practice",
+      "relation": "imports_from",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "src/app/page.tsx",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "src_app_page",
       "target": "src_components_sectionheading",
       "relation": "imports_from",
       "_origin": "ast",
@@ -3066,7 +3840,7 @@
     },
     {
       "source": "src_app_page",
-      "target": "src_components_soundcloudplayer",
+      "target": "src_components_audioplayer",
       "relation": "imports_from",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -3134,6 +3908,90 @@
       "context": "import",
       "source_file": "src/app/page.tsx",
       "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "src_app_practice_admin_page",
+      "target": "src_components_pageheader",
+      "relation": "imports_from",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "src/app/practice/admin/page.tsx",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "src_app_practice_admin_page",
+      "target": "src_components_slide",
+      "relation": "imports_from",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "src/app/practice/admin/page.tsx",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "src_app_practice_admin_page",
+      "target": "src_data_practice",
+      "relation": "imports_from",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "src/app/practice/admin/page.tsx",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "src_app_practice_admin_page",
+      "target": "src_lib_supabase",
+      "relation": "imports_from",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "src/app/practice/admin/page.tsx",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "src_app_practice_admin_page",
+      "target": "src_lib_practicemessage",
+      "relation": "imports_from",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "src/app/practice/admin/page.tsx",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "src_app_practice_page",
+      "target": "src_components_pageheader",
+      "relation": "imports_from",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "src/app/practice/page.tsx",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "src_app_practice_page",
+      "target": "src_components_practicesongs",
+      "relation": "imports_from",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "src/app/practice/page.tsx",
+      "source_location": "L3",
       "weight": 1.0
     },
     {
@@ -3270,7 +4128,7 @@
     },
     {
       "source": "src_components_audioplaylist",
-      "target": "src_components_soundcloudplayer",
+      "target": "src_components_audioplayer",
       "relation": "imports_from",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -3365,6 +4223,78 @@
       "weight": 1.0
     },
     {
+      "source": "src_components_partpractice",
+      "target": "src_data_practice",
+      "relation": "imports_from",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "src/components/PartPractice.tsx",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_practicesongs",
+      "target": "src_components_slide",
+      "relation": "imports_from",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "src/components/PracticeSongs.tsx",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_practicesongs",
+      "target": "src_components_partpractice",
+      "relation": "imports_from",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "src/components/PracticeSongs.tsx",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_practicesongs",
+      "target": "src_components_emptystate",
+      "relation": "imports_from",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "src/components/PracticeSongs.tsx",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_practicesongs",
+      "target": "src_lib_supabase",
+      "relation": "imports_from",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "src/components/PracticeSongs.tsx",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_practicesongs",
+      "target": "src_data_practice",
+      "relation": "imports_from",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "src/components/PracticeSongs.tsx",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
       "source": "src_components_tabbar",
       "target": "src_data_nav",
       "relation": "imports_from",
@@ -3374,6 +4304,62 @@
       "context": "import",
       "source_file": "src/components/TabBar.tsx",
       "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "src_lib_practicemessage",
+      "target": "src_data_practice",
+      "relation": "imports_from",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "src/lib/practiceMessage.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "docs_practice",
+      "target": "docs_practice_part_practice_\ucc2c\uc591\uc5f0\uc2b5",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/practice.md",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "docs_practice_part_practice_\ucc2c\uc591\uc5f0\uc2b5",
+      "target": "docs_practice_weekly_workflow",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/practice.md",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "docs_practice_part_practice_\ucc2c\uc591\uc5f0\uc2b5",
+      "target": "docs_practice_supabase_setup",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/practice.md",
+      "source_location": "L23",
+      "weight": 1.0
+    },
+    {
+      "source": "docs_practice_part_practice_\ucc2c\uc591\uc5f0\uc2b5",
+      "target": "docs_practice_notes",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/practice.md",
+      "source_location": "L60",
       "weight": 1.0
     },
     {
@@ -3395,18 +4381,29 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "docs/weekly-audio-upload.md",
-      "source_location": "L48",
+      "source_location": "L42",
       "weight": 1.0
     },
     {
       "source": "docs_weekly_audio_upload_adding_the_weekly_hymn_recording",
-      "target": "docs_weekly_audio_upload_2_commit_and_deploy",
+      "target": "docs_weekly_audio_upload_2_add_the_track_entry",
       "relation": "contains",
       "_origin": "ast",
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "docs/weekly-audio-upload.md",
-      "source_location": "L31",
+      "source_location": "L14",
+      "weight": 1.0
+    },
+    {
+      "source": "docs_weekly_audio_upload_adding_the_weekly_hymn_recording",
+      "target": "docs_weekly_audio_upload_3_commit_and_deploy",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/weekly-audio-upload.md",
+      "source_location": "L24",
       "weight": 1.0
     },
     {
@@ -3417,18 +4414,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "docs/weekly-audio-upload.md",
-      "source_location": "L38",
-      "weight": 1.0
-    },
-    {
-      "source": "docs_weekly_audio_upload_adding_the_weekly_hymn_recording",
-      "target": "docs_weekly_audio_upload_1_add_the_track",
-      "relation": "contains",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "docs/weekly-audio-upload.md",
-      "source_location": "L6",
+      "source_location": "L32",
       "weight": 1.0
     },
     {
@@ -3439,7 +4425,18 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "docs/weekly-audio-upload.md",
-      "source_location": "L66",
+      "source_location": "L60",
+      "weight": 1.0
+    },
+    {
+      "source": "docs_weekly_audio_upload_adding_the_weekly_hymn_recording",
+      "target": "docs_weekly_audio_upload_1_upload_the_mp3",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/weekly-audio-upload.md",
+      "source_location": "L7",
       "weight": 1.0
     },
     {
@@ -3466,13 +4463,24 @@
     },
     {
       "source": "readme_hosanna_choir_\ud638\uc0b0\ub098\ucc2c\uc591\ub300_galilee_church",
+      "target": "readme_project_layout",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "README.md",
+      "source_location": "L111",
+      "weight": 1.0
+    },
+    {
+      "source": "readme_hosanna_choir_\ud638\uc0b0\ub098\ucc2c\uc591\ub300_galilee_church",
       "target": "readme_design",
       "relation": "contains",
       "_origin": "ast",
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "README.md",
-      "source_location": "L102",
+      "source_location": "L125",
       "weight": 1.0
     },
     {
@@ -3483,7 +4491,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "README.md",
-      "source_location": "L168",
+      "source_location": "L191",
       "weight": 1.0
     },
     {
@@ -3494,12 +4502,12 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "README.md",
-      "source_location": "L174",
+      "source_location": "L197",
       "weight": 1.0
     },
     {
       "source": "readme_hosanna_choir_\ud638\uc0b0\ub098\ucc2c\uc591\ub300_galilee_church",
-      "target": "readme_stack",
+      "target": "readme_status_2026_12_15",
       "relation": "contains",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -3510,13 +4518,24 @@
     },
     {
       "source": "readme_hosanna_choir_\ud638\uc0b0\ub098\ucc2c\uc591\ub300_galilee_church",
+      "target": "readme_stack",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "README.md",
+      "source_location": "L46",
+      "weight": 1.0
+    },
+    {
+      "source": "readme_hosanna_choir_\ud638\uc0b0\ub098\ucc2c\uc591\ub300_galilee_church",
       "target": "readme_getting_started",
       "relation": "contains",
       "_origin": "ast",
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "README.md",
-      "source_location": "L39",
+      "source_location": "L57",
       "weight": 1.0
     },
     {
@@ -3527,7 +4546,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "README.md",
-      "source_location": "L59",
+      "source_location": "L77",
       "weight": 1.0
     },
     {
@@ -3538,18 +4557,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "README.md",
-      "source_location": "L71",
-      "weight": 1.0
-    },
-    {
-      "source": "readme_hosanna_choir_\ud638\uc0b0\ub098\ucc2c\uc591\ub300_galilee_church",
-      "target": "readme_project_layout",
-      "relation": "contains",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "README.md",
-      "source_location": "L88",
+      "source_location": "L94",
       "weight": 1.0
     },
     {
@@ -3583,6 +4591,39 @@
       "confidence_score": 1.0,
       "source_file": "src/app/about/page.tsx",
       "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "src_app_admin_page",
+      "target": "src_app_admin_page_adminpage",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/app/admin/page.tsx",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "src_app_admin_page_adminpage",
+      "target": "src_app_admin_page_adminpage_upload",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/app/admin/page.tsx",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "src_app_api_admin_upload_route",
+      "target": "src_app_api_admin_upload_route_post",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/app/api/admin/upload/route.ts",
+      "source_location": "L10",
       "weight": 1.0
     },
     {
@@ -3769,7 +4810,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "src/app/page.tsx",
-      "source_location": "L12",
+      "source_location": "L13",
       "weight": 1.0
     },
     {
@@ -3780,7 +4821,40 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "src/app/page.tsx",
-      "source_location": "L20",
+      "source_location": "L21",
+      "weight": 1.0
+    },
+    {
+      "source": "src_app_practice_admin_page",
+      "target": "src_app_practice_admin_page_practiceadminpage",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/app/practice/admin/page.tsx",
+      "source_location": "L15",
+      "weight": 1.0
+    },
+    {
+      "source": "src_app_practice_page",
+      "target": "src_app_practice_page_practicepage",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/app/practice/page.tsx",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "src_app_practice_page",
+      "target": "src_app_practice_page_metadata",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/app/practice/page.tsx",
+      "source_location": "L5",
       "weight": 1.0
     },
     {
@@ -3880,6 +4954,17 @@
       "confidence_score": 1.0,
       "source_file": "src/app/videos/page.tsx",
       "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_audioplayer",
+      "target": "src_components_audioplayer_audioplayer",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/components/AudioPlayer.tsx",
+      "source_location": "L10",
       "weight": 1.0
     },
     {
@@ -4092,6 +5177,105 @@
       "weight": 1.0
     },
     {
+      "source": "src_components_partpractice",
+      "target": "src_components_partpractice_ytplayer",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/components/PartPractice.tsx",
+      "source_location": "L18",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_partpractice",
+      "target": "src_components_partpractice_controlbutton",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/components/PartPractice.tsx",
+      "source_location": "L295",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_partpractice",
+      "target": "src_components_partpractice_loadyoutubeapi",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/components/PartPractice.tsx",
+      "source_location": "L32",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_partpractice",
+      "target": "src_components_partpractice_partpractice",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/components/PartPractice.tsx",
+      "source_location": "L49",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_partpractice",
+      "target": "src_components_partpractice_window",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/components/PartPractice.tsx",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_practicesongs",
+      "target": "src_components_practicesongs_row",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/components/PracticeSongs.tsx",
+      "source_location": "L13",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_practicesongs",
+      "target": "src_components_practicesongs_tosong",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/components/PracticeSongs.tsx",
+      "source_location": "L25",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_practicesongs",
+      "target": "src_components_practicesongs_pickcurrent",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/components/PracticeSongs.tsx",
+      "source_location": "L41",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_practicesongs",
+      "target": "src_components_practicesongs_practicesongs",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/components/PracticeSongs.tsx",
+      "source_location": "L56",
+      "weight": 1.0
+    },
+    {
       "source": "src_components_sectionheading",
       "target": "src_components_sectionheading_sectionheading",
       "relation": "contains",
@@ -4125,28 +5309,6 @@
       "weight": 1.0
     },
     {
-      "source": "src_components_soundcloudplayer",
-      "target": "src_components_soundcloudplayer_soundcloudembedsrc",
-      "relation": "contains",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "src/components/SoundCloudPlayer.tsx",
-      "source_location": "L1",
-      "weight": 1.0
-    },
-    {
-      "source": "src_components_soundcloudplayer",
-      "target": "src_components_soundcloudplayer_soundcloudplayer",
-      "relation": "contains",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "src/components/SoundCloudPlayer.tsx",
-      "source_location": "L14",
-      "weight": 1.0
-    },
-    {
       "source": "src_components_tabbar",
       "target": "src_components_tabbar_tabbar",
       "relation": "contains",
@@ -4176,7 +5338,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "src/data/audio.ts",
-      "source_location": "L10",
+      "source_location": "L12",
       "weight": 1.0
     },
     {
@@ -4187,7 +5349,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "src/data/audio.ts",
-      "source_location": "L3",
+      "source_location": "L4",
       "weight": 1.0
     },
     {
@@ -4301,6 +5463,61 @@
       "weight": 1.0
     },
     {
+      "source": "src_data_practice",
+      "target": "src_data_practice_partkey",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/data/practice.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "src_data_practice",
+      "target": "src_data_practice_practicesong",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/data/practice.ts",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "src_data_practice",
+      "target": "src_data_practice_practicesongs",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/data/practice.ts",
+      "source_location": "L27",
+      "weight": 1.0
+    },
+    {
+      "source": "src_data_practice",
+      "target": "src_data_practice_parts",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/data/practice.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "src_data_practice",
+      "target": "src_data_practice_currentpracticesong",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/data/practice.ts",
+      "source_location": "L42",
+      "weight": 1.0
+    },
+    {
       "source": "src_data_site",
       "target": "src_data_site_site",
       "relation": "contains",
@@ -4345,6 +5562,28 @@
       "weight": 1.0
     },
     {
+      "source": "src_lib_practicemessage",
+      "target": "src_lib_practicemessage_parsepracticemessage",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/lib/practiceMessage.ts",
+      "source_location": "L13",
+      "weight": 1.0
+    },
+    {
+      "source": "src_lib_practicemessage",
+      "target": "src_lib_practicemessage_practiceentrycode",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/lib/practiceMessage.ts",
+      "source_location": "L50",
+      "weight": 1.0
+    },
+    {
       "source": "src_lib_supabase",
       "target": "src_lib_supabase_supabase",
       "relation": "contains",
@@ -4385,7 +5624,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "README.md",
-      "source_location": "L82",
+      "source_location": "L39",
       "weight": 1.0
     },
     {
@@ -4495,8 +5734,20 @@
       "source_file": "src/components/GoldenLight.tsx",
       "source_location": "L229",
       "weight": 1.0
+    },
+    {
+      "source": "src_components_practicesongs_practicesongs",
+      "target": "src_components_practicesongs_tosong",
+      "relation": "indirect_call",
+      "_origin": "ast",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "context": "argument",
+      "source_file": "src/components/PracticeSongs.tsx",
+      "source_location": "L68",
+      "weight": 1.0
     }
   ],
   "hyperedges": [],
-  "built_at_commit": "70139746c7332f846ae60e989c328b8a66a97899"
+  "built_at_commit": "ce339428627cbb261ee0ee8b2abf89941b79332a"
 }

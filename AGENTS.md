@@ -72,7 +72,7 @@ from the graph:
    `graphify explain "app/page.tsx"` to see every component and data file
    the home page uses.
 2. Before editing a shared component or data file it uses (`ChoirFilm`,
-   `SectionHeading`, `SoundCloudPlayer`, `site`, `audioTracks`, `parts`, …),
+   `SectionHeading`, `AudioPlayer`, `site`, `audioTracks`, `parts`, …),
    run `graphify affected "<name>"` and check every other page it reaches.
    `site` is the most connected node: a change there shows up on every page,
    the header and the footer.

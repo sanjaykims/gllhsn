@@ -1,6 +1,6 @@
 # EmptyState()
 
-> God node · 6 connections · `src/components/EmptyState.tsx`
+> God node · 7 connections · `src/components/EmptyState.tsx`
 
 **Community:** [Notices](Notices.md)
 
@@ -11,6 +11,7 @@
 
 ### imports
 - scores/page.tsx `EXTRACTED`
+- [PracticeSongs.tsx](PracticeSongs.tsx.md) `EXTRACTED`
 - gallery/page.tsx `EXTRACTED`
 - notices/page.tsx `EXTRACTED`
 - audio/page.tsx `EXTRACTED`
