@@ -10,7 +10,7 @@ export type AudioTrack = {
 };
 
 export const audioTracks: AudioTrack[] = [
-  { id: "2026-12-12", src: "https://ytgfvdc8bjimeqvr.public.blob.vercel-storage.com/2026-12-12.mp3", dateLabel: "2026-12-12", title: "그 크신 하나님의 사랑" },
+  { id: "2026-12-13", src: "https://ytgfvdc8bjimeqvr.public.blob.vercel-storage.com/2026-12-12.mp3", dateLabel: "2026-12-13", title: "그 크신 하나님의 사랑" },
   { id: "2026-09-20", src: "https://ytgfvdc8bjimeqvr.public.blob.vercel-storage.com/2026-09-20.mp3", dateLabel: "2026-09-20", title: "날 위하여 십자가에", soundcloudUrl: "https://soundcloud.com/sanjaykim/2026_09_20_song" },
   { id: "2026-09-13", src: "https://ytgfvdc8bjimeqvr.public.blob.vercel-storage.com/2026-09-13.mp3", dateLabel: "2026-09-13", title: "주의 사랑 넘치네", soundcloudUrl: "https://soundcloud.com/sanjaykim/2026-09-13" },
   { id: "2026-08-30", src: "https://ytgfvdc8bjimeqvr.public.blob.vercel-storage.com/2026-08-30.mp3", dateLabel: "2026-08-30", title: "강하고 담대하라", soundcloudUrl: "https://soundcloud.com/sanjaykim/2026-08-30" },
