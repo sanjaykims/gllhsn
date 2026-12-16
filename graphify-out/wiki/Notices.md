@@ -8,8 +8,8 @@
 - **notices/page.tsx** (14 connections) — `src/app/notices/page.tsx`
 - **audio/page.tsx** (12 connections) — `src/app/audio/page.tsx`
 - **videos/page.tsx** (12 connections) — `src/app/videos/page.tsx`
-- **PageHeader.tsx** (12 connections) — `src/components/PageHeader.tsx`
-- **PageHeader()** (10 connections) — `src/components/PageHeader.tsx`
+- **PageHeader.tsx** (11 connections) — `src/components/PageHeader.tsx`
+- **PageHeader()** (9 connections) — `src/components/PageHeader.tsx`
 - **chunk()** (9 connections) — `src/lib/chunk.ts`
 - **EmptyState.tsx** (7 connections) — `src/components/EmptyState.tsx`
 - **EmptyState()** (7 connections) — `src/components/EmptyState.tsx`
@@ -37,7 +37,7 @@
 - [Home page & weekly hymns](Home_page_&_weekly_hymns.md) (8 shared connections)
 - [Site shell (layout, header, footer, tab bar, nav, site data)](Site_shell_layout,_header,_footer,_tab_bar,_nav,_site_data.md) (8 shared connections)
 - [Scores library (Supabase)](Scores_library_Supabase.md) (7 shared connections)
-- [PracticeSongs.tsx](PracticeSongs.tsx.md) (6 shared connections)
+- [PracticeSongs.tsx](PracticeSongs.tsx.md) (4 shared connections)
 
 ## Source Files
 
@@ -54,7 +54,7 @@
 
 ## Audit Trail
 
-- EXTRACTED: 85 (100%)
+- EXTRACTED: 83 (100%)
 - INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 

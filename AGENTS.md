@@ -81,6 +81,24 @@ from the graph:
    width before pushing. The home page is designed mobile-first: the choir
    film must show every member on the first screen.
 
+## Every code change: graphify, then ponytail
+
+Both are required for every code change, however small:
+
+1. **graphify first:** orient and check what the change reaches (the steps
+   above), and run `npm run graph` before committing.
+2. **ponytail while writing:** follow `.claude/skills/ponytail/SKILL.md`
+   (Codex and other agents: `.agents/skills/ponytail/SKILL.md`). Stop at the
+   first rung that holds: no change needed, reuse what is already here, the
+   platform or an installed package, one line, and only then the minimum
+   code that works. Never cut validation, error handling, security or
+   accessibility.
+
+The skill is vendored from
+[DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) v4.10.0
+(MIT, licence alongside it). Update it by copying `skills/ponytail/SKILL.md`
+from a newer release.
+
 ## Commands
 
 | Command | What it does |

@@ -351,7 +351,7 @@
       "file_type": "code",
       "norm_label": "practicepage()",
       "source_file": "src/app/practice/page.tsx",
-      "source_location": "L10"
+      "source_location": "L9"
     },
     {
       "id": "src_components_partpractice_controlbutton",
@@ -1296,7 +1296,7 @@
       "file_type": "code",
       "norm_label": "metadata",
       "source_file": "src/app/practice/page.tsx",
-      "source_location": "L5"
+      "source_location": "L4"
     },
     {
       "id": "src_components_partpractice",
@@ -2964,18 +2964,6 @@
     },
     {
       "source": "src_app_practice_page",
-      "target": "src_components_pageheader_pageheader",
-      "relation": "imports",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "context": "import",
-      "source_file": "src/app/practice/page.tsx",
-      "source_location": "L2",
-      "weight": 1.0
-    },
-    {
-      "source": "src_app_practice_page",
       "target": "src_components_practicesongs_practicesongs",
       "relation": "imports",
       "_origin": "ast",
@@ -2983,7 +2971,7 @@
       "confidence_score": 1.0,
       "context": "import",
       "source_file": "src/app/practice/page.tsx",
-      "source_location": "L3",
+      "source_location": "L2",
       "weight": 1.0
     },
     {
@@ -3972,18 +3960,6 @@
     },
     {
       "source": "src_app_practice_page",
-      "target": "src_components_pageheader",
-      "relation": "imports_from",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "context": "import",
-      "source_file": "src/app/practice/page.tsx",
-      "source_location": "L2",
-      "weight": 1.0
-    },
-    {
-      "source": "src_app_practice_page",
       "target": "src_components_practicesongs",
       "relation": "imports_from",
       "_origin": "ast",
@@ -3991,7 +3967,7 @@
       "confidence_score": 1.0,
       "context": "import",
       "source_file": "src/app/practice/page.tsx",
-      "source_location": "L3",
+      "source_location": "L2",
       "weight": 1.0
     },
     {
@@ -4837,24 +4813,24 @@
     },
     {
       "source": "src_app_practice_page",
-      "target": "src_app_practice_page_practicepage",
-      "relation": "contains",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "src/app/practice/page.tsx",
-      "source_location": "L10",
-      "weight": 1.0
-    },
-    {
-      "source": "src_app_practice_page",
       "target": "src_app_practice_page_metadata",
       "relation": "contains",
       "_origin": "ast",
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "src/app/practice/page.tsx",
-      "source_location": "L5",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "src_app_practice_page",
+      "target": "src_app_practice_page_practicepage",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/app/practice/page.tsx",
+      "source_location": "L9",
       "weight": 1.0
     },
     {
@@ -5749,5 +5725,5 @@
     }
   ],
   "hyperedges": [],
-  "built_at_commit": "ce339428627cbb261ee0ee8b2abf89941b79332a"
+  "built_at_commit": "8eab66fb5b1702fa53231a115c9160d1fde6010a"
 }

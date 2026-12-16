@@ -1,6 +1,6 @@
 # PageHeader()
 
-> God node · 10 connections · `src/components/PageHeader.tsx`
+> God node · 9 connections · `src/components/PageHeader.tsx`
 
 **Community:** [Notices](Notices.md)
 
@@ -18,7 +18,6 @@
 - join/page.tsx `EXTRACTED`
 - practice/admin/page.tsx `EXTRACTED`
 - videos/page.tsx `EXTRACTED`
-- practice/page.tsx `EXTRACTED`
 
 ---
 

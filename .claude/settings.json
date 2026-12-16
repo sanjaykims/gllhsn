@@ -19,6 +19,16 @@
           }
         ]
       }
+    ],
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "echo 'This repo requires graphify and ponytail for every code change: start from graphify-out/wiki/index.md and graphify explain/affected, write with the ponytail skill (.claude/skills/ponytail), run npm run graph before committing. See AGENTS.md.'"
+          }
+        ]
+      }
     ]
   }
 }
