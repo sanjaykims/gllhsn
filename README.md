@@ -196,5 +196,12 @@ graphify affected "site"           # what changes if site data changes
 | `scripts/graph-labels.json` | Community names, keyed by a file in each community |
 | `.claude/skills/graphify/`, `.agents/skills/graphify/` | graphify skill for Claude Code and other agents |
 | `.graphifyignore` | Files kept out of the graph |
+| `.claude/skills/ponytail/`, `.agents/skills/ponytail/` | ponytail skill: write the least code that works |
 
 Commit the updated `graphify-out/` together with any code change.
+
+Agents also write every change with
+[ponytail](https://github.com/DietrichGebert/ponytail) (vendored skill above):
+reuse what exists, prefer the platform, and write the minimum that works,
+without cutting validation, error handling, security or accessibility. A
+SessionStart hook in `.claude/settings.json` reminds Claude Code of both.
