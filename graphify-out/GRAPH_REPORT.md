@@ -1,4 +1,4 @@
-# Graph Report - gllhsn  (2026-12-16)
+# Graph Report - gllhsn  (2026-12-21)
 
 ## Corpus Check
 - cluster-only mode — file stats not available
@@ -9,7 +9,7 @@
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `8eab66fb`
+- Built from commit: `e3af2af9`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
