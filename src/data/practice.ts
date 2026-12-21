@@ -26,6 +26,17 @@ export type PracticeSong = {
  */
 export const practiceSongs: PracticeSong[] = [
   {
+    serviceDate: "2026-12-25",
+    title: "하늘에는 영광이요",
+    composer: "J.M.Martin, 편곡 명성철",
+    videos: {
+      soprano: "yZxvn-tjFrU",
+      alto: "Ek_2Ag_-Css",
+      tenor: "1QK56Xu1cvs",
+      bass: "SeBD6ZyQ8PQ",
+    },
+  },
+  {
     serviceDate: "2026-12-20",
     title: "주를 찬양하라",
     composer: "Don Besig",
