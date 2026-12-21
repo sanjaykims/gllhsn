@@ -8,7 +8,7 @@ import { site } from "@/data/site";
 import { notices } from "@/data/notices";
 import { audioTracks } from "@/data/audio";
 import { parts } from "@/data/members";
-import { currentPracticeSong, PARTS } from "@/data/practice";
+import { currentPracticeSong, PARTS, serviceDateLabel } from "@/data/practice";
 
 const delay = (ms: number) => ({ "--d": `${ms}ms` }) as React.CSSProperties;
 
@@ -101,7 +101,7 @@ export default function Home() {
               {practiceSong.title}
             </p>
             <p className="num mt-3 text-lg text-ink-2">
-              {practiceSong.serviceDate.replace(/(\d+)-(\d+)-(\d+)/, (_, y, m, d) => `${y}년 ${Number(m)}월 ${Number(d)}일 주일`)}
+              {serviceDateLabel(practiceSong.serviceDate)}
               {practiceSong.composer ? ` · ${practiceSong.composer}` : ""}
             </p>
           </div>

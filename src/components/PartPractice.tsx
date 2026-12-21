@@ -1,7 +1,7 @@
 "use client";
 
 import { useCallback, useEffect, useRef, useState } from "react";
-import { PARTS, type PartKey, type PracticeSong } from "@/data/practice";
+import { PARTS, serviceDateLabel, type PartKey, type PracticeSong } from "@/data/practice";
 
 declare global {
   interface Window {
@@ -136,10 +136,7 @@ export default function PartPractice({ song }: { song: PracticeSong }) {
   }, [loop]);
 
   const player = () => playerRef.current;
-  const fmtDate = song.serviceDate.replace(
-    /(\d+)-(\d+)-(\d+)/,
-    (_, y, m, d) => `${y}년 ${Number(m)}월 ${Number(d)}일 주일`,
-  );
+  const fmtDate = serviceDateLabel(song.serviceDate);
 
   return (
     <div>

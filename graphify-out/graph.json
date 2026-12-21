@@ -30,6 +30,19 @@
       "source_location": "L17"
     },
     {
+      "id": "src_data_videos_videoitem",
+      "label": "VideoItem",
+      "_callable": true,
+      "_callable_class": true,
+      "_origin": "ast",
+      "community": 0,
+      "community_name": "About & join pages",
+      "file_type": "code",
+      "norm_label": "videoitem",
+      "source_file": "src/data/videos.ts",
+      "source_location": "L3"
+    },
+    {
       "id": "src_data_nav_navitem",
       "label": "NavItem",
       "_callable": true,
@@ -108,6 +121,19 @@
       "source_location": "L10"
     },
     {
+      "id": "src_data_audio_audiotrack",
+      "label": "AudioTrack",
+      "_callable": true,
+      "_callable_class": true,
+      "_origin": "ast",
+      "community": 3,
+      "community_name": "Notices",
+      "file_type": "code",
+      "norm_label": "audiotrack",
+      "source_file": "src/data/audio.ts",
+      "source_location": "L4"
+    },
+    {
       "id": "src_data_gallery_galleryitem",
       "label": "GalleryItem",
       "_callable": true,
@@ -118,19 +144,6 @@
       "file_type": "code",
       "norm_label": "galleryitem",
       "source_file": "src/data/gallery.ts",
-      "source_location": "L3"
-    },
-    {
-      "id": "src_data_videos_videoitem",
-      "label": "VideoItem",
-      "_callable": true,
-      "_callable_class": true,
-      "_origin": "ast",
-      "community": 3,
-      "community_name": "Notices",
-      "file_type": "code",
-      "norm_label": "videoitem",
-      "source_file": "src/data/videos.ts",
       "source_location": "L3"
     },
     {
@@ -145,19 +158,6 @@
       "norm_label": "scorerow",
       "source_file": "src/app/scores/page.tsx",
       "source_location": "L10"
-    },
-    {
-      "id": "src_data_audio_audiotrack",
-      "label": "AudioTrack",
-      "_callable": true,
-      "_callable_class": true,
-      "_origin": "ast",
-      "community": 5,
-      "community_name": "Home page & weekly hymns",
-      "file_type": "code",
-      "norm_label": "audiotrack",
-      "source_file": "src/data/audio.ts",
-      "source_location": "L4"
     },
     {
       "id": "src_data_notices_notice",
@@ -255,6 +255,30 @@
       "file_type": "code",
       "norm_label": "notfound()",
       "source_file": "src/app/not-found.tsx",
+      "source_location": "L4"
+    },
+    {
+      "id": "src_app_videos_page_videospage",
+      "label": "VideosPage()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 0,
+      "community_name": "About & join pages",
+      "file_type": "code",
+      "norm_label": "videospage()",
+      "source_file": "src/app/videos/page.tsx",
+      "source_location": "L13"
+    },
+    {
+      "id": "src_components_pageheader_pageheader",
+      "label": "PageHeader()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 0,
+      "community_name": "About & join pages",
+      "file_type": "code",
+      "norm_label": "pageheader()",
+      "source_file": "src/components/PageHeader.tsx",
       "source_location": "L4"
     },
     {
@@ -363,7 +387,7 @@
       "file_type": "code",
       "norm_label": "controlbutton()",
       "source_file": "src/components/PartPractice.tsx",
-      "source_location": "L295"
+      "source_location": "L292"
     },
     {
       "id": "src_components_partpractice_loadyoutubeapi",
@@ -522,16 +546,16 @@
       "source_location": "L13"
     },
     {
-      "id": "src_app_videos_page_videospage",
-      "label": "VideosPage()",
+      "id": "src_components_audioplayer_audioplayer",
+      "label": "AudioPlayer()",
       "_callable": true,
       "_origin": "ast",
       "community": 3,
       "community_name": "Notices",
       "file_type": "code",
-      "norm_label": "videospage()",
-      "source_file": "src/app/videos/page.tsx",
-      "source_location": "L13"
+      "norm_label": "audioplayer()",
+      "source_file": "src/components/AudioPlayer.tsx",
+      "source_location": "L10"
     },
     {
       "id": "src_components_audioplaylist_audioplaylist",
@@ -568,18 +592,6 @@
       "norm_label": "emptystate()",
       "source_file": "src/components/EmptyState.tsx",
       "source_location": "L1"
-    },
-    {
-      "id": "src_components_pageheader_pageheader",
-      "label": "PageHeader()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 3,
-      "community_name": "Notices",
-      "file_type": "code",
-      "norm_label": "pageheader()",
-      "source_file": "src/components/PageHeader.tsx",
-      "source_location": "L4"
     },
     {
       "id": "src_lib_chunk_chunk",
@@ -702,18 +714,6 @@
       "source_location": "L21"
     },
     {
-      "id": "src_components_audioplayer_audioplayer",
-      "label": "AudioPlayer()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 5,
-      "community_name": "Home page & weekly hymns",
-      "file_type": "code",
-      "norm_label": "audioplayer()",
-      "source_file": "src/components/AudioPlayer.tsx",
-      "source_location": "L10"
-    },
-    {
       "id": "src_components_nextgathering_nextgathering",
       "label": "NextGathering()",
       "_callable": true,
@@ -758,6 +758,18 @@
       "community_name": "Home page & weekly hymns",
       "file_type": "code",
       "norm_label": "currentpracticesong()",
+      "source_file": "src/data/practice.ts",
+      "source_location": "L60"
+    },
+    {
+      "id": "src_data_practice_servicedatelabel",
+      "label": "serviceDateLabel()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 5,
+      "community_name": "Home page & weekly hymns",
+      "file_type": "code",
+      "norm_label": "servicedatelabel()",
       "source_file": "src/data/practice.ts",
       "source_location": "L53"
     },
@@ -1079,6 +1091,39 @@
       "source_location": "L1"
     },
     {
+      "id": "src_app_videos_page",
+      "label": "videos/page.tsx",
+      "_origin": "ast",
+      "community": 0,
+      "community_name": "About & join pages",
+      "file_type": "code",
+      "norm_label": "videos/page.tsx",
+      "source_file": "src/app/videos/page.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "src_app_videos_page_metadata",
+      "label": "metadata",
+      "_origin": "ast",
+      "community": 0,
+      "community_name": "About & join pages",
+      "file_type": "code",
+      "norm_label": "metadata",
+      "source_file": "src/app/videos/page.tsx",
+      "source_location": "L8"
+    },
+    {
+      "id": "src_components_pageheader",
+      "label": "PageHeader.tsx",
+      "_origin": "ast",
+      "community": 0,
+      "community_name": "About & join pages",
+      "file_type": "code",
+      "norm_label": "pageheader.tsx",
+      "source_file": "src/components/PageHeader.tsx",
+      "source_location": "L1"
+    },
+    {
       "id": "src_components_slide",
       "label": "Slide.tsx",
       "_origin": "ast",
@@ -1132,6 +1177,28 @@
       "norm_label": "parts",
       "source_file": "src/data/members.ts",
       "source_location": "L23"
+    },
+    {
+      "id": "src_data_videos",
+      "label": "videos.ts",
+      "_origin": "ast",
+      "community": 0,
+      "community_name": "About & join pages",
+      "file_type": "code",
+      "norm_label": "videos.ts",
+      "source_file": "src/data/videos.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "src_data_videos_videos",
+      "label": "videos",
+      "_origin": "ast",
+      "community": 0,
+      "community_name": "About & join pages",
+      "file_type": "code",
+      "norm_label": "videos",
+      "source_file": "src/data/videos.ts",
+      "source_location": "L11"
     },
     {
       "id": "src_app_layout",
@@ -1730,26 +1797,26 @@
       "source_location": "L9"
     },
     {
-      "id": "src_app_videos_page",
-      "label": "videos/page.tsx",
+      "id": "src_components_audioplayer",
+      "label": "AudioPlayer.tsx",
       "_origin": "ast",
       "community": 3,
       "community_name": "Notices",
       "file_type": "code",
-      "norm_label": "videos/page.tsx",
-      "source_file": "src/app/videos/page.tsx",
+      "norm_label": "audioplayer.tsx",
+      "source_file": "src/components/AudioPlayer.tsx",
       "source_location": "L1"
     },
     {
-      "id": "src_app_videos_page_metadata",
-      "label": "metadata",
+      "id": "src_components_audioplaylist",
+      "label": "AudioPlaylist.tsx",
       "_origin": "ast",
       "community": 3,
       "community_name": "Notices",
       "file_type": "code",
-      "norm_label": "metadata",
-      "source_file": "src/app/videos/page.tsx",
-      "source_location": "L8"
+      "norm_label": "audioplaylist.tsx",
+      "source_file": "src/components/AudioPlaylist.tsx",
+      "source_location": "L1"
     },
     {
       "id": "src_components_emptystate",
@@ -1763,15 +1830,26 @@
       "source_location": "L1"
     },
     {
-      "id": "src_components_pageheader",
-      "label": "PageHeader.tsx",
+      "id": "src_data_audio",
+      "label": "audio.ts",
       "_origin": "ast",
       "community": 3,
       "community_name": "Notices",
       "file_type": "code",
-      "norm_label": "pageheader.tsx",
-      "source_file": "src/components/PageHeader.tsx",
+      "norm_label": "audio.ts",
+      "source_file": "src/data/audio.ts",
       "source_location": "L1"
+    },
+    {
+      "id": "src_data_audio_audiotracks",
+      "label": "audioTracks",
+      "_origin": "ast",
+      "community": 3,
+      "community_name": "Notices",
+      "file_type": "code",
+      "norm_label": "audiotracks",
+      "source_file": "src/data/audio.ts",
+      "source_location": "L12"
     },
     {
       "id": "src_data_gallery",
@@ -1794,28 +1872,6 @@
       "norm_label": "gallery",
       "source_file": "src/data/gallery.ts",
       "source_location": "L10"
-    },
-    {
-      "id": "src_data_videos",
-      "label": "videos.ts",
-      "_origin": "ast",
-      "community": 3,
-      "community_name": "Notices",
-      "file_type": "code",
-      "norm_label": "videos.ts",
-      "source_file": "src/data/videos.ts",
-      "source_location": "L1"
-    },
-    {
-      "id": "src_data_videos_videos",
-      "label": "videos",
-      "_origin": "ast",
-      "community": 3,
-      "community_name": "Notices",
-      "file_type": "code",
-      "norm_label": "videos",
-      "source_file": "src/data/videos.ts",
-      "source_location": "L11"
     },
     {
       "id": "src_lib_chunk",
@@ -1895,28 +1951,6 @@
       "source_location": "L1"
     },
     {
-      "id": "src_components_audioplayer",
-      "label": "AudioPlayer.tsx",
-      "_origin": "ast",
-      "community": 5,
-      "community_name": "Home page & weekly hymns",
-      "file_type": "code",
-      "norm_label": "audioplayer.tsx",
-      "source_file": "src/components/AudioPlayer.tsx",
-      "source_location": "L1"
-    },
-    {
-      "id": "src_components_audioplaylist",
-      "label": "AudioPlaylist.tsx",
-      "_origin": "ast",
-      "community": 5,
-      "community_name": "Home page & weekly hymns",
-      "file_type": "code",
-      "norm_label": "audioplaylist.tsx",
-      "source_file": "src/components/AudioPlaylist.tsx",
-      "source_location": "L1"
-    },
-    {
       "id": "src_components_nextgathering",
       "label": "NextGathering.tsx",
       "_origin": "ast",
@@ -1937,28 +1971,6 @@
       "norm_label": "sectionheading.tsx",
       "source_file": "src/components/SectionHeading.tsx",
       "source_location": "L1"
-    },
-    {
-      "id": "src_data_audio",
-      "label": "audio.ts",
-      "_origin": "ast",
-      "community": 5,
-      "community_name": "Home page & weekly hymns",
-      "file_type": "code",
-      "norm_label": "audio.ts",
-      "source_file": "src/data/audio.ts",
-      "source_location": "L1"
-    },
-    {
-      "id": "src_data_audio_audiotracks",
-      "label": "audioTracks",
-      "_origin": "ast",
-      "community": 5,
-      "community_name": "Home page & weekly hymns",
-      "file_type": "code",
-      "norm_label": "audiotracks",
-      "source_file": "src/data/audio.ts",
-      "source_location": "L12"
     },
     {
       "id": "src_data_notices",
@@ -2072,6 +2084,18 @@
       "context": "call",
       "source_file": "src/app/notices/page.tsx",
       "source_location": "L21",
+      "weight": 1.0
+    },
+    {
+      "source": "src_app_page_home",
+      "target": "src_data_practice_servicedatelabel",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "src/app/page.tsx",
+      "source_location": "L104",
       "weight": 1.0
     },
     {
@@ -2276,6 +2300,18 @@
       "context": "call",
       "source_file": "src/components/NextGathering.tsx",
       "source_location": "L28",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_partpractice_partpractice",
+      "target": "src_data_practice_servicedatelabel",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "src/components/PartPractice.tsx",
+      "source_location": "L139",
       "weight": 1.0
     },
     {
@@ -2796,6 +2832,18 @@
     },
     {
       "source": "src_app_page",
+      "target": "src_data_practice_servicedatelabel",
+      "relation": "imports",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "src/app/page.tsx",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "src_app_page",
       "target": "src_components_sectionheading_sectionheading",
       "relation": "imports",
       "_origin": "ast",
@@ -3253,6 +3301,18 @@
     {
       "source": "src_components_partpractice",
       "target": "src_data_practice_practicesong",
+      "relation": "imports",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "src/components/PartPractice.tsx",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_partpractice",
+      "target": "src_data_practice_servicedatelabel",
       "relation": "imports",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -5171,7 +5231,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "src/components/PartPractice.tsx",
-      "source_location": "L295",
+      "source_location": "L292",
       "weight": 1.0
     },
     {
@@ -5484,13 +5544,24 @@
     },
     {
       "source": "src_data_practice",
-      "target": "src_data_practice_currentpracticesong",
+      "target": "src_data_practice_servicedatelabel",
       "relation": "contains",
       "_origin": "ast",
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "src/data/practice.ts",
       "source_location": "L53",
+      "weight": 1.0
+    },
+    {
+      "source": "src_data_practice",
+      "target": "src_data_practice_currentpracticesong",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/data/practice.ts",
+      "source_location": "L60",
       "weight": 1.0
     },
     {
@@ -5725,5 +5796,5 @@
     }
   ],
   "hyperedges": [],
-  "built_at_commit": "e3af2af9b4772eeec2cde8192554fe380247e44f"
+  "built_at_commit": "eb038875ad2e6657c755a066c31a52b3615cf98a"
 }
