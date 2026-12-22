@@ -20,9 +20,9 @@
 
 ## Relationships
 
-- [Notices](Notices.md) (7 shared connections)
 - [PracticeSongs.tsx](PracticeSongs.tsx.md) (6 shared connections)
-- [About & join pages](About_&_join_pages.md) (2 shared connections)
+- [Notices](Notices.md) (5 shared connections)
+- [About & join pages](About_&_join_pages.md) (4 shared connections)
 
 ## Source Files
 

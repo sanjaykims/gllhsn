@@ -49,6 +49,13 @@ export const practiceSongs: PracticeSong[] = [
   },
 ];
 
+/** "2026년 12월 25일 금요일"; a Sunday reads 주일, as the church says it. */
+export function serviceDateLabel(date: string): string {
+  return new Intl.DateTimeFormat("ko-KR", { dateStyle: "full", timeZone: "UTC" })
+    .format(new Date(`${date}T00:00:00Z`))
+    .replace(/일요일$/, "주일");
+}
+
 /** Earliest song whose service date is today or later (Asia/Seoul), else latest. */
 export function currentPracticeSong(now = new Date()): PracticeSong | null {
   if (practiceSongs.length === 0) return null;
